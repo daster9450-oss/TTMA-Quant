@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-22T14:45:06Z",
+  "generated_at_utc": "2026-12-23T14:35:03Z",
   "fx_rates_usd_base": {
     "USD": 1.0,
-    "TWD": 33.084999084472656,
-    "CNY": 6.6956000328063965,
-    "JPY": 161.63400268554688,
-    "KRW": 1337.8800048828125
+    "TWD": 33.060001373291016,
+    "CNY": 6.69379997253418,
+    "JPY": 161.8520050048828,
+    "KRW": 1339.1800537109375
   },
   "cross_market_table": [
     {
@@ -23,11 +23,11 @@
                 "en-US": "TSMC",
                 "ja": "TSMC"
               },
-              "close": 2145.0,
-              "pct_change": -2.28,
-              "volume": 23032417,
-              "turnover_usd": 1493260868.43,
-              "as_of_date": "2026-12-22"
+              "close": 2065.0,
+              "pct_change": -3.73,
+              "volume": 25710345,
+              "turnover_usd": 1605924386.56,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2303.TW",
@@ -37,11 +37,11 @@
                 "en-US": "UMC",
                 "ja": "UMC"
               },
-              "close": 85.9,
-              "pct_change": -3.05,
-              "volume": 88496471,
-              "turnover_usd": 229767181.63,
-              "as_of_date": "2026-12-22"
+              "close": 82.1,
+              "pct_change": -4.42,
+              "volume": 72961680,
+              "turnover_usd": 181190368.05,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "6770.TW",
@@ -51,15 +51,15 @@
                 "en-US": "PSMC",
                 "ja": "PSMC"
               },
-              "close": 47.8,
-              "pct_change": -2.75,
-              "volume": 49399585,
-              "turnover_usd": 71370717.57,
-              "as_of_date": "2026-12-22"
+              "close": 47.25,
+              "pct_change": -1.15,
+              "volume": 75564770,
+              "turnover_usd": 107998645.92,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.4,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -3.65,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -72,15 +72,15 @@
                 "en-US": "SMIC",
                 "ja": "SMIC"
               },
-              "close": 115.85,
-              "pct_change": -1.19,
-              "volume": 32908607,
-              "turnover_usd": 569398119.97,
-              "as_of_date": "2026-12-22"
+              "close": 111.6,
+              "pct_change": -3.67,
+              "volume": 33122288,
+              "turnover_usd": 552219562.2,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.19,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -3.67,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -95,8 +95,8 @@
               },
               "close": 59.2,
               "pct_change": 0.68,
-              "volume": 76046800,
-              "turnover_usd": 4501970618.02,
+              "volume": 76375700,
+              "turnover_usd": 4521441498.27,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -114,15 +114,15 @@
                 "en-US": "Samsung Electronics",
                 "ja": "サムスン電子"
               },
-              "close": 178900.0,
-              "pct_change": -3.61,
-              "volume": 15256174,
-              "turnover_usd": 2040040600.53,
-              "as_of_date": "2026-12-22"
+              "close": 180800.0,
+              "pct_change": 1.06,
+              "volume": 16117509,
+              "turnover_usd": 2175992406.04,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -3.61,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 1.06,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -141,11 +141,11 @@
                 "en-US": "MediaTek",
                 "ja": "MediaTek"
               },
-              "close": 3730.0,
-              "pct_change": -2.61,
-              "volume": 8085821,
-              "turnover_usd": 911594776.02,
-              "as_of_date": "2026-12-22"
+              "close": 3510.0,
+              "pct_change": -5.9,
+              "volume": 8766217,
+              "turnover_usd": 930714470.41,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3034.TW",
@@ -155,15 +155,15 @@
                 "en-US": "Novatek",
                 "ja": "Novatek"
               },
-              "close": 445.0,
-              "pct_change": -0.67,
-              "volume": 2184376,
-              "turnover_usd": 29380303.67,
-              "as_of_date": "2026-12-22"
+              "close": 438.5,
+              "pct_change": -1.46,
+              "volume": 1507888,
+              "turnover_usd": 20000268.01,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.55,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -5.8,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -178,8 +178,8 @@
               },
               "close": 141.44,
               "pct_change": 0.16,
-              "volume": 235451500,
-              "turnover_usd": 33302260734.83,
+              "volume": 239648200,
+              "turnover_usd": 33895841993.08,
               "as_of_date": "2026-12-21"
             },
             {
@@ -192,12 +192,12 @@
               },
               "close": 399.79,
               "pct_change": 2.42,
-              "volume": 28925500,
-              "turnover_usd": 11564125892.17,
+              "volume": 28989400,
+              "turnover_usd": 11589672473.71,
               "as_of_date": "2026-12-21"
             }
           ],
-          "weighted_change_pct": 0.74,
+          "weighted_change_pct": 0.73,
           "as_of": "2026-12-21"
         },
         "JP": {
@@ -211,15 +211,15 @@
                 "en-US": "Renesas",
                 "ja": "ルネサス"
               },
-              "close": 2505.0,
-              "pct_change": -2.09,
-              "volume": 18868800,
-              "turnover_usd": 292428221.88,
-              "as_of_date": "2026-12-22"
+              "close": 2506.0,
+              "pct_change": 0.04,
+              "volume": 9911200,
+              "turnover_usd": 153457890.12,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.09,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.04,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -238,11 +238,11 @@
                 "en-US": "Nanya Tech",
                 "ja": "Nanya Tech"
               },
-              "close": 288.5,
-              "pct_change": -3.67,
-              "volume": 44486558,
-              "turnover_usd": 387921182.96,
-              "as_of_date": "2026-12-22"
+              "close": 276.5,
+              "pct_change": -4.16,
+              "volume": 49141665,
+              "turnover_usd": 411000296.68,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3260.TWO",
@@ -252,15 +252,15 @@
                 "en-US": "ADATA",
                 "ja": "ADATA"
               },
-              "close": 342.0,
-              "pct_change": 3.79,
-              "volume": 16069053,
-              "turnover_usd": 166105977.88,
-              "as_of_date": "2026-12-22"
+              "close": 338.0,
+              "pct_change": -1.17,
+              "volume": 13934184,
+              "turnover_usd": 142460798.44,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.43,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -3.39,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -275,8 +275,8 @@
               },
               "close": 800.0,
               "pct_change": -0.79,
-              "volume": 28538800,
-              "turnover_usd": 22831040000.0,
+              "volume": 29984200,
+              "turnover_usd": 23987360000.0,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -294,11 +294,11 @@
                 "en-US": "SK Hynix",
                 "ja": "SKハイニックス"
               },
-              "close": 1182000.0,
-              "pct_change": -5.21,
-              "volume": 1910312,
-              "turnover_usd": 1687736400.69,
-              "as_of_date": "2026-12-22"
+              "close": 1177000.0,
+              "pct_change": -0.42,
+              "volume": 1687026,
+              "turnover_usd": 1482720412.76,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "005930.KS",
@@ -308,15 +308,15 @@
                 "en-US": "Samsung Electronics",
                 "ja": "サムスン電子"
               },
-              "close": 178900.0,
-              "pct_change": -3.61,
-              "volume": 15256174,
-              "turnover_usd": 2040040600.53,
-              "as_of_date": "2026-12-22"
+              "close": 180800.0,
+              "pct_change": 1.06,
+              "volume": 16117509,
+              "turnover_usd": 2175992406.04,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -4.34,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.46,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -335,11 +335,11 @@
                 "en-US": "ASE Technology",
                 "ja": "ASEテクノロジー"
               },
-              "close": 530.0,
-              "pct_change": -3.28,
-              "volume": 13629548,
-              "turnover_usd": 218336425.57,
-              "as_of_date": "2026-12-22"
+              "close": 496.5,
+              "pct_change": -6.32,
+              "volume": 16091753,
+              "turnover_usd": 241668331.3,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "6239.TW",
@@ -349,15 +349,15 @@
                 "en-US": "Powertech",
                 "ja": "Powertech"
               },
-              "close": 196.0,
-              "pct_change": -2.24,
-              "volume": 3374152,
-              "turnover_usd": 19988931.85,
-              "as_of_date": "2026-12-22"
+              "close": 186.5,
+              "pct_change": -4.85,
+              "volume": 4455598,
+              "turnover_usd": 25135178.24,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -3.2,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -6.18,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -370,15 +370,15 @@
                 "en-US": "JCET",
                 "ja": "JCET"
               },
-              "close": 52.03,
-              "pct_change": -5.18,
-              "volume": 56753340,
-              "turnover_usd": 441017413.89,
-              "as_of_date": "2026-12-22"
+              "close": 50.52,
+              "pct_change": -2.9,
+              "volume": 45293432,
+              "turnover_usd": 341842333.92,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -5.18,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.9,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -418,11 +418,11 @@
                 "en-US": "Unimicron",
                 "ja": "Unimicron"
               },
-              "close": 586.0,
-              "pct_change": -9.98,
-              "volume": 35659436,
-              "turnover_usd": 631598309.63,
-              "as_of_date": "2026-12-22"
+              "close": 532.0,
+              "pct_change": -9.22,
+              "volume": 31320507,
+              "turnover_usd": 504008137.68,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "8046.TW",
@@ -432,15 +432,15 @@
                 "en-US": "Nan Ya PCB",
                 "ja": "Nan Ya PCB"
               },
-              "close": 494.0,
-              "pct_change": -4.82,
-              "volume": 3644831,
-              "turnover_usd": 54421839.62,
-              "as_of_date": "2026-12-22"
+              "close": 445.0,
+              "pct_change": -9.92,
+              "volume": 10795881,
+              "turnover_usd": 145316601.5,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -9.57,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -9.37,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -459,15 +459,15 @@
                 "en-US": "Gallant Micro",
                 "ja": "Gallant Micro"
               },
-              "close": 371.5,
-              "pct_change": -3.38,
-              "volume": 727491,
-              "turnover_usd": 8168744.57,
-              "as_of_date": "2026-12-22"
+              "close": 338.0,
+              "pct_change": -9.02,
+              "volume": 645765,
+              "turnover_usd": 6602194.83,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -3.38,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -9.02,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -482,8 +482,8 @@
               },
               "close": 317.75,
               "pct_change": -3.2,
-              "volume": 6939000,
-              "turnover_usd": 2204867250.0,
+              "volume": 6949700,
+              "turnover_usd": 2208267175.0,
               "as_of_date": "2026-12-21"
             },
             {
@@ -496,8 +496,8 @@
               },
               "close": 191.13,
               "pct_change": -3.07,
-              "volume": 11696400,
-              "turnover_usd": 2235532989.11,
+              "volume": 11709100,
+              "turnover_usd": 2237960340.17,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -515,11 +515,11 @@
                 "en-US": "Tokyo Electron",
                 "ja": "東京エレクトロン"
               },
-              "close": 8270.0,
-              "pct_change": -3.22,
-              "volume": 17583400,
-              "turnover_usd": 899654253.34,
-              "as_of_date": "2026-12-22"
+              "close": 8061.0,
+              "pct_change": -2.53,
+              "volume": 15234500,
+              "turnover_usd": 758750591.3,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "6146.T",
@@ -529,15 +529,15 @@
                 "en-US": "Disco Corp",
                 "ja": "ディスコ"
               },
-              "close": 46310.0,
-              "pct_change": -2.69,
-              "volume": 1898100,
-              "turnover_usd": 543827471.57,
-              "as_of_date": "2026-12-22"
+              "close": 45110.0,
+              "pct_change": -2.59,
+              "volume": 1728300,
+              "turnover_usd": 481696924.28,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -3.02,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.55,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -556,15 +556,15 @@
                 "en-US": "FormosaSumco",
                 "ja": "FormosaSumco"
               },
-              "close": 194.0,
-              "pct_change": -3.96,
-              "volume": 3859885,
-              "turnover_usd": 22633148.28,
-              "as_of_date": "2026-12-22"
+              "close": 181.0,
+              "pct_change": -6.7,
+              "volume": 2693370,
+              "turnover_usd": 14745915.0,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -3.96,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -6.7,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -598,15 +598,15 @@
                 "en-US": "Shin-Etsu Chemical",
                 "ja": "信越化学"
               },
-              "close": 5540.0,
-              "pct_change": -1.83,
-              "volume": 3166900,
-              "turnover_usd": 108545390.87,
-              "as_of_date": "2026-12-22"
+              "close": 5513.0,
+              "pct_change": -0.49,
+              "volume": 4160700,
+              "turnover_usd": 141721686.42,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.83,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.49,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -625,11 +625,11 @@
                 "en-US": "Yageo",
                 "ja": "Yageo"
               },
-              "close": 339.5,
-              "pct_change": -4.37,
-              "volume": 21147438,
-              "turnover_usd": 217003336.85,
-              "as_of_date": "2026-12-22"
+              "close": 319.0,
+              "pct_change": -6.04,
+              "volume": 19184312,
+              "turnover_usd": 185111774.77,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2492.TW",
@@ -639,15 +639,15 @@
                 "en-US": "Walsin Technology",
                 "ja": "Walsin Technology"
               },
-              "close": 222.5,
-              "pct_change": -4.09,
-              "volume": 11180124,
-              "turnover_usd": 75187476.46,
-              "as_of_date": "2026-12-22"
+              "close": 205.5,
+              "pct_change": -7.64,
+              "volume": 11493556,
+              "turnover_usd": 71443607.38,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -4.3,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -6.48,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -681,15 +681,15 @@
                 "en-US": "Murata",
                 "ja": "村田製作所"
               },
-              "close": 5476.0,
-              "pct_change": -2.35,
-              "volume": 11689800,
-              "turnover_usd": 396038851.58,
-              "as_of_date": "2026-12-22"
+              "close": 5311.0,
+              "pct_change": -3.01,
+              "volume": 11721600,
+              "turnover_usd": 384631735.63,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.35,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -3.01,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -702,15 +702,15 @@
                 "en-US": "Samsung Electro-Mechanics",
                 "ja": "サムスン電機"
               },
-              "close": 943000.0,
-              "pct_change": -5.7,
-              "volume": 382754,
-              "turnover_usd": 269782806.14,
-              "as_of_date": "2026-12-22"
+              "close": 929000.0,
+              "pct_change": -1.48,
+              "volume": 454056,
+              "turnover_usd": 314982307.89,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -5.7,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.48,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -729,11 +729,11 @@
                 "en-US": "Compeq",
                 "ja": "Compeq"
               },
-              "close": 181.0,
-              "pct_change": 0.56,
-              "volume": 49224629,
-              "turnover_usd": 269295998.05,
-              "as_of_date": "2026-12-22"
+              "close": 171.0,
+              "pct_change": -5.52,
+              "volume": 41346822,
+              "turnover_usd": 213862863.53,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3044.TW",
@@ -743,15 +743,15 @@
                 "en-US": "Tripod Technology",
                 "ja": "Tripod Technology"
               },
-              "close": 502.0,
-              "pct_change": -4.2,
-              "volume": 2152054,
-              "turnover_usd": 32653200.48,
-              "as_of_date": "2026-12-22"
+              "close": 476.5,
+              "pct_change": -5.08,
+              "volume": 3112114,
+              "turnover_usd": 44855482.74,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.04,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -5.45,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -764,15 +764,15 @@
                 "en-US": "Hudian (WUS)",
                 "ja": "滬電股份"
               },
-              "close": 73.0,
-              "pct_change": -9.5,
-              "volume": 75586742,
-              "turnover_usd": 824098234.51,
-              "as_of_date": "2026-12-22"
+              "close": 67.95,
+              "pct_change": -6.92,
+              "volume": 83040022,
+              "turnover_usd": 842954564.62,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -9.5,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -6.92,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -812,15 +812,15 @@
                 "en-US": "Foxlink",
                 "ja": "Foxlink"
               },
-              "close": 28.15,
-              "pct_change": 0.54,
-              "volume": 623567,
-              "turnover_usd": 530554.97,
-              "as_of_date": "2026-12-22"
+              "close": 27.2,
+              "pct_change": -3.37,
+              "volume": 880122,
+              "turnover_usd": 724117.3,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.54,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -3.37,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -860,11 +860,11 @@
                 "en-US": "AUO",
                 "ja": "AUO"
               },
-              "close": 22.5,
-              "pct_change": -1.32,
-              "volume": 51680984,
-              "turnover_usd": 35146506.64,
-              "as_of_date": "2026-12-22"
+              "close": 21.5,
+              "pct_change": -4.44,
+              "volume": 69361487,
+              "turnover_usd": 45108043.21,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3481.TW",
@@ -874,15 +874,15 @@
                 "en-US": "Innolux",
                 "ja": "Innolux"
               },
-              "close": 32.1,
-              "pct_change": -1.08,
-              "volume": 45745925,
-              "turnover_usd": 44383985.59,
-              "as_of_date": "2026-12-22"
+              "close": 30.7,
+              "pct_change": -4.36,
+              "volume": 64247186,
+              "turnover_usd": 59660876.51,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.18,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -4.4,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -895,15 +895,15 @@
                 "en-US": "BOE",
                 "ja": "BOE"
               },
-              "close": 4.29,
-              "pct_change": -1.83,
-              "volume": 509024349,
-              "turnover_usd": 326141709.05,
-              "as_of_date": "2026-12-22"
+              "close": 4.22,
+              "pct_change": -1.63,
+              "volume": 427909242,
+              "turnover_usd": 269768579.71,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.83,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.63,
+          "as_of": "2026-12-23"
         },
         "JP": {
           "market_label": "日股",
@@ -916,15 +916,15 @@
                 "en-US": "Sharp",
                 "ja": "シャープ"
               },
-              "close": 468.0,
-              "pct_change": -0.64,
-              "volume": 3154300,
-              "turnover_usd": 9133056.01,
-              "as_of_date": "2026-12-22"
+              "close": 471.0,
+              "pct_change": 0.64,
+              "volume": 3015800,
+              "turnover_usd": 8776176.73,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.64,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.64,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -937,15 +937,15 @@
                 "en-US": "LG Display",
                 "ja": "LGディスプレイ"
               },
-              "close": 6930.0,
-              "pct_change": -1.98,
-              "volume": 1121958,
-              "turnover_usd": 5811559.27,
-              "as_of_date": "2026-12-22"
+              "close": 6980.0,
+              "pct_change": 0.72,
+              "volume": 1030951,
+              "turnover_usd": 5373465.62,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.98,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.72,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -964,15 +964,15 @@
                 "en-US": "Epistar",
                 "ja": "Epistar"
               },
-              "close": 1490.0,
-              "pct_change": -5.7,
-              "volume": 4813294,
-              "turnover_usd": 216769178.13,
-              "as_of_date": "2026-12-22"
+              "close": 1345.0,
+              "pct_change": -9.73,
+              "volume": 3113457,
+              "turnover_usd": 126666651.27,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -5.7,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -9.73,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -991,15 +991,15 @@
                 "en-US": "Solteam Opto",
                 "ja": "Solteam Opto"
               },
-              "close": 239.0,
-              "pct_change": -1.65,
-              "volume": 1998996,
-              "turnover_usd": 14440382.57,
-              "as_of_date": "2026-12-22"
+              "close": 215.5,
+              "pct_change": -9.83,
+              "volume": 1367607,
+              "turnover_usd": 8914679.26,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.65,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -9.83,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1014,8 +1014,8 @@
               },
               "close": 34.4,
               "pct_change": -2.82,
-              "volume": 7136700,
-              "turnover_usd": 245502490.89,
+              "volume": 7180700,
+              "turnover_usd": 247016090.96,
               "as_of_date": "2026-12-21"
             },
             {
@@ -1053,11 +1053,11 @@
                 "en-US": "Auras",
                 "ja": "Auras"
               },
-              "close": 2345.0,
-              "pct_change": -5.63,
-              "volume": 2760184,
-              "turnover_usd": 195636441.26,
-              "as_of_date": "2026-12-22"
+              "close": 2115.0,
+              "pct_change": -9.81,
+              "volume": 2751901,
+              "turnover_usd": 176051735.43,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3324.TWO",
@@ -1067,15 +1067,15 @@
                 "en-US": "AVC",
                 "ja": "AVC"
               },
-              "close": 842.0,
-              "pct_change": -7.88,
-              "volume": 2619303,
-              "turnover_usd": 66660214.21,
-              "as_of_date": "2026-12-22"
+              "close": 759.0,
+              "pct_change": -9.86,
+              "volume": 2694908,
+              "turnover_usd": 61870389.81,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -6.2,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -9.82,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -1088,15 +1088,15 @@
                 "en-US": "Sanhua Intelligent Controls",
                 "ja": "三花智控"
               },
-              "close": 35.28,
-              "pct_change": -0.42,
-              "volume": 67438970,
-              "turnover_usd": 355344818.63,
-              "as_of_date": "2026-12-22"
+              "close": 34.32,
+              "pct_change": -2.72,
+              "volume": 51192422,
+              "turnover_usd": 262470332.94,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.42,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.72,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1130,15 +1130,15 @@
                 "en-US": "Fuji Electric",
                 "ja": "富士電機"
               },
-              "close": 12535.0,
-              "pct_change": -0.08,
-              "volume": 584400,
-              "turnover_usd": 45321243.54,
-              "as_of_date": "2026-12-22"
+              "close": 12420.0,
+              "pct_change": -0.92,
+              "volume": 433400,
+              "turnover_usd": 33257715.9,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.08,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.92,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -1151,15 +1151,15 @@
                 "en-US": "Samsung Electro-Mechanics",
                 "ja": "サムスン電機"
               },
-              "close": 943000.0,
-              "pct_change": -5.7,
-              "volume": 382754,
-              "turnover_usd": 269782806.14,
-              "as_of_date": "2026-12-22"
+              "close": 929000.0,
+              "pct_change": -1.48,
+              "volume": 454056,
+              "turnover_usd": 314982307.89,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -5.7,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.48,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -1178,11 +1178,11 @@
                 "en-US": "Delta Electronics",
                 "ja": "デルタ電子"
               },
-              "close": 1060.0,
-              "pct_change": -4.5,
-              "volume": 9385257,
-              "turnover_usd": 300691331.28,
-              "as_of_date": "2026-12-22"
+              "close": 990.0,
+              "pct_change": -6.6,
+              "volume": 11435597,
+              "turnover_usd": 342445267.99,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "6412.TW",
@@ -1192,15 +1192,15 @@
                 "en-US": "Chicony Power",
                 "ja": "Chicony Power"
               },
-              "close": 54.3,
-              "pct_change": 4.02,
-              "volume": 1365388,
-              "turnover_usd": 2240911.88,
-              "as_of_date": "2026-12-22"
+              "close": 54.2,
+              "pct_change": -0.18,
+              "volume": 1039823,
+              "turnover_usd": 1704730.95,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -4.44,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -6.57,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1215,8 +1215,8 @@
               },
               "close": 1532.54,
               "pct_change": -0.33,
-              "volume": 961500,
-              "turnover_usd": 1473537247.56,
+              "volume": 1024000,
+              "turnover_usd": 1569321000.0,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -1240,11 +1240,11 @@
                 "en-US": "Accton",
                 "ja": "Accton"
               },
-              "close": 1660.0,
-              "pct_change": -9.78,
-              "volume": 6277507,
-              "turnover_usd": 314966356.61,
-              "as_of_date": "2026-12-22"
+              "close": 1495.0,
+              "pct_change": -9.94,
+              "volume": 7116315,
+              "turnover_usd": 321805519.75,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "6285.TW",
@@ -1254,15 +1254,15 @@
                 "en-US": "Wistron NeWeb",
                 "ja": "Wistron NeWeb"
               },
-              "close": 279.5,
-              "pct_change": 0.9,
-              "volume": 75670960,
-              "turnover_usd": 639263530.46,
-              "as_of_date": "2026-12-22"
+              "close": 282.0,
+              "pct_change": 0.89,
+              "volume": 69646301,
+              "turnover_usd": 594079130.86,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.62,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.91,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1277,8 +1277,8 @@
               },
               "close": 131.5,
               "pct_change": 0.4,
-              "volume": 32699100,
-              "turnover_usd": 4299931650.0,
+              "volume": 33654300,
+              "turnover_usd": 4425540450.0,
               "as_of_date": "2026-12-21"
             },
             {
@@ -1291,8 +1291,8 @@
               },
               "close": 230.67,
               "pct_change": 1.98,
-              "volume": 8016300,
-              "turnover_usd": 1849119906.32,
+              "volume": 8195500,
+              "turnover_usd": 1890455969.99,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -1316,11 +1316,11 @@
                 "en-US": "Foxconn (Hon Hai)",
                 "ja": "鴻海（ホンハイ）"
               },
-              "close": 225.5,
-              "pct_change": -1.1,
-              "volume": 28706441,
-              "turnover_usd": 195656721.31,
-              "as_of_date": "2026-12-22"
+              "close": 219.5,
+              "pct_change": -2.66,
+              "volume": 29009719,
+              "turnover_usd": 192608380.4,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2382.TW",
@@ -1330,11 +1330,11 @@
                 "en-US": "Quanta Computer",
                 "ja": "クアンタ・コンピュータ"
               },
-              "close": 286.5,
-              "pct_change": 0.35,
-              "volume": 22954696,
-              "turnover_usd": 198776502.52,
-              "as_of_date": "2026-12-22"
+              "close": 289.5,
+              "pct_change": 1.05,
+              "volume": 21374298,
+              "turnover_usd": 187170569.09,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3231.TW",
@@ -1344,15 +1344,15 @@
                 "en-US": "Wistron",
                 "ja": "Wistron"
               },
-              "close": 148.0,
-              "pct_change": -2.95,
-              "volume": 20658694,
-              "turnover_usd": 92413081.35,
-              "as_of_date": "2026-12-22"
+              "close": 143.5,
+              "pct_change": -3.04,
+              "volume": 16536502,
+              "turnover_usd": 71778219.55,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.86,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.18,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1367,8 +1367,8 @@
               },
               "close": 26.45,
               "pct_change": 1.5,
-              "volume": 24500500,
-              "turnover_usd": 648038243.69,
+              "volume": 24556700,
+              "turnover_usd": 649524733.74,
               "as_of_date": "2026-12-21"
             },
             {
@@ -1381,8 +1381,8 @@
               },
               "close": 355.68,
               "pct_change": 0.4,
-              "volume": 4459200,
-              "turnover_usd": 1586048223.34,
+              "volume": 4480900,
+              "turnover_usd": 1593766479.18,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -1400,15 +1400,15 @@
                 "en-US": "Fujitsu",
                 "ja": "富士通"
               },
-              "close": 4104.0,
-              "pct_change": -0.48,
-              "volume": 5316300,
-              "turnover_usd": 134984562.89,
-              "as_of_date": "2026-12-22"
+              "close": 4049.0,
+              "pct_change": -1.34,
+              "volume": 3553500,
+              "turnover_usd": 88896776.41,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.48,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.34,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -1421,15 +1421,15 @@
                 "en-US": "SK Hynix",
                 "ja": "SKハイニックス"
               },
-              "close": 1182000.0,
-              "pct_change": -5.21,
-              "volume": 1910312,
-              "turnover_usd": 1687736400.69,
-              "as_of_date": "2026-12-22"
+              "close": 1177000.0,
+              "pct_change": -0.42,
+              "volume": 1687026,
+              "turnover_usd": 1482720412.76,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -5.21,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.42,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -1448,11 +1448,11 @@
                 "en-US": "Foxconn (Hon Hai)",
                 "ja": "鴻海（ホンハイ）"
               },
-              "close": 225.5,
-              "pct_change": -1.1,
-              "volume": 28706441,
-              "turnover_usd": 195656721.31,
-              "as_of_date": "2026-12-22"
+              "close": 219.5,
+              "pct_change": -2.66,
+              "volume": 29009719,
+              "turnover_usd": 192608380.4,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3008.TW",
@@ -1462,15 +1462,15 @@
                 "en-US": "Largan Precision",
                 "ja": "Largan"
               },
-              "close": 4155.0,
-              "pct_change": -1.66,
-              "volume": 853885,
-              "turnover_usd": 107235673.97,
-              "as_of_date": "2026-12-22"
+              "close": 3845.0,
+              "pct_change": -7.46,
+              "volume": 1272505,
+              "turnover_usd": 147997021.23,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.29,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -4.75,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -1483,15 +1483,15 @@
                 "en-US": "Luxshare",
                 "ja": "Luxshare"
               },
-              "close": 48.75,
-              "pct_change": -2.09,
-              "volume": 59291818,
-              "turnover_usd": 431697848.34,
-              "as_of_date": "2026-12-22"
+              "close": 47.15,
+              "pct_change": -3.16,
+              "volume": 63806244,
+              "turnover_usd": 449440454.5,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.09,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -3.16,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1506,8 +1506,8 @@
               },
               "close": 342.01,
               "pct_change": 1.26,
-              "volume": 38697300,
-              "turnover_usd": 13234863950.9,
+              "volume": 39083800,
+              "turnover_usd": 13367050819.68,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -1525,15 +1525,15 @@
                 "en-US": "Samsung Electronics",
                 "ja": "サムスン電子"
               },
-              "close": 178900.0,
-              "pct_change": -3.61,
-              "volume": 15256174,
-              "turnover_usd": 2040040600.53,
-              "as_of_date": "2026-12-22"
+              "close": 180800.0,
+              "pct_change": 1.06,
+              "volume": 16117509,
+              "turnover_usd": 2175992406.04,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -3.61,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 1.06,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -1552,11 +1552,11 @@
                 "en-US": "Quanta Computer",
                 "ja": "クアンタ・コンピュータ"
               },
-              "close": 286.5,
-              "pct_change": 0.35,
-              "volume": 22954696,
-              "turnover_usd": 198776502.52,
-              "as_of_date": "2026-12-22"
+              "close": 289.5,
+              "pct_change": 1.05,
+              "volume": 21374298,
+              "turnover_usd": 187170569.09,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2356.TW",
@@ -1566,15 +1566,15 @@
                 "en-US": "Inventec",
                 "ja": "Inventec"
               },
-              "close": 40.75,
-              "pct_change": -2.16,
-              "volume": 6217015,
-              "turnover_usd": 7657348.29,
-              "as_of_date": "2026-12-22"
+              "close": 39.8,
+              "pct_change": -2.33,
+              "volume": 7053647,
+              "turnover_usd": 8491685.83,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.26,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.9,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1614,11 +1614,11 @@
                 "en-US": "Advantech",
                 "ja": "Advantech"
               },
-              "close": 818.0,
-              "pct_change": -4.1,
-              "volume": 11567775,
-              "turnover_usd": 286003935.68,
-              "as_of_date": "2026-12-22"
+              "close": 813.0,
+              "pct_change": -0.61,
+              "volume": 6598262,
+              "turnover_usd": 162262153.15,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "6414.TW",
@@ -1628,15 +1628,15 @@
                 "en-US": "Ennoconn",
                 "ja": "Ennoconn"
               },
-              "close": 373.0,
-              "pct_change": 2.19,
-              "volume": 3053960,
-              "turnover_usd": 34430319.22,
-              "as_of_date": "2026-12-22"
+              "close": 371.5,
+              "pct_change": -0.4,
+              "volume": 1764899,
+              "turnover_usd": 19832424.42,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -3.43,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.59,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -1655,11 +1655,11 @@
                 "en-US": "Gamania",
                 "ja": "Gamania"
               },
-              "close": 40.05,
-              "pct_change": 0.12,
-              "volume": 186719,
-              "turnover_usd": 226026.78,
-              "as_of_date": "2026-12-22"
+              "close": 39.75,
+              "pct_change": -0.75,
+              "volume": 170242,
+              "turnover_usd": 204692.05,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3293.TWO",
@@ -1669,15 +1669,15 @@
                 "en-US": "IGS",
                 "ja": "IGS"
               },
-              "close": 828.0,
-              "pct_change": -1.31,
-              "volume": 3047182,
-              "turnover_usd": 76260141.03,
-              "as_of_date": "2026-12-22"
+              "close": 812.0,
+              "pct_change": -1.93,
+              "volume": 2501768,
+              "turnover_usd": 61446930.78,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.31,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.93,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1692,8 +1692,8 @@
               },
               "close": 209.97,
               "pct_change": -0.02,
-              "volume": 3613200,
-              "turnover_usd": 758663608.41,
+              "volume": 3703600,
+              "turnover_usd": 777644896.52,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -1711,15 +1711,15 @@
                 "en-US": "Nintendo",
                 "ja": "任天堂"
               },
-              "close": 9181.0,
-              "pct_change": -0.85,
-              "volume": 8625600,
-              "turnover_usd": 489944147.17,
-              "as_of_date": "2026-12-22"
+              "close": 9222.0,
+              "pct_change": 0.45,
+              "volume": 7012900,
+              "turnover_usd": 399580862.76,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.85,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.45,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -1732,15 +1732,15 @@
                 "en-US": "NCsoft",
                 "ja": "NCソフト"
               },
-              "close": 179700.0,
-              "pct_change": 0.67,
-              "volume": 57985,
-              "turnover_usd": 7788370.0,
-              "as_of_date": "2026-12-22"
+              "close": 184800.0,
+              "pct_change": 2.84,
+              "volume": 62380,
+              "turnover_usd": 8608121.04,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.67,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 2.84,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -1759,11 +1759,11 @@
                 "en-US": "Bizlink",
                 "ja": "Bizlink"
               },
-              "close": 1265.0,
-              "pct_change": -3.44,
-              "volume": 2893628,
-              "turnover_usd": 110637434.53,
-              "as_of_date": "2026-12-22"
+              "close": 1145.0,
+              "pct_change": -9.49,
+              "volume": 3412554,
+              "turnover_usd": 118190386.2,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2231.TW",
@@ -1773,15 +1773,15 @@
                 "en-US": "Weup",
                 "ja": "Weup"
               },
-              "close": 83.0,
-              "pct_change": 2.34,
-              "volume": 359723,
-              "turnover_usd": 902433.42,
-              "as_of_date": "2026-12-22"
+              "close": 80.0,
+              "pct_change": -3.61,
+              "volume": 183326,
+              "turnover_usd": 443620.07,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -3.39,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -9.46,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -1794,15 +1794,15 @@
                 "en-US": "BYD",
                 "ja": "BYD"
               },
-              "close": 74.66,
-              "pct_change": -0.69,
-              "volume": 16668590,
-              "turnover_usd": 185864894.01,
-              "as_of_date": "2026-12-22"
+              "close": 74.95,
+              "pct_change": 0.39,
+              "volume": 16115043,
+              "turnover_usd": 180438977.65,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.69,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.39,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1817,8 +1817,8 @@
               },
               "close": 391.54,
               "pct_change": -0.46,
-              "volume": 27044200,
-              "turnover_usd": 10588886299.09,
+              "volume": 27114600,
+              "turnover_usd": 10616450715.69,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -1836,15 +1836,15 @@
                 "en-US": "Panasonic",
                 "ja": "パナソニック"
               },
-              "close": 2933.5,
-              "pct_change": -2.22,
-              "volume": 8608200,
-              "turnover_usd": 156230460.67,
-              "as_of_date": "2026-12-22"
+              "close": 2937.5,
+              "pct_change": 0.14,
+              "volume": 5913800,
+              "turnover_usd": 107331308.62,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.22,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.14,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -1857,15 +1857,15 @@
                 "en-US": "Samsung SDI",
                 "ja": "サムスンSDI"
               },
-              "close": 441000.0,
-              "pct_change": -6.17,
-              "volume": 662512,
-              "turnover_usd": 218381163.43,
-              "as_of_date": "2026-12-22"
+              "close": 431500.0,
+              "pct_change": -2.15,
+              "volume": 490140,
+              "turnover_usd": 157929032.33,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -6.17,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.15,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -1884,11 +1884,11 @@
                 "en-US": "Delta Electronics",
                 "ja": "デルタ電子"
               },
-              "close": 1060.0,
-              "pct_change": -4.5,
-              "volume": 9385257,
-              "turnover_usd": 300691331.28,
-              "as_of_date": "2026-12-22"
+              "close": 990.0,
+              "pct_change": -6.6,
+              "volume": 11435597,
+              "turnover_usd": 342445267.99,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3665.TW",
@@ -1898,15 +1898,15 @@
                 "en-US": "Bizlink",
                 "ja": "Bizlink"
               },
-              "close": 1265.0,
-              "pct_change": -3.44,
-              "volume": 2893628,
-              "turnover_usd": 110637434.53,
-              "as_of_date": "2026-12-22"
+              "close": 1145.0,
+              "pct_change": -9.49,
+              "volume": 3412554,
+              "turnover_usd": 118190386.2,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -4.22,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -7.34,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -1921,8 +1921,8 @@
               },
               "close": 272.35,
               "pct_change": -0.45,
-              "volume": 3024100,
-              "turnover_usd": 823613653.46,
+              "volume": 4014300,
+              "turnover_usd": 1093294629.5,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -1940,15 +1940,15 @@
                 "en-US": "Denso",
                 "ja": "デンソー"
               },
-              "close": 2034.0,
-              "pct_change": 2.42,
-              "volume": 9844700,
-              "turnover_usd": 123885565.33,
-              "as_of_date": "2026-12-22"
+              "close": 2039.0,
+              "pct_change": 0.25,
+              "volume": 6176200,
+              "turnover_usd": 77807326.51,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 2.42,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.25,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -1961,15 +1961,15 @@
                 "en-US": "Hyundai Mobis",
                 "ja": "現代モービス"
               },
-              "close": 450500.0,
-              "pct_change": 0.78,
-              "volume": 439414,
-              "turnover_usd": 147962452.74,
-              "as_of_date": "2026-12-22"
+              "close": 444500.0,
+              "pct_change": -1.33,
+              "volume": 376566,
+              "turnover_usd": 124989605.79,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.78,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.33,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -1988,11 +1988,11 @@
                 "en-US": "Hua Cheng Electric",
                 "ja": "Hua Cheng Electric"
               },
-              "close": 603.0,
-              "pct_change": -2.58,
-              "volume": 2082807,
-              "turnover_usd": 37960787.54,
-              "as_of_date": "2026-12-22"
+              "close": 590.0,
+              "pct_change": -2.16,
+              "volume": 2031420,
+              "turnover_usd": 36253410.47,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "1503.TW",
@@ -2002,36 +2002,21 @@
                 "en-US": "Shihlin Electric",
                 "ja": "Shihlin Electric"
               },
-              "close": 169.0,
-              "pct_change": -0.29,
-              "volume": 1155248,
-              "turnover_usd": 5901070.5,
-              "as_of_date": "2026-12-22"
+              "close": 168.0,
+              "pct_change": -0.59,
+              "volume": 671364,
+              "turnover_usd": 3411649.95,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.28,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.02,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
-          "tickers": [
-            {
-              "symbol": "GEV",
-              "name": {
-                "zh-TW": "GE Vernova",
-                "zh-CN": "GE Vernova",
-                "en-US": "GE Vernova",
-                "ja": "GEバーノバ"
-              },
-              "close": 822.17,
-              "pct_change": 0.55,
-              "volume": 2185300,
-              "turnover_usd": 1796688063.65,
-              "as_of_date": "2026-12-21"
-            }
-          ],
-          "weighted_change_pct": 0.55,
-          "as_of": "2026-12-21"
+          "tickers": [],
+          "weighted_change_pct": 0.0,
+          "as_of": null
         },
         "JP": {
           "market_label": "日股",
@@ -2044,15 +2029,15 @@
                 "en-US": "Hitachi",
                 "ja": "日立製作所"
               },
-              "close": 5896.0,
-              "pct_change": -0.05,
-              "volume": 8882800,
-              "turnover_usd": 324022098.88,
-              "as_of_date": "2026-12-22"
+              "close": 5789.0,
+              "pct_change": -1.81,
+              "volume": 8260200,
+              "turnover_usd": 295444580.98,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.05,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.81,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -2065,15 +2050,15 @@
                 "en-US": "HD Hyundai Electric",
                 "ja": "HD現代電機"
               },
-              "close": 554000.0,
-              "pct_change": -2.98,
-              "volume": 173720,
-              "turnover_usd": 71935360.16,
-              "as_of_date": "2026-12-22"
+              "close": 550000.0,
+              "pct_change": -0.72,
+              "volume": 87664,
+              "turnover_usd": 36003523.1,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.98,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.72,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -2092,15 +2077,15 @@
                 "en-US": "United Renewable Energy",
                 "ja": "United Renewable Energy"
               },
-              "close": 14.3,
-              "pct_change": 1.06,
-              "volume": 4684317,
-              "turnover_usd": 2024655.76,
-              "as_of_date": "2026-12-22"
+              "close": 13.8,
+              "pct_change": -3.5,
+              "volume": 6487718,
+              "turnover_usd": 2708121.78,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 1.06,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -3.5,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -2113,15 +2098,15 @@
                 "en-US": "LONGi",
                 "ja": "LONGi"
               },
-              "close": 10.6,
-              "pct_change": -0.84,
-              "volume": 54331964,
-              "turnover_usd": 86014522.42,
-              "as_of_date": "2026-12-22"
+              "close": 10.42,
+              "pct_change": -1.7,
+              "volume": 67526444,
+              "turnover_usd": 105116011.01,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.84,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.7,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -2136,8 +2121,8 @@
               },
               "close": 153.15,
               "pct_change": 2.43,
-              "volume": 2268000,
-              "turnover_usd": 347344186.16,
+              "volume": 2280600,
+              "turnover_usd": 349273876.08,
               "as_of_date": "2026-12-21"
             }
           ],
@@ -2161,36 +2146,21 @@
                 "en-US": "Century Iron & Steel",
                 "ja": "Century Iron & Steel"
               },
-              "close": 60.6,
-              "pct_change": -0.16,
-              "volume": 755186,
-              "turnover_usd": 1383233.24,
-              "as_of_date": "2026-12-22"
+              "close": 64.4,
+              "pct_change": 6.27,
+              "volume": 3971157,
+              "turnover_usd": 7735707.99,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.16,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 6.27,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
-          "tickers": [
-            {
-              "symbol": "GEV",
-              "name": {
-                "zh-TW": "GE Vernova",
-                "zh-CN": "GE Vernova",
-                "en-US": "GE Vernova",
-                "ja": "GEバーノバ"
-              },
-              "close": 822.17,
-              "pct_change": 0.55,
-              "volume": 2185300,
-              "turnover_usd": 1796688063.65,
-              "as_of_date": "2026-12-21"
-            }
-          ],
-          "weighted_change_pct": 0.55,
-          "as_of": "2026-12-21"
+          "tickers": [],
+          "weighted_change_pct": 0.0,
+          "as_of": null
         }
       }
     },
@@ -2209,15 +2179,15 @@
                 "en-US": "Delta Electronics",
                 "ja": "デルタ電子"
               },
-              "close": 1060.0,
-              "pct_change": -4.5,
-              "volume": 9385257,
-              "turnover_usd": 300691331.28,
-              "as_of_date": "2026-12-22"
+              "close": 990.0,
+              "pct_change": -6.6,
+              "volume": 11435597,
+              "turnover_usd": 342445267.99,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -4.5,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -6.6,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -2230,15 +2200,15 @@
                 "en-US": "CATL",
                 "ja": "CATL"
               },
-              "close": 207.76,
-              "pct_change": -0.5,
-              "volume": 39678301,
-              "turnover_usd": 1231191163.96,
-              "as_of_date": "2026-12-22"
+              "close": 209.72,
+              "pct_change": 0.94,
+              "volume": 37626228,
+              "turnover_usd": 1178847980.89,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.5,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.94,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -2272,15 +2242,15 @@
                 "en-US": "Panasonic",
                 "ja": "パナソニック"
               },
-              "close": 2933.5,
-              "pct_change": -2.22,
-              "volume": 8608200,
-              "turnover_usd": 156230460.67,
-              "as_of_date": "2026-12-22"
+              "close": 2937.5,
+              "pct_change": 0.14,
+              "volume": 5913800,
+              "turnover_usd": 107331308.62,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -2.22,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.14,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -2293,15 +2263,15 @@
                 "en-US": "Samsung SDI",
                 "ja": "サムスンSDI"
               },
-              "close": 441000.0,
-              "pct_change": -6.17,
-              "volume": 662512,
-              "turnover_usd": 218381163.43,
-              "as_of_date": "2026-12-22"
+              "close": 431500.0,
+              "pct_change": -2.15,
+              "volume": 490140,
+              "turnover_usd": 157929032.33,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -6.17,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.15,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -2320,11 +2290,11 @@
                 "en-US": "Chunghwa Telecom",
                 "ja": "中華電信"
               },
-              "close": 172.5,
-              "pct_change": 0.0,
-              "volume": 7410224,
-              "turnover_usd": 38635746.57,
-              "as_of_date": "2026-12-22"
+              "close": 169.5,
+              "pct_change": -1.74,
+              "volume": 9460195,
+              "turnover_usd": 48502812.64,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "3045.TW",
@@ -2334,15 +2304,15 @@
                 "en-US": "Taiwan Mobile",
                 "ja": "台湾大哥大"
               },
-              "close": 126.5,
-              "pct_change": -0.78,
-              "volume": 11002556,
-              "turnover_usd": 42068108.58,
-              "as_of_date": "2026-12-22"
+              "close": 125.5,
+              "pct_change": -0.79,
+              "volume": 7064631,
+              "turnover_usd": 26818244.21,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.41,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.4,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -2376,15 +2346,15 @@
                 "en-US": "NTT",
                 "ja": "NTT"
               },
-              "close": 179.6,
-              "pct_change": 0.34,
-              "volume": 116783700,
-              "turnover_usd": 129764485.72,
-              "as_of_date": "2026-12-22"
+              "close": 179.1,
+              "pct_change": -0.28,
+              "volume": 148240200,
+              "turnover_usd": 164037638.73,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.34,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.28,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -2397,15 +2367,15 @@
                 "en-US": "SK Telecom",
                 "ja": "SKテレコム"
               },
-              "close": 73000.0,
-              "pct_change": -0.82,
-              "volume": 680441,
-              "turnover_usd": 37127539.7,
-              "as_of_date": "2026-12-22"
+              "close": 73500.0,
+              "pct_change": 0.68,
+              "volume": 485848,
+              "turnover_usd": 26665441.96,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.82,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.68,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -2424,11 +2394,11 @@
                 "en-US": "OBI Pharma",
                 "ja": "OBI Pharma"
               },
-              "close": 132.5,
-              "pct_change": 9.96,
-              "volume": 1979059,
-              "turnover_usd": 7925807.0,
-              "as_of_date": "2026-12-22"
+              "close": 145.5,
+              "pct_change": 9.81,
+              "volume": 844529,
+              "turnover_usd": 3716847.08,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "1795.TW",
@@ -2438,15 +2408,15 @@
                 "en-US": "Lotus Pharmaceutical",
                 "ja": "Lotus Pharmaceutical"
               },
-              "close": 180.5,
-              "pct_change": 4.94,
-              "volume": 1745757,
-              "turnover_usd": 9524229.93,
-              "as_of_date": "2026-12-22"
+              "close": 183.0,
+              "pct_change": 1.39,
+              "volume": 1990364,
+              "turnover_usd": 11017440.92,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 7.22,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 3.51,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -2480,15 +2450,15 @@
                 "en-US": "Takeda",
                 "ja": "武田薬品"
               },
-              "close": 6993.0,
-              "pct_change": 1.92,
-              "volume": 3284900,
-              "turnover_usd": 142119265.24,
-              "as_of_date": "2026-12-22"
+              "close": 6920.0,
+              "pct_change": -1.04,
+              "volume": 3874600,
+              "turnover_usd": 165658942.56,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 1.92,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.04,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -2501,15 +2471,15 @@
                 "en-US": "Samsung Biologics",
                 "ja": "サムスンバイオロジクス"
               },
-              "close": 1405000.0,
-              "pct_change": 2.93,
-              "volume": 61834,
-              "turnover_usd": 64936145.01,
-              "as_of_date": "2026-12-22"
+              "close": 1440000.0,
+              "pct_change": 2.49,
+              "volume": 57582,
+              "turnover_usd": 61917051.24,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 2.93,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 2.49,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -2528,11 +2498,11 @@
                 "en-US": "Apex Medical",
                 "ja": "Apex Medical"
               },
-              "close": 24.95,
-              "pct_change": 0.0,
-              "volume": 92918,
-              "turnover_usd": 70071.16,
-              "as_of_date": "2026-12-22"
+              "close": 24.85,
+              "pct_change": -0.4,
+              "volume": 105750,
+              "turnover_usd": 79488.43,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "1786.TW",
@@ -2542,15 +2512,15 @@
                 "en-US": "Scivision Biotech",
                 "ja": "Scivision Biotech"
               },
-              "close": 44.05,
-              "pct_change": 0.34,
-              "volume": 139465,
-              "turnover_usd": 185686.36,
-              "as_of_date": "2026-12-22"
+              "close": 44.25,
+              "pct_change": 0.45,
+              "volume": 246927,
+              "turnover_usd": 330505.73,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.25,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.29,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -2584,15 +2554,15 @@
                 "en-US": "Terumo",
                 "ja": "テルモ"
               },
-              "close": 2639.0,
-              "pct_change": 1.17,
-              "volume": 4732300,
-              "turnover_usd": 77264310.06,
-              "as_of_date": "2026-12-22"
+              "close": 2712.5,
+              "pct_change": 2.79,
+              "volume": 6485000,
+              "turnover_usd": 108683006.43,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 1.17,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 2.79,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -2611,11 +2581,11 @@
                 "en-US": "Fubon Financial",
                 "ja": "富邦金融ホールディングス"
               },
-              "close": 128.0,
-              "pct_change": -1.16,
-              "volume": 22101692,
-              "turnover_usd": 85507530.73,
-              "as_of_date": "2026-12-22"
+              "close": 125.5,
+              "pct_change": -1.95,
+              "volume": 19183018,
+              "turnover_usd": 72821193.56,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2882.TW",
@@ -2625,15 +2595,15 @@
                 "en-US": "Cathay Financial",
                 "ja": "国泰金融ホールディングス"
               },
-              "close": 95.9,
-              "pct_change": -0.62,
-              "volume": 20394993,
-              "turnover_usd": 59116817.71,
-              "as_of_date": "2026-12-22"
+              "close": 94.2,
+              "pct_change": -1.77,
+              "volume": 23169222,
+              "turnover_usd": 66017560.53,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.94,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.87,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -2646,15 +2616,15 @@
                 "en-US": "ICBC",
                 "ja": "中国工商銀行"
               },
-              "close": 8.73,
-              "pct_change": 1.28,
-              "volume": 337785907,
-              "turnover_usd": 440419200.53,
-              "as_of_date": "2026-12-22"
+              "close": 8.81,
+              "pct_change": 0.92,
+              "volume": 396339048,
+              "turnover_usd": 521639008.26,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 1.28,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.92,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -2688,15 +2658,15 @@
                 "en-US": "MUFG",
                 "ja": "三菱UFJフィナンシャル・グループ"
               },
-              "close": 3042.0,
-              "pct_change": -0.13,
-              "volume": 28626700,
-              "turnover_usd": 538763007.49,
-              "as_of_date": "2026-12-22"
+              "close": 3030.0,
+              "pct_change": -0.39,
+              "volume": 23721000,
+              "turnover_usd": 444076241.12,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.13,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.39,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -2709,15 +2679,15 @@
                 "en-US": "KB Financial",
                 "ja": "KB金融"
               },
-              "close": 140100.0,
-              "pct_change": -0.07,
-              "volume": 633451,
-              "turnover_usd": 66333665.78,
-              "as_of_date": "2026-12-22"
+              "close": 142700.0,
+              "pct_change": 1.86,
+              "volume": 545522,
+              "turnover_usd": 58129591.45,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.07,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 1.86,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -2736,11 +2706,11 @@
                 "en-US": "Evergreen Marine",
                 "ja": "エバーグリーン海運"
               },
-              "close": 259.5,
-              "pct_change": -0.95,
-              "volume": 5607359,
-              "turnover_usd": 43980949.09,
-              "as_of_date": "2026-12-22"
+              "close": 256.5,
+              "pct_change": -1.16,
+              "volume": 5416078,
+              "turnover_usd": 42021293.08,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2609.TW",
@@ -2750,15 +2720,15 @@
                 "en-US": "Yang Ming Marine",
                 "ja": "陽明海運"
               },
-              "close": 60.8,
-              "pct_change": 0.83,
-              "volume": 11211479,
-              "turnover_usd": 20603232.08,
-              "as_of_date": "2026-12-22"
+              "close": 60.2,
+              "pct_change": -0.99,
+              "volume": 9788060,
+              "turnover_usd": 17823387.63,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.39,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.11,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -2792,15 +2762,15 @@
                 "en-US": "NYK Line",
                 "ja": "日本郵船"
               },
-              "close": 6900.0,
-              "pct_change": 1.71,
-              "volume": 2168600,
-              "turnover_usd": 92575446.7,
-              "as_of_date": "2026-12-22"
+              "close": 6979.0,
+              "pct_change": 1.14,
+              "volume": 1856000,
+              "turnover_usd": 80030049.67,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 1.71,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 1.14,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -2813,15 +2783,15 @@
                 "en-US": "HMM",
                 "ja": "HMM"
               },
-              "close": 23650.0,
-              "pct_change": 1.5,
-              "volume": 554333,
-              "turnover_usd": 9799066.73,
-              "as_of_date": "2026-12-22"
+              "close": 24050.0,
+              "pct_change": 1.69,
+              "volume": 840119,
+              "turnover_usd": 15087487.22,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 1.5,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 1.69,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -2840,11 +2810,11 @@
                 "en-US": "U-Ming Marine",
                 "ja": "U-Ming Marine"
               },
-              "close": 67.9,
-              "pct_change": 0.0,
-              "volume": 1750791,
-              "turnover_usd": 3593130.27,
-              "as_of_date": "2026-12-22"
+              "close": 66.5,
+              "pct_change": -2.06,
+              "volume": 1656337,
+              "turnover_usd": 3331712.22,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2615.TW",
@@ -2854,15 +2824,15 @@
                 "en-US": "Wan Hai Lines",
                 "ja": "萬海航運"
               },
-              "close": 105.0,
-              "pct_change": 0.96,
-              "volume": 8112935,
-              "turnover_usd": 25747565.32,
-              "as_of_date": "2026-12-22"
+              "close": 102.5,
+              "pct_change": -2.38,
+              "volume": 4725913,
+              "turnover_usd": 14652330.99,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.84,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.32,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -2902,11 +2872,11 @@
                 "en-US": "China Airlines",
                 "ja": "チャイナエアライン"
               },
-              "close": 21.55,
-              "pct_change": -1.6,
-              "volume": 15169102,
-              "turnover_usd": 9880433.6,
-              "as_of_date": "2026-12-22"
+              "close": 21.05,
+              "pct_change": -2.32,
+              "volume": 18503107,
+              "turnover_usd": 11781317.97,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2618.TW",
@@ -2916,15 +2886,15 @@
                 "en-US": "EVA Air",
                 "ja": "エバー航空"
               },
-              "close": 46.75,
-              "pct_change": -1.89,
-              "volume": 46177738,
-              "turnover_usd": 65250394.78,
-              "as_of_date": "2026-12-22"
+              "close": 45.7,
+              "pct_change": -2.25,
+              "volume": 42173146,
+              "turnover_usd": 58297420.58,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -1.85,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.26,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -2958,15 +2928,15 @@
                 "en-US": "JAL",
                 "ja": "日本航空"
               },
-              "close": 3751.0,
-              "pct_change": 1.27,
-              "volume": 1599400,
-              "turnover_usd": 37116877.02,
-              "as_of_date": "2026-12-22"
+              "close": 3686.0,
+              "pct_change": -1.73,
+              "volume": 1631000,
+              "turnover_usd": 37144217.03,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 1.27,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -1.73,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -2980,14 +2950,14 @@
                 "ja": "大韓航空"
               },
               "close": 29800.0,
-              "pct_change": 0.51,
-              "volume": 1612878,
-              "turnover_usd": 35925317.83,
-              "as_of_date": "2026-12-22"
+              "pct_change": 0.0,
+              "volume": 1726679,
+              "turnover_usd": 38422790.17,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.51,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.0,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -3006,11 +2976,11 @@
                 "en-US": "China Steel",
                 "ja": "中国鋼鉄"
               },
-              "close": 17.4,
-              "pct_change": -0.85,
-              "volume": 11261804,
-              "turnover_usd": 5922786.48,
-              "as_of_date": "2026-12-22"
+              "close": 17.35,
+              "pct_change": -0.29,
+              "volume": 15690612,
+              "turnover_usd": 8234486.17,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "2027.TW",
@@ -3020,15 +2990,15 @@
                 "en-US": "Ta Chen Stainless Pipe",
                 "ja": "Ta Chen"
               },
-              "close": 47.25,
-              "pct_change": 0.43,
-              "volume": 7775764,
-              "turnover_usd": 11104877.11,
-              "as_of_date": "2026-12-22"
+              "close": 46.9,
+              "pct_change": -0.74,
+              "volume": 6158536,
+              "turnover_usd": 8736701.02,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.02,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.52,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -3041,15 +3011,15 @@
                 "en-US": "Baosteel",
                 "ja": "宝山鋼鉄"
               },
-              "close": 6.03,
-              "pct_change": -0.33,
-              "volume": 56039602,
-              "turnover_usd": 50468786.99,
-              "as_of_date": "2026-12-22"
+              "close": 5.98,
+              "pct_change": -0.83,
+              "volume": 88236127,
+              "turnover_usd": 78826980.68,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.33,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.83,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -3083,15 +3053,15 @@
                 "en-US": "Nippon Steel",
                 "ja": "日本製鉄"
               },
-              "close": 695.0,
-              "pct_change": 1.58,
-              "volume": 31495400,
-              "turnover_usd": 135425112.52,
-              "as_of_date": "2026-12-22"
+              "close": 694.8,
+              "pct_change": -0.03,
+              "volume": 29101700,
+              "turnover_usd": 124928083.55,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 1.58,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.03,
+          "as_of": "2026-12-23"
         },
         "KR": {
           "market_label": "韓股",
@@ -3104,15 +3074,15 @@
                 "en-US": "POSCO Holdings",
                 "ja": "POSCOホールディングス"
               },
-              "close": 273500.0,
-              "pct_change": 0.0,
-              "volume": 149475,
-              "turnover_usd": 30556860.37,
-              "as_of_date": "2026-12-22"
+              "close": 279000.0,
+              "pct_change": 2.01,
+              "volume": 201277,
+              "turnover_usd": 41933332.9,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.0,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 2.01,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -3131,11 +3101,11 @@
                 "en-US": "Formosa Plastics",
                 "ja": "台湾プラスチック"
               },
-              "close": 58.6,
-              "pct_change": -4.09,
-              "volume": 17372929,
-              "turnover_usd": 30770852.08,
-              "as_of_date": "2026-12-22"
+              "close": 58.2,
+              "pct_change": -0.68,
+              "volume": 15255818,
+              "turnover_usd": 26856883.92,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "1303.TW",
@@ -3145,15 +3115,15 @@
                 "en-US": "Nan Ya Plastics",
                 "ja": "南亜プラスチック"
               },
-              "close": 191.0,
-              "pct_change": -4.98,
-              "volume": 79186600,
-              "turnover_usd": 457144960.51,
-              "as_of_date": "2026-12-22"
+              "close": 183.5,
+              "pct_change": -3.93,
+              "volume": 87156717,
+              "turnover_usd": 483764576.68,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -4.92,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -3.76,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -3166,15 +3136,15 @@
                 "en-US": "Sinopec",
                 "ja": "中国石油化工"
               },
-              "close": 5.77,
-              "pct_change": 0.52,
-              "volume": 170409872,
-              "turnover_usd": 146852403.57,
-              "as_of_date": "2026-12-22"
+              "close": 5.88,
+              "pct_change": 1.91,
+              "volume": 191611670,
+              "turnover_usd": 168316448.98,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.52,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 1.91,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -3208,15 +3178,15 @@
                 "en-US": "LG Chem",
                 "ja": "LG化学"
               },
-              "close": 266500.0,
-              "pct_change": 0.38,
-              "volume": 114911,
-              "turnover_usd": 22889781.88,
-              "as_of_date": "2026-12-22"
+              "close": 265000.0,
+              "pct_change": -0.56,
+              "volume": 103319,
+              "turnover_usd": 20444999.11,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.38,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.56,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -3235,11 +3205,11 @@
                 "en-US": "Taiwan Cement",
                 "ja": "台湾セメント"
               },
-              "close": 23.65,
-              "pct_change": -1.25,
-              "volume": 8465668,
-              "turnover_usd": 6051475.0,
-              "as_of_date": "2026-12-22"
+              "close": 23.45,
+              "pct_change": -0.85,
+              "volume": 9044141,
+              "turnover_usd": 6415157.43,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "1102.TW",
@@ -3249,15 +3219,15 @@
                 "en-US": "Asia Cement",
                 "ja": "アジアセメント"
               },
-              "close": 32.1,
-              "pct_change": -0.16,
-              "volume": 3310491,
-              "turnover_usd": 3211931.66,
-              "as_of_date": "2026-12-22"
+              "close": 31.85,
+              "pct_change": -0.78,
+              "volume": 4841729,
+              "turnover_usd": 4664520.99,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.87,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.82,
+          "as_of": "2026-12-23"
         },
         "CN": {
           "market_label": "中股",
@@ -3270,15 +3240,15 @@
                 "en-US": "Conch Cement",
                 "ja": "海螺セメント"
               },
-              "close": 17.82,
-              "pct_change": 0.22,
-              "volume": 15548958,
-              "turnover_usd": 41382762.63,
-              "as_of_date": "2026-12-22"
+              "close": 17.99,
+              "pct_change": 0.95,
+              "volume": 21299532,
+              "turnover_usd": 57243804.32,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 0.22,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": 0.95,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -3297,11 +3267,11 @@
                 "en-US": "Nan Fang Textile",
                 "ja": "Nan Fang Textile"
               },
-              "close": 10.8,
-              "pct_change": -0.46,
-              "volume": 527746,
-              "turnover_usd": 172273.15,
-              "as_of_date": "2026-12-22"
+              "close": 10.7,
+              "pct_change": -0.93,
+              "volume": 621396,
+              "turnover_usd": 201117.27,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "1477.TW",
@@ -3311,15 +3281,15 @@
                 "en-US": "Makalot Industrial",
                 "ja": "Makalot"
               },
-              "close": 298.0,
-              "pct_change": 2.05,
-              "volume": 1519516,
-              "turnover_usd": 13686437.37,
-              "as_of_date": "2026-12-22"
+              "close": 290.5,
+              "pct_change": -2.52,
+              "volume": 546931,
+              "turnover_usd": 4805911.94,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": 2.02,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -2.45,
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -3338,11 +3308,11 @@
                 "en-US": "Uni-President",
                 "ja": "統一企業"
               },
-              "close": 77.2,
+              "close": 77.0,
               "pct_change": -0.26,
-              "volume": 9022807,
-              "turnover_usd": 21053670.61,
-              "as_of_date": "2026-12-22"
+              "volume": 8163651,
+              "turnover_usd": 19013947.4,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "1201.TW",
@@ -3352,15 +3322,15 @@
                 "en-US": "Wei Chuan",
                 "ja": "味全"
               },
-              "close": 10.6,
-              "pct_change": 0.47,
-              "volume": 213626,
-              "turnover_usd": 68442.97,
-              "as_of_date": "2026-12-22"
+              "close": 10.5,
+              "pct_change": -0.94,
+              "volume": 381827,
+              "turnover_usd": 121269.91,
+              "as_of_date": "2026-12-23"
             }
           ],
           "weighted_change_pct": -0.26,
-          "as_of": "2026-12-22"
+          "as_of": "2026-12-23"
         }
       }
     },
@@ -3379,11 +3349,11 @@
                 "en-US": "President Chain Store (7-Eleven TW)",
                 "ja": "統一超商"
               },
-              "close": 201.0,
+              "close": 200.0,
               "pct_change": -0.5,
-              "volume": 1320348,
-              "turnover_usd": 8021458.53,
-              "as_of_date": "2026-12-22"
+              "volume": 1477980,
+              "turnover_usd": 8941197.45,
+              "as_of_date": "2026-12-23"
             },
             {
               "symbol": "5903.TWO",
@@ -3393,15 +3363,15 @@
                 "en-US": "FamilyMart Taiwan",
                 "ja": "ファミリーマート台湾"
               },
-              "close": 188.0,
-              "pct_change": -0.53,
-              "volume": 89342,
-              "turnover_usd": 507671.04,
-              "as_of_date": "2026-12-22"
+              "close": 188.5,
+              "pct_change": 0.27,
+              "volume": 9109,
+              "turnover_usd": 51937.28,
+              "as_of_date": "2026-12-23"
             }
           ],
-          "weighted_change_pct": -0.5,
-          "as_of": "2026-12-22"
+          "weighted_change_pct": -0.49,
+          "as_of": "2026-12-23"
         },
         "US": {
           "market_label": "美股",
@@ -3429,1366 +3399,1366 @@
   ],
   "momentum_ranking": [
     {
-      "sector": "工業電腦",
-      "sector_id": "industrial_pc",
-      "momentum_score": 67.6,
-      "weighted_change_pct": -3.43,
-      "turnover_usd": 320434254.9,
-      "vol_surge": 3.11,
-      "price_mom": -3.43,
-      "weight_pct": 0.2,
+      "sector": "風電",
+      "sector_id": "wind_power",
+      "momentum_score": 82.1,
+      "weighted_change_pct": 6.27,
+      "turnover_usd": 7735707.99,
+      "vol_surge": 2.43,
+      "price_mom": 6.27,
+      "weight_pct": 0.0,
       "history_scores": [
-        55.2,
-        57.4,
-        100.0,
-        100.0,
-        67.6
-      ]
-    },
-    {
-      "sector": "IC載板",
-      "sector_id": "ic_substrate",
-      "momentum_score": 54.2,
-      "weighted_change_pct": -9.57,
-      "turnover_usd": 686020149.25,
-      "vol_surge": 0.71,
-      "price_mom": -9.57,
-      "weight_pct": 0.4,
-      "history_scores": [
-        52.3,
-        48.5,
-        21.0,
-        14.8,
-        54.2
+        13.5,
+        0.7,
+        0.4,
+        0.9,
+        82.1
       ]
     },
     {
       "sector": "LED",
       "sector_id": "led",
-      "momentum_score": 47.4,
-      "weighted_change_pct": -5.7,
-      "turnover_usd": 216769178.13,
-      "vol_surge": 1.43,
-      "price_mom": -5.7,
+      "momentum_score": 60.8,
+      "weighted_change_pct": -9.73,
+      "turnover_usd": 126666651.27,
+      "vol_surge": 0.87,
+      "price_mom": -9.73,
       "weight_pct": 0.1,
       "history_scores": [
-        80.9,
-        69.2,
-        43.8,
-        43.9,
-        47.4
+        72.9,
+        43.7,
+        44.5,
+        48.2,
+        60.8
       ]
     },
     {
-      "sector": "電動車供應鏈",
-      "sector_id": "ev_supply_chain",
-      "momentum_score": 38.8,
-      "weighted_change_pct": -5.64,
-      "turnover_usd": 11260902685.16,
-      "vol_surge": 0.99,
-      "price_mom": -5.64,
-      "weight_pct": 7.1,
+      "sector": "IC載板",
+      "sector_id": "ic_substrate",
+      "momentum_score": 58.6,
+      "weighted_change_pct": -9.37,
+      "turnover_usd": 649324739.18,
+      "vol_surge": 0.86,
+      "price_mom": -9.37,
+      "weight_pct": 0.4,
       "history_scores": [
-        21.5,
-        14.6,
-        5.9,
-        8.3,
-        38.8
-      ]
-    },
-    {
-      "sector": "儲能",
-      "sector_id": "energy_storage",
-      "momentum_score": 35.2,
-      "weighted_change_pct": -5.68,
-      "turnover_usd": 1948720122.2,
-      "vol_surge": 0.79,
-      "price_mom": -5.68,
-      "weight_pct": 1.2,
-      "history_scores": [
-        17.8,
-        17.3,
-        3.7,
-        5.7,
-        35.2
-      ]
-    },
-    {
-      "sector": "散熱液冷",
-      "sector_id": "thermal_cooling",
-      "momentum_score": 32.4,
-      "weighted_change_pct": -5.56,
-      "turnover_usd": 1670284486.7,
-      "vol_surge": 0.68,
-      "price_mom": -5.56,
-      "weight_pct": 1.1,
-      "history_scores": [
-        46.0,
-        36.2,
-        5.5,
-        16.7,
-        32.4
-      ]
-    },
-    {
-      "sector": "AI伺服器與雲端基建",
-      "sector_id": "ai_server_cloud_infra",
-      "momentum_score": 32.2,
-      "weighted_change_pct": -5.13,
-      "turnover_usd": 4543653735.8,
-      "vol_surge": 0.79,
-      "price_mom": -5.13,
-      "weight_pct": 2.9,
-      "history_scores": [
-        24.9,
-        40.1,
-        13.7,
-        18.6,
-        32.2
-      ]
-    },
-    {
-      "sector": "記憶體",
-      "sector_id": "memory",
-      "momentum_score": 32.0,
-      "weighted_change_pct": -4.31,
-      "turnover_usd": 27112844162.06,
-      "vol_surge": 1.0,
-      "price_mom": -4.31,
-      "weight_pct": 17.2,
-      "history_scores": [
-        37.7,
-        61.4,
-        12.7,
-        28.4,
-        32.0
-      ]
-    },
-    {
-      "sector": "網通設備",
-      "sector_id": "networking_equipment",
-      "momentum_score": 30.6,
-      "weighted_change_pct": -2.05,
-      "turnover_usd": 7103281443.39,
-      "vol_surge": 1.55,
-      "price_mom": -2.05,
-      "weight_pct": 4.5,
-      "history_scores": [
-        66.5,
-        67.3,
-        20.3,
-        51.7,
-        30.6
-      ]
-    },
-    {
-      "sector": "被動元件",
-      "sector_id": "passive_components",
-      "momentum_score": 29.3,
-      "weighted_change_pct": -5.18,
-      "turnover_usd": 1016385644.05,
-      "vol_surge": 0.62,
-      "price_mom": -5.18,
-      "weight_pct": 0.6,
-      "history_scores": [
-        33.5,
-        38.5,
-        5.9,
-        14.8,
-        29.3
-      ]
-    },
-    {
-      "sector": "電源供應器",
-      "sector_id": "power_supply",
-      "momentum_score": 28.3,
-      "weighted_change_pct": -3.91,
-      "turnover_usd": 1776469490.71,
-      "vol_surge": 0.92,
-      "price_mom": -3.91,
-      "weight_pct": 1.1,
-      "history_scores": [
-        46.0,
-        47.7,
-        16.3,
-        33.4,
-        28.3
+        51.5,
+        20.8,
+        15.8,
+        55.1,
+        58.6
       ]
     },
     {
       "sector": "PCB印刷電路板",
       "sector_id": "pcb",
-      "momentum_score": 24.8,
-      "weighted_change_pct": -3.32,
-      "turnover_usd": 1326378685.05,
-      "vol_surge": 0.9,
-      "price_mom": -3.32,
+      "momentum_score": 42.7,
+      "weighted_change_pct": -5.96,
+      "turnover_usd": 1302004162.89,
+      "vol_surge": 0.93,
+      "price_mom": -5.96,
       "weight_pct": 0.8,
       "history_scores": [
-        37.2,
-        82.2,
-        6.4,
-        22.2,
-        24.8
+        81.7,
+        5.3,
+        19.2,
+        30.4,
+        42.7
+      ]
+    },
+    {
+      "sector": "電源供應器",
+      "sector_id": "power_supply",
+      "momentum_score": 40.8,
+      "weighted_change_pct": -5.82,
+      "turnover_usd": 1913470998.93,
+      "vol_surge": 0.88,
+      "price_mom": -5.82,
+      "weight_pct": 1.2,
+      "history_scores": [
+        36.2,
+        12.2,
+        40.6,
+        32.6,
+        40.8
       ]
     },
     {
       "sector": "先進封裝",
       "sector_id": "advanced_packaging",
-      "momentum_score": 24.0,
-      "weighted_change_pct": -3.72,
-      "turnover_usd": 785628124.81,
-      "vol_surge": 0.75,
-      "price_mom": -3.72,
+      "momentum_score": 36.6,
+      "weighted_change_pct": -5.48,
+      "turnover_usd": 714931196.95,
+      "vol_surge": 0.78,
+      "price_mom": -5.48,
       "weight_pct": 0.5,
       "history_scores": [
-        20.6,
-        41.5,
+        40.0,
         10.9,
-        25.1,
-        24.0
+        24.6,
+        28.1,
+        36.6
       ]
     },
     {
-      "sector": "晶圓代工",
-      "sector_id": "wafer_foundry",
-      "momentum_score": 23.4,
-      "weighted_change_pct": -3.57,
-      "turnover_usd": 8905808106.15,
-      "vol_surge": 0.76,
-      "price_mom": -3.57,
-      "weight_pct": 5.6,
+      "sector": "網通設備",
+      "sector_id": "networking_equipment",
+      "momentum_score": 36.2,
+      "weighted_change_pct": -2.26,
+      "turnover_usd": 7231881070.61,
+      "vol_surge": 1.43,
+      "price_mom": -2.26,
+      "weight_pct": 4.6,
       "history_scores": [
-        16.1,
-        27.9,
-        6.2,
-        27.6,
-        23.4
+        69.7,
+        14.0,
+        45.2,
+        37.1,
+        36.2
       ]
     },
     {
-      "sector": "手機組裝/蘋果供應鏈",
-      "sector_id": "smartphone_apple_supply_chain",
-      "momentum_score": 23.0,
-      "weighted_change_pct": -3.58,
-      "turnover_usd": 16009494795.05,
-      "vol_surge": 0.74,
-      "price_mom": -3.58,
-      "weight_pct": 10.1,
+      "sector": "工業電腦",
+      "sector_id": "industrial_pc",
+      "momentum_score": 31.7,
+      "weighted_change_pct": -0.59,
+      "turnover_usd": 182094577.57,
+      "vol_surge": 1.6,
+      "price_mom": -0.59,
+      "weight_pct": 0.1,
       "history_scores": [
-        21.5,
-        41.5,
-        9.3,
-        35.3,
-        23.0
-      ]
-    },
-    {
-      "sector": "半導體設備",
-      "sector_id": "semiconductor_equipment",
-      "momentum_score": 22.2,
-      "weighted_change_pct": -3.02,
-      "turnover_usd": 5892050708.58,
-      "vol_surge": 0.85,
-      "price_mom": -3.02,
-      "weight_pct": 3.7,
-      "history_scores": [
-        36.5,
-        58.6,
-        6.6,
-        13.3,
-        22.2
-      ]
-    },
-    {
-      "sector": "零售通路",
-      "sector_id": "retail",
-      "momentum_score": 19.7,
-      "weighted_change_pct": -0.97,
-      "turnover_usd": 374206061.36,
-      "vol_surge": 1.29,
-      "price_mom": -0.97,
-      "weight_pct": 0.2,
-      "history_scores": [
-        16.9,
-        16.8,
-        1.4,
-        9.5,
-        19.7
+        61.7,
+        100.0,
+        99.6,
+        67.8,
+        31.7
       ]
     },
     {
       "sector": "光通訊與光模組",
       "sector_id": "optical_communication",
-      "momentum_score": 18.7,
-      "weighted_change_pct": -2.69,
-      "turnover_usd": 1764192082.63,
-      "vol_surge": 0.76,
-      "price_mom": -2.69,
+      "momentum_score": 25.4,
+      "weighted_change_pct": -3.96,
+      "turnover_usd": 1760179979.39,
+      "vol_surge": 0.65,
+      "price_mom": -3.96,
       "weight_pct": 1.1,
       "history_scores": [
-        13.7,
-        28.6,
-        51.3,
-        16.2,
-        18.7
-      ]
-    },
-    {
-      "sector": "生技新藥",
-      "sector_id": "biotech_pharma",
-      "momentum_score": 18.5,
-      "weighted_change_pct": 2.72,
-      "turnover_usd": 1295452174.11,
-      "vol_surge": 0.74,
-      "price_mom": 2.72,
-      "weight_pct": 0.8,
-      "history_scores": [
-        41.2,
-        39.9,
-        13.4,
-        5.9,
-        18.5
-      ]
-    },
-    {
-      "sector": "重電與電網",
-      "sector_id": "heavy_electric_grid",
-      "momentum_score": 18.1,
-      "weighted_change_pct": -1.92,
-      "turnover_usd": 2236507380.73,
-      "vol_surge": 0.94,
-      "price_mom": -1.92,
-      "weight_pct": 1.4,
-      "history_scores": [
-        31.2,
-        49.7,
-        20.3,
-        27.9,
-        18.1
-      ]
-    },
-    {
-      "sector": "半導體材料",
-      "sector_id": "semiconductor_materials",
-      "momentum_score": 16.3,
-      "weighted_change_pct": -1.91,
-      "turnover_usd": 518234983.67,
-      "vol_surge": 0.85,
-      "price_mom": -1.91,
-      "weight_pct": 0.3,
-      "history_scores": [
-        10.4,
-        47.6,
-        11.7,
-        10.0,
-        16.3
-      ]
-    },
-    {
-      "sector": "IC設計",
-      "sector_id": "ic_design",
-      "momentum_score": 12.9,
-      "weighted_change_pct": -1.18,
-      "turnover_usd": 46099789928.56,
-      "vol_surge": 0.87,
-      "price_mom": -1.18,
-      "weight_pct": 29.2,
-      "history_scores": [
-        14.3,
-        35.9,
-        16.1,
-        19.6,
-        12.9
-      ]
-    },
-    {
-      "sector": "貨櫃航運",
-      "sector_id": "container_shipping",
-      "momentum_score": 12.2,
-      "weighted_change_pct": 1.47,
-      "turnover_usd": 225862612.71,
-      "vol_surge": 0.75,
-      "price_mom": 1.47,
-      "weight_pct": 0.1,
-      "history_scores": [
-        4.7,
-        19.3,
-        4.6,
-        18.2,
-        12.2
-      ]
-    },
-    {
-      "sector": "遊戲與數位內容",
-      "sector_id": "gaming_digital_content",
-      "momentum_score": 11.5,
-      "weighted_change_pct": -0.69,
-      "turnover_usd": 1332882293.39,
-      "vol_surge": 0.93,
-      "price_mom": -0.69,
-      "weight_pct": 0.8,
-      "history_scores": [
-        19.8,
-        28.7,
-        30.2,
-        27.2,
-        11.5
-      ]
-    },
-    {
-      "sector": "塑化",
-      "sector_id": "petrochemicals",
-      "momentum_score": 11.2,
-      "weighted_change_pct": -1.4,
-      "turnover_usd": 835132894.2,
-      "vol_surge": 0.72,
-      "price_mom": -1.4,
-      "weight_pct": 0.5,
-      "history_scores": [
-        51.5,
-        33.0,
-        32.4,
-        15.0,
-        11.2
-      ]
-    },
-    {
-      "sector": "紡織",
-      "sector_id": "textiles",
-      "momentum_score": 11.2,
-      "weighted_change_pct": 2.02,
-      "turnover_usd": 13858710.52,
-      "vol_surge": 0.55,
-      "price_mom": 2.02,
-      "weight_pct": 0.0,
-      "history_scores": [
-        29.7,
-        72.8,
-        7.2,
-        21.7,
-        11.2
-      ]
-    },
-    {
-      "sector": "面板顯示器",
-      "sector_id": "display_panel",
-      "momentum_score": 10.3,
-      "weighted_change_pct": -1.67,
-      "turnover_usd": 420616816.56,
-      "vol_surge": 0.6,
-      "price_mom": -1.67,
-      "weight_pct": 0.3,
-      "history_scores": [
-        45.6,
-        26.6,
-        3.3,
-        9.1,
-        10.3
-      ]
-    },
-    {
-      "sector": "筆電代工",
-      "sector_id": "notebook_odm",
-      "momentum_score": 9.8,
-      "weighted_change_pct": 0.43,
-      "turnover_usd": 516519294.34,
-      "vol_surge": 0.92,
-      "price_mom": 0.43,
-      "weight_pct": 0.3,
-      "history_scores": [
-        19.2,
-        23.1,
-        37.1,
-        19.2,
-        9.8
-      ]
-    },
-    {
-      "sector": "車用電子",
-      "sector_id": "automotive_electronics",
-      "momentum_score": 9.7,
-      "weighted_change_pct": 0.63,
-      "turnover_usd": 1506790437.34,
-      "vol_surge": 0.86,
-      "price_mom": 0.63,
-      "weight_pct": 1.0,
-      "history_scores": [
-        14.9,
-        27.3,
-        36.1,
-        52.4,
-        9.7
+        18.1,
+        13.6,
+        61.1,
+        14.4,
+        25.4
       ]
     },
     {
       "sector": "醫療器材",
       "sector_id": "medical_devices",
-      "momentum_score": 8.7,
-      "weighted_change_pct": 1.07,
-      "turnover_usd": 820093393.14,
-      "vol_surge": 0.68,
-      "price_mom": 1.07,
+      "momentum_score": 25.2,
+      "weighted_change_pct": 2.65,
+      "turnover_usd": 851666326.13,
+      "vol_surge": 0.91,
+      "price_mom": 2.65,
       "weight_pct": 0.5,
       "history_scores": [
-        11.8,
-        1.4,
-        6.3,
-        15.5,
-        8.7
+        0.4,
+        7.8,
+        9.7,
+        18.0,
+        25.2
+      ]
+    },
+    {
+      "sector": "半導體設備",
+      "sector_id": "semiconductor_equipment",
+      "momentum_score": 21.6,
+      "weighted_change_pct": -2.57,
+      "turnover_usd": 5693277225.58,
+      "vol_surge": 0.79,
+      "price_mom": -2.57,
+      "weight_pct": 3.7,
+      "history_scores": [
+        54.0,
+        6.4,
+        8.5,
+        31.7,
+        21.6
       ]
     },
     {
       "sector": "鋼鐵",
       "sector_id": "steel",
-      "momentum_score": 8.2,
-      "weighted_change_pct": 0.53,
-      "turnover_usd": 767880858.02,
-      "vol_surge": 0.8,
-      "price_mom": 0.53,
+      "momentum_score": 19.1,
+      "weighted_change_pct": 1.43,
+      "turnover_usd": 797062018.88,
+      "vol_surge": 0.92,
+      "price_mom": 1.43,
       "weight_pct": 0.5,
       "history_scores": [
-        10.7,
+        20.5,
+        14.3,
+        7.8,
+        14.0,
+        19.1
+      ]
+    },
+    {
+      "sector": "電動車供應鏈",
+      "sector_id": "ev_supply_chain",
+      "momentum_score": 18.3,
+      "weighted_change_pct": -2.02,
+      "turnover_usd": 11180784040.56,
+      "vol_surge": 0.77,
+      "price_mom": -2.02,
+      "weight_pct": 7.2,
+      "history_scores": [
+        18.4,
+        6.8,
+        4.9,
+        40.0,
+        18.3
+      ]
+    },
+    {
+      "sector": "車用電子",
+      "sector_id": "automotive_electronics",
+      "momentum_score": 17.8,
+      "weighted_change_pct": -1.69,
+      "turnover_usd": 1756727215.99,
+      "vol_surge": 0.81,
+      "price_mom": -1.69,
+      "weight_pct": 1.1,
+      "history_scores": [
+        26.1,
+        35.5,
+        52.1,
+        14.7,
+        17.8
+      ]
+    },
+    {
+      "sector": "儲能",
+      "sector_id": "energy_storage",
+      "momentum_score": 17.0,
+      "weighted_change_pct": -2.1,
+      "turnover_usd": 1828779592.68,
+      "vol_surge": 0.7,
+      "price_mom": -2.1,
+      "weight_pct": 1.2,
+      "history_scores": [
+        11.4,
+        5.4,
+        7.1,
+        37.0,
+        17.0
+      ]
+    },
+    {
+      "sector": "筆電代工",
+      "sector_id": "notebook_odm",
+      "momentum_score": 16.9,
+      "weighted_change_pct": 1.05,
+      "turnover_usd": 505747698.44,
+      "vol_surge": 0.91,
+      "price_mom": 1.05,
+      "weight_pct": 0.3,
+      "history_scores": [
+        23.4,
+        38.5,
         15.9,
-        15.0,
-        10.5,
-        8.2
+        15.6,
+        16.9
+      ]
+    },
+    {
+      "sector": "塑化",
+      "sector_id": "petrochemicals",
+      "momentum_score": 15.8,
+      "weighted_change_pct": -1.68,
+      "turnover_usd": 876857804.83,
+      "vol_surge": 0.74,
+      "price_mom": -1.68,
+      "weight_pct": 0.6,
+      "history_scores": [
+        30.4,
+        34.8,
+        11.5,
+        18.4,
+        15.8
+      ]
+    },
+    {
+      "sector": "記憶體",
+      "sector_id": "memory",
+      "momentum_score": 15.0,
+      "weighted_change_pct": 0.44,
+      "turnover_usd": 28199533913.92,
+      "vol_surge": 0.96,
+      "price_mom": 0.44,
+      "weight_pct": 18.1,
+      "history_scores": [
+        65.5,
+        11.9,
+        28.1,
+        37.2,
+        15.0
+      ]
+    },
+    {
+      "sector": "貨櫃航運",
+      "sector_id": "container_shipping",
+      "momentum_score": 14.8,
+      "weighted_change_pct": 1.33,
+      "turnover_usd": 213866135.71,
+      "vol_surge": 0.77,
+      "price_mom": 1.33,
+      "weight_pct": 0.1,
+      "history_scores": [
+        20.2,
+        5.4,
+        17.8,
+        12.6,
+        14.8
+      ]
+    },
+    {
+      "sector": "手機組裝/蘋果供應鏈",
+      "sector_id": "smartphone_apple_supply_chain",
+      "momentum_score": 14.3,
+      "weighted_change_pct": 1.04,
+      "turnover_usd": 16333089081.84,
+      "vol_surge": 0.81,
+      "price_mom": 1.04,
+      "weight_pct": 10.5,
+      "history_scores": [
+        40.7,
+        8.7,
+        29.7,
+        33.3,
+        14.3
+      ]
+    },
+    {
+      "sector": "IC設計",
+      "sector_id": "ic_design",
+      "momentum_score": 14.2,
+      "weighted_change_pct": -1.46,
+      "turnover_usd": 46589687095.34,
+      "vol_surge": 0.72,
+      "price_mom": -1.46,
+      "weight_pct": 29.9,
+      "history_scores": [
+        25.0,
+        30.2,
+        30.7,
+        18.7,
+        14.2
+      ]
+    },
+    {
+      "sector": "晶圓代工",
+      "sector_id": "wafer_foundry",
+      "momentum_score": 14.1,
+      "weighted_change_pct": 0.96,
+      "turnover_usd": 9144766867.04,
+      "vol_surge": 0.82,
+      "price_mom": 0.96,
+      "weight_pct": 5.9,
+      "history_scores": [
+        29.8,
+        5.7,
+        27.7,
+        26.9,
+        14.1
+      ]
+    },
+    {
+      "sector": "遊戲與數位內容",
+      "sector_id": "gaming_digital_content",
+      "momentum_score": 14.0,
+      "weighted_change_pct": 0.73,
+      "turnover_usd": 1247485503.16,
+      "vol_surge": 0.86,
+      "price_mom": 0.73,
+      "weight_pct": 0.8,
+      "history_scores": [
+        31.8,
+        30.1,
+        25.3,
+        14.9,
+        14.0
+      ]
+    },
+    {
+      "sector": "重電與電網",
+      "sector_id": "heavy_electric_grid",
+      "momentum_score": 14.0,
+      "weighted_change_pct": -1.28,
+      "turnover_usd": 371113164.51,
+      "vol_surge": 0.75,
+      "price_mom": -1.28,
+      "weight_pct": 0.2,
+      "history_scores": [
+        54.4,
+        23.6,
+        28.7,
+        20.8,
+        14.0
+      ]
+    },
+    {
+      "sector": "被動元件",
+      "sector_id": "passive_components",
+      "momentum_score": 13.7,
+      "weighted_change_pct": -1.76,
+      "turnover_usd": 1014542598.67,
+      "vol_surge": 0.64,
+      "price_mom": -1.76,
+      "weight_pct": 0.7,
+      "history_scores": [
+        35.5,
+        4.8,
+        15.3,
+        33.4,
+        13.7
       ]
     },
     {
       "sector": "連接器",
       "sector_id": "connectors",
-      "momentum_score": 7.4,
-      "weighted_change_pct": 0.75,
-      "turnover_usd": 1067307059.64,
-      "vol_surge": 0.7,
-      "price_mom": 0.75,
+      "momentum_score": 13.4,
+      "weighted_change_pct": 0.66,
+      "turnover_usd": 1067500621.97,
+      "vol_surge": 0.85,
+      "price_mom": 0.66,
       "weight_pct": 0.7,
       "history_scores": [
-        39.0,
-        46.4,
-        29.1,
-        19.5,
-        7.4
+        44.5,
+        27.7,
+        34.9,
+        23.0,
+        13.4
       ]
     },
     {
-      "sector": "航空",
-      "sector_id": "airlines",
-      "momentum_score": 6.8,
-      "weighted_change_pct": 0.48,
-      "turnover_usd": 579191827.43,
-      "vol_surge": 0.74,
-      "price_mom": 0.48,
-      "weight_pct": 0.4,
-      "history_scores": [
-        19.1,
-        33.4,
-        5.6,
-        18.5,
-        6.8
-      ]
-    },
-    {
-      "sector": "太陽能",
-      "sector_id": "solar",
-      "momentum_score": 5.2,
-      "weighted_change_pct": 0.44,
-      "turnover_usd": 435383364.34,
-      "vol_surge": 0.67,
-      "price_mom": 0.44,
-      "weight_pct": 0.3,
-      "history_scores": [
-        15.3,
-        25.9,
-        9.7,
-        10.4,
-        5.2
-      ]
-    },
-    {
-      "sector": "電信",
-      "sector_id": "telecom",
-      "momentum_score": 4.9,
-      "weighted_change_pct": -0.46,
-      "turnover_usd": 1179804800.25,
+      "sector": "生技新藥",
+      "sector_id": "biotech_pharma",
+      "momentum_score": 13.4,
+      "weighted_change_pct": 1.62,
+      "turnover_usd": 1313257008.72,
       "vol_surge": 0.65,
-      "price_mom": -0.46,
-      "weight_pct": 0.7,
+      "price_mom": 1.62,
+      "weight_pct": 0.8,
       "history_scores": [
-        14.5,
-        8.0,
-        14.0,
-        22.1,
-        4.9
+        48.0,
+        12.9,
+        5.4,
+        21.1,
+        13.4
+      ]
+    },
+    {
+      "sector": "散熱液冷",
+      "sector_id": "thermal_cooling",
+      "momentum_score": 12.8,
+      "weighted_change_pct": -1.63,
+      "turnover_usd": 1586171444.89,
+      "vol_surge": 0.63,
+      "price_mom": -1.63,
+      "weight_pct": 1.0,
+      "history_scores": [
+        36.0,
+        5.3,
+        17.5,
+        35.3,
+        12.8
+      ]
+    },
+    {
+      "sector": "紡織",
+      "sector_id": "textiles",
+      "momentum_score": 12.3,
+      "weighted_change_pct": -2.45,
+      "turnover_usd": 5007029.21,
+      "vol_surge": 0.44,
+      "price_mom": -2.45,
+      "weight_pct": 0.0,
+      "history_scores": [
+        76.9,
+        7.0,
+        22.3,
+        12.7,
+        12.3
       ]
     },
     {
       "sector": "散裝航運",
       "sector_id": "dry_bulk_shipping",
-      "momentum_score": 4.8,
-      "weighted_change_pct": 0.85,
-      "turnover_usd": 42063815.78,
-      "vol_surge": 0.53,
-      "price_mom": 0.85,
+      "momentum_score": 12.2,
+      "weighted_change_pct": -2.24,
+      "turnover_usd": 30707163.4,
+      "vol_surge": 0.48,
+      "price_mom": -2.24,
       "weight_pct": 0.0,
       "history_scores": [
-        37.9,
-        35.2,
-        9.7,
-        29.2,
-        4.8
+        37.6,
+        6.9,
+        34.7,
+        4.2,
+        12.2
+      ]
+    },
+    {
+      "sector": "太陽能",
+      "sector_id": "solar",
+      "momentum_score": 11.4,
+      "weighted_change_pct": -0.58,
+      "turnover_usd": 457098008.87,
+      "vol_surge": 0.79,
+      "price_mom": -0.58,
+      "weight_pct": 0.3,
+      "history_scores": [
+        27.9,
+        4.7,
+        17.1,
+        8.1,
+        11.4
+      ]
+    },
+    {
+      "sector": "半導體材料",
+      "sector_id": "semiconductor_materials",
+      "momentum_score": 10.9,
+      "weighted_change_pct": -0.64,
+      "turnover_usd": 543524045.94,
+      "vol_surge": 0.76,
+      "price_mom": -0.64,
+      "weight_pct": 0.3,
+      "history_scores": [
+        41.3,
+        12.4,
+        10.0,
+        22.0,
+        10.9
       ]
     },
     {
       "sector": "金融",
       "sector_id": "financials",
-      "momentum_score": 4.7,
-      "weighted_change_pct": -0.09,
-      "turnover_usd": 3260496895.99,
-      "vol_surge": 0.74,
-      "price_mom": -0.09,
+      "momentum_score": 10.5,
+      "weighted_change_pct": 0.7,
+      "turnover_usd": 3233040268.66,
+      "vol_surge": 0.73,
+      "price_mom": 0.7,
       "weight_pct": 2.1,
       "history_scores": [
-        23.4,
-        27.9,
-        5.9,
-        14.1,
-        4.7
+        37.6,
+        6.4,
+        14.5,
+        7.0,
+        10.5
       ]
     },
     {
-      "sector": "風電",
-      "sector_id": "wind_power",
-      "momentum_score": 2.5,
-      "weighted_change_pct": 0.53,
-      "turnover_usd": 1798071296.89,
-      "vol_surge": 0.51,
-      "price_mom": 0.53,
-      "weight_pct": 1.1,
+      "sector": "航空",
+      "sector_id": "airlines",
+      "momentum_score": 9.5,
+      "weighted_change_pct": -0.25,
+      "turnover_usd": 576664549.94,
+      "vol_surge": 0.78,
+      "price_mom": -0.25,
+      "weight_pct": 0.4,
       "history_scores": [
-        3.3,
-        53.6,
-        25.5,
-        11.5,
-        2.5
+        36.4,
+        5.6,
+        14.4,
+        14.3,
+        9.5
+      ]
+    },
+    {
+      "sector": "面板顯示器",
+      "sector_id": "display_panel",
+      "momentum_score": 9.0,
+      "weighted_change_pct": -0.87,
+      "turnover_usd": 388687141.78,
+      "vol_surge": 0.64,
+      "price_mom": -0.87,
+      "weight_pct": 0.2,
+      "history_scores": [
+        30.0,
+        3.1,
+        9.8,
+        11.7,
+        9.0
+      ]
+    },
+    {
+      "sector": "AI伺服器與雲端基建",
+      "sector_id": "ai_server_cloud_infra",
+      "momentum_score": 8.8,
+      "weighted_change_pct": -0.43,
+      "turnover_usd": 4266465571.12,
+      "vol_surge": 0.72,
+      "price_mom": -0.43,
+      "weight_pct": 2.7,
+      "history_scores": [
+        40.1,
+        13.4,
+        17.6,
+        36.8,
+        8.8
+      ]
+    },
+    {
+      "sector": "零售通路",
+      "sector_id": "retail",
+      "momentum_score": 8.4,
+      "weighted_change_pct": -0.96,
+      "turnover_usd": 374670066.51,
+      "vol_surge": 0.59,
+      "price_mom": -0.96,
+      "weight_pct": 0.2,
+      "history_scores": [
+        29.3,
+        2.7,
+        9.1,
+        17.4,
+        8.4
       ]
     },
     {
       "sector": "水泥",
       "sector_id": "cement",
-      "momentum_score": 1.8,
-      "weighted_change_pct": -0.35,
-      "turnover_usd": 50646169.29,
-      "vol_surge": 0.52,
-      "price_mom": -0.35,
+      "momentum_score": 6.6,
+      "weighted_change_pct": 0.09,
+      "turnover_usd": 68323482.74,
+      "vol_surge": 0.7,
+      "price_mom": 0.09,
       "weight_pct": 0.0,
       "history_scores": [
-        1.9,
-        7.6,
-        13.3,
-        5.0,
-        1.8
+        10.6,
+        13.2,
+        5.6,
+        3.5,
+        6.6
       ]
     },
     {
       "sector": "食品",
       "sector_id": "food",
-      "momentum_score": 0.9,
+      "momentum_score": 5.7,
       "weighted_change_pct": -0.26,
-      "turnover_usd": 21122113.58,
-      "vol_surge": 0.49,
+      "turnover_usd": 19135217.31,
+      "vol_surge": 0.63,
       "price_mom": -0.26,
       "weight_pct": 0.0,
       "history_scores": [
-        12.0,
-        16.5,
-        7.5,
-        3.3,
-        0.9
+        19.7,
+        7.3,
+        4.0,
+        2.5,
+        5.7
+      ]
+    },
+    {
+      "sector": "電信",
+      "sector_id": "telecom",
+      "momentum_score": 5.0,
+      "weighted_change_pct": 0.21,
+      "turnover_usd": 1198233057.22,
+      "vol_surge": 0.61,
+      "price_mom": 0.21,
+      "weight_pct": 0.8,
+      "history_scores": [
+        12.7,
+        14.2,
+        13.7,
+        15.7,
+        5.0
       ]
     }
   ],
   "market_momentum": {
     "TW": [
       {
-        "sector": "工業電腦",
-        "sector_id": "industrial_pc",
-        "momentum_score": 67.8,
-        "weighted_change_pct": -3.43,
-        "turnover_usd": 320434254.9,
-        "vol_surge": 3.11,
-        "price_mom": -3.43,
-        "weight_pct": 3.2,
+        "sector": "風電",
+        "sector_id": "wind_power",
+        "momentum_score": 81.4,
+        "weighted_change_pct": 6.27,
+        "turnover_usd": 7735707.99,
+        "vol_surge": 2.43,
+        "price_mom": 6.27,
+        "weight_pct": 0.1,
         "history_scores": [
-          48.2,
-          43.6,
-          96.7,
-          100.0,
-          67.8
-        ]
-      },
-      {
-        "sector": "IC載板",
-        "sector_id": "ic_substrate",
-        "momentum_score": 56.3,
-        "weighted_change_pct": -9.57,
-        "turnover_usd": 686020149.25,
-        "vol_surge": 0.71,
-        "price_mom": -9.57,
-        "weight_pct": 6.9,
-        "history_scores": [
-          42.7,
-          55.6,
-          24.8,
-          17.7,
-          56.3
-        ]
-      },
-      {
-        "sector": "LED",
-        "sector_id": "led",
-        "momentum_score": 49.1,
-        "weighted_change_pct": -5.7,
-        "turnover_usd": 216769178.13,
-        "vol_surge": 1.43,
-        "price_mom": -5.7,
-        "weight_pct": 2.2,
-        "history_scores": [
-          71.6,
-          67.0,
-          44.6,
-          46.0,
-          49.1
-        ]
-      },
-      {
-        "sector": "網通設備",
-        "sector_id": "networking_equipment",
-        "momentum_score": 45.2,
-        "weighted_change_pct": -2.62,
-        "turnover_usd": 954229887.07,
-        "vol_surge": 2.09,
-        "price_mom": -2.62,
-        "weight_pct": 9.6,
-        "history_scores": [
-          66.1,
-          66.2,
-          25.7,
-          47.6,
-          45.2
-        ]
-      },
-      {
-        "sector": "生技新藥",
-        "sector_id": "biotech_pharma",
-        "momentum_score": 43.4,
-        "weighted_change_pct": 7.22,
-        "turnover_usd": 17450036.93,
-        "vol_surge": 0.68,
-        "price_mom": 7.22,
-        "weight_pct": 0.2,
-        "history_scores": [
-          92.6,
-          90.3,
-          25.4,
-          8.1,
-          43.4
-        ]
-      },
-      {
-        "sector": "散熱液冷",
-        "sector_id": "thermal_cooling",
-        "momentum_score": 38.1,
-        "weighted_change_pct": -6.2,
-        "turnover_usd": 262296655.47,
-        "vol_surge": 0.68,
-        "price_mom": -6.2,
-        "weight_pct": 2.6,
-        "history_scores": [
-          54.2,
-          67.2,
-          15.2,
-          11.9,
-          38.1
-        ]
-      },
-      {
-        "sector": "半導體材料",
-        "sector_id": "semiconductor_materials",
-        "momentum_score": 37.6,
-        "weighted_change_pct": -3.96,
-        "turnover_usd": 22633148.28,
-        "vol_surge": 1.29,
-        "price_mom": -3.96,
-        "weight_pct": 0.2,
-        "history_scores": [
-          42.7,
-          65.7,
-          18.8,
-          52.4,
-          37.6
+          19.1,
+          5.0,
+          2.6,
+          2.1,
+          81.4
         ]
       },
       {
         "sector": "電動車供應鏈",
         "sector_id": "ev_supply_chain",
-        "momentum_score": 35.9,
-        "weighted_change_pct": -3.39,
-        "turnover_usd": 111539867.95,
-        "vol_surge": 1.37,
-        "price_mom": -3.39,
-        "weight_pct": 1.1,
+        "momentum_score": 61.1,
+        "weighted_change_pct": -9.46,
+        "turnover_usd": 118634006.27,
+        "vol_surge": 0.95,
+        "price_mom": -9.46,
+        "weight_pct": 1.2,
         "history_scores": [
-          36.3,
           44.5,
           15.9,
           16.4,
-          35.9
+          36.0,
+          61.1
         ]
       },
       {
-        "sector": "塑化",
-        "sector_id": "petrochemicals",
-        "momentum_score": 33.1,
-        "weighted_change_pct": -4.92,
-        "turnover_usd": 487915812.59,
-        "vol_surge": 0.77,
-        "price_mom": -4.92,
-        "weight_pct": 4.9,
+        "sector": "LED",
+        "sector_id": "led",
+        "momentum_score": 60.4,
+        "weighted_change_pct": -9.73,
+        "turnover_usd": 126666651.27,
+        "vol_surge": 0.87,
+        "price_mom": -9.73,
+        "weight_pct": 1.3,
         "history_scores": [
-          47.9,
-          66.2,
-          81.6,
-          28.8,
-          33.1
-        ]
-      },
-      {
-        "sector": "電源供應器",
-        "sector_id": "power_supply",
-        "momentum_score": 32.2,
-        "weighted_change_pct": -4.44,
-        "turnover_usd": 302932243.16,
-        "vol_surge": 0.86,
-        "price_mom": -4.44,
-        "weight_pct": 3.1,
-        "history_scores": [
-          40.8,
-          41.1,
-          10.5,
-          34.0,
-          32.2
-        ]
-      },
-      {
-        "sector": "重電與電網",
-        "sector_id": "heavy_electric_grid",
-        "momentum_score": 28.9,
-        "weighted_change_pct": -2.28,
-        "turnover_usd": 43861858.04,
-        "vol_surge": 1.3,
-        "price_mom": -2.28,
-        "weight_pct": 0.4,
-        "history_scores": [
-          73.0,
-          75.5,
-          61.9,
-          18.6,
-          28.9
-        ]
-      },
-      {
-        "sector": "車用電子",
-        "sector_id": "automotive_electronics",
-        "momentum_score": 28.3,
-        "weighted_change_pct": -4.22,
-        "turnover_usd": 411328765.81,
-        "vol_surge": 0.71,
-        "price_mom": -4.22,
-        "weight_pct": 4.2,
-        "history_scores": [
-          43.4,
-          42.3,
-          11.5,
-          28.1,
-          28.3
-        ]
-      },
-      {
-        "sector": "記憶體",
-        "sector_id": "memory",
-        "momentum_score": 27.9,
-        "weighted_change_pct": -1.43,
-        "turnover_usd": 554027160.84,
-        "vol_surge": 1.49,
-        "price_mom": -1.43,
-        "weight_pct": 5.6,
-        "history_scores": [
-          93.5,
-          82.0,
-          57.3,
-          36.6,
-          27.9
-        ]
-      },
-      {
-        "sector": "半導體設備",
-        "sector_id": "semiconductor_equipment",
-        "momentum_score": 27.6,
-        "weighted_change_pct": -3.38,
-        "turnover_usd": 8168744.57,
-        "vol_surge": 0.91,
-        "price_mom": -3.38,
-        "weight_pct": 0.1,
-        "history_scores": [
-          57.9,
-          74.5,
-          20.0,
-          10.2,
-          27.6
-        ]
-      },
-      {
-        "sector": "被動元件",
-        "sector_id": "passive_components",
-        "momentum_score": 27.3,
-        "weighted_change_pct": -4.3,
-        "turnover_usd": 292190813.31,
-        "vol_surge": 0.63,
-        "price_mom": -4.3,
-        "weight_pct": 3.0,
-        "history_scores": [
-          28.4,
-          51.6,
-          26.0,
-          16.9,
-          27.3
-        ]
-      },
-      {
-        "sector": "儲能",
-        "sector_id": "energy_storage",
-        "momentum_score": 27.3,
-        "weighted_change_pct": -4.5,
-        "turnover_usd": 300691331.28,
-        "vol_surge": 0.57,
-        "price_mom": -4.5,
-        "weight_pct": 3.0,
-        "history_scores": [
+          67.0,
+          44.6,
           46.0,
-          41.8,
-          11.6,
-          35.8,
-          27.3
+          48.9,
+          60.4
         ]
       },
       {
-        "sector": "零售通路",
-        "sector_id": "retail",
-        "momentum_score": 22.6,
-        "weighted_change_pct": -0.5,
-        "turnover_usd": 8529129.57,
-        "vol_surge": 1.47,
-        "price_mom": -0.5,
-        "weight_pct": 0.1,
+        "sector": "IC載板",
+        "sector_id": "ic_substrate",
+        "momentum_score": 58.3,
+        "weighted_change_pct": -9.37,
+        "turnover_usd": 649324739.18,
+        "vol_surge": 0.86,
+        "price_mom": -9.37,
+        "weight_pct": 6.7,
         "history_scores": [
-          9.8,
-          18.2,
-          5.1,
-          10.8,
-          22.6
+          55.6,
+          24.8,
+          17.7,
+          56.1,
+          58.3
         ]
       },
       {
-        "sector": "先進封裝",
-        "sector_id": "advanced_packaging",
-        "momentum_score": 21.7,
-        "weighted_change_pct": -3.2,
-        "turnover_usd": 238325357.42,
-        "vol_surge": 0.64,
-        "price_mom": -3.2,
+        "sector": "散熱液冷",
+        "sector_id": "thermal_cooling",
+        "momentum_score": 55.8,
+        "weighted_change_pct": -9.82,
+        "turnover_usd": 237922125.24,
+        "vol_surge": 0.67,
+        "price_mom": -9.82,
         "weight_pct": 2.4,
         "history_scores": [
-          29.1,
-          51.4,
-          18.2,
-          30.5,
-          21.7
-        ]
-      },
-      {
-        "sector": "IC設計",
-        "sector_id": "ic_design",
-        "momentum_score": 20.6,
-        "weighted_change_pct": -2.55,
-        "turnover_usd": 940975079.69,
-        "vol_surge": 0.76,
-        "price_mom": -2.55,
-        "weight_pct": 9.5,
-        "history_scores": [
-          38.4,
-          25.1,
-          9.1,
-          35.0,
-          20.6
-        ]
-      },
-      {
-        "sector": "晶圓代工",
-        "sector_id": "wafer_foundry",
-        "momentum_score": 20.1,
-        "weighted_change_pct": -2.4,
-        "turnover_usd": 1794398767.63,
-        "vol_surge": 0.78,
-        "price_mom": -2.4,
-        "weight_pct": 18.1,
-        "history_scores": [
-          20.3,
-          31.4,
-          16.3,
-          22.9,
-          20.1
-        ]
-      },
-      {
-        "sector": "遊戲與數位內容",
-        "sector_id": "gaming_digital_content",
-        "momentum_score": 19.9,
-        "weighted_change_pct": -1.31,
-        "turnover_usd": 76486167.81,
-        "vol_surge": 1.08,
-        "price_mom": -1.31,
-        "weight_pct": 0.8,
-        "history_scores": [
-          20.2,
-          37.2,
-          15.4,
-          35.2,
-          19.9
+          67.2,
+          15.2,
+          11.9,
+          37.8,
+          55.8
         ]
       },
       {
         "sector": "光通訊與光模組",
         "sector_id": "optical_communication",
-        "momentum_score": 19.4,
-        "weighted_change_pct": -1.65,
-        "turnover_usd": 14440382.57,
-        "vol_surge": 0.96,
-        "price_mom": -1.65,
+        "momentum_score": 55.2,
+        "weighted_change_pct": -9.83,
+        "turnover_usd": 8914679.26,
+        "vol_surge": 0.64,
+        "price_mom": -9.83,
         "weight_pct": 0.1,
         "history_scores": [
-          47.3,
           44.2,
           16.2,
           28.3,
+          19.4,
+          55.2
+        ]
+      },
+      {
+        "sector": "半導體設備",
+        "sector_id": "semiconductor_equipment",
+        "momentum_score": 54.4,
+        "weighted_change_pct": -9.02,
+        "turnover_usd": 6602194.83,
+        "vol_surge": 0.78,
+        "price_mom": -9.02,
+        "weight_pct": 0.1,
+        "history_scores": [
+          74.5,
+          20.0,
+          10.2,
+          27.2,
+          54.4
+        ]
+      },
+      {
+        "sector": "網通設備",
+        "sector_id": "networking_equipment",
+        "momentum_score": 48.7,
+        "weighted_change_pct": -2.91,
+        "turnover_usd": 915884650.61,
+        "vol_surge": 1.82,
+        "price_mom": -2.91,
+        "weight_pct": 9.4,
+        "history_scores": [
+          66.2,
+          25.7,
+          47.6,
+          44.6,
+          48.7
+        ]
+      },
+      {
+        "sector": "車用電子",
+        "sector_id": "automotive_electronics",
+        "momentum_score": 46.9,
+        "weighted_change_pct": -7.34,
+        "turnover_usd": 460635654.19,
+        "vol_surge": 0.82,
+        "price_mom": -7.34,
+        "weight_pct": 4.7,
+        "history_scores": [
+          42.3,
+          11.5,
+          28.1,
+          28.0,
+          46.9
+        ]
+      },
+      {
+        "sector": "半導體材料",
+        "sector_id": "semiconductor_materials",
+        "momentum_score": 44.2,
+        "weighted_change_pct": -6.7,
+        "turnover_usd": 14745915.0,
+        "vol_surge": 0.85,
+        "price_mom": -6.7,
+        "weight_pct": 0.2,
+        "history_scores": [
+          65.7,
+          18.8,
+          52.4,
+          37.7,
+          44.2
+        ]
+      },
+      {
+        "sector": "電源供應器",
+        "sector_id": "power_supply",
+        "momentum_score": 41.3,
+        "weighted_change_pct": -6.57,
+        "turnover_usd": 344149998.94,
+        "vol_surge": 0.76,
+        "price_mom": -6.57,
+        "weight_pct": 3.5,
+        "history_scores": [
+          41.1,
+          10.5,
+          34.0,
+          32.1,
+          41.3
+        ]
+      },
+      {
+        "sector": "記憶體",
+        "sector_id": "memory",
+        "momentum_score": 39.8,
+        "weighted_change_pct": -3.39,
+        "turnover_usd": 553461095.12,
+        "vol_surge": 1.37,
+        "price_mom": -3.39,
+        "weight_pct": 5.7,
+        "history_scores": [
+          82.0,
+          57.3,
+          36.6,
+          28.2,
+          39.8
+        ]
+      },
+      {
+        "sector": "先進封裝",
+        "sector_id": "advanced_packaging",
+        "momentum_score": 39.8,
+        "weighted_change_pct": -6.18,
+        "turnover_usd": 266803509.54,
+        "vol_surge": 0.79,
+        "price_mom": -6.18,
+        "weight_pct": 2.7,
+        "history_scores": [
+          51.4,
+          18.2,
+          30.5,
+          21.6,
+          39.8
+        ]
+      },
+      {
+        "sector": "儲能",
+        "sector_id": "energy_storage",
+        "momentum_score": 39.4,
+        "weighted_change_pct": -6.6,
+        "turnover_usd": 342445267.99,
+        "vol_surge": 0.68,
+        "price_mom": -6.6,
+        "weight_pct": 3.5,
+        "history_scores": [
+          41.8,
+          11.6,
+          35.8,
+          26.9,
+          39.4
+        ]
+      },
+      {
+        "sector": "被動元件",
+        "sector_id": "passive_components",
+        "momentum_score": 36.7,
+        "weighted_change_pct": -6.48,
+        "turnover_usd": 256555382.15,
+        "vol_surge": 0.6,
+        "price_mom": -6.48,
+        "weight_pct": 2.6,
+        "history_scores": [
+          51.6,
+          26.0,
+          16.9,
+          27.3,
+          36.7
+        ]
+      },
+      {
+        "sector": "PCB印刷電路板",
+        "sector_id": "pcb",
+        "momentum_score": 36.5,
+        "weighted_change_pct": -5.45,
+        "turnover_usd": 258718346.27,
+        "vol_surge": 0.81,
+        "price_mom": -5.45,
+        "weight_pct": 2.7,
+        "history_scores": [
+          82.5,
+          13.6,
+          25.5,
+          8.6,
+          36.5
+        ]
+      },
+      {
+        "sector": "IC設計",
+        "sector_id": "ic_design",
+        "momentum_score": 36.1,
+        "weighted_change_pct": -5.8,
+        "turnover_usd": 950714738.42,
+        "vol_surge": 0.72,
+        "price_mom": -5.8,
+        "weight_pct": 9.8,
+        "history_scores": [
+          25.1,
+          9.1,
+          35.0,
+          20.2,
+          36.1
+        ]
+      },
+      {
+        "sector": "手機組裝/蘋果供應鏈",
+        "sector_id": "smartphone_apple_supply_chain",
+        "momentum_score": 32.4,
+        "weighted_change_pct": -4.75,
+        "turnover_usd": 340605401.63,
+        "vol_surge": 0.79,
+        "price_mom": -4.75,
+        "weight_pct": 3.5,
+        "history_scores": [
+          25.9,
+          12.9,
+          22.8,
+          11.9,
+          32.4
+        ]
+      },
+      {
+        "sector": "工業電腦",
+        "sector_id": "industrial_pc",
+        "momentum_score": 30.9,
+        "weighted_change_pct": -0.59,
+        "turnover_usd": 182094577.57,
+        "vol_surge": 1.6,
+        "price_mom": -0.59,
+        "weight_pct": 1.9,
+        "history_scores": [
+          43.6,
+          96.7,
+          100.0,
+          67.9,
+          30.9
+        ]
+      },
+      {
+        "sector": "晶圓代工",
+        "sector_id": "wafer_foundry",
+        "momentum_score": 28.9,
+        "weighted_change_pct": -3.65,
+        "turnover_usd": 1895113400.53,
+        "vol_surge": 0.88,
+        "price_mom": -3.65,
+        "weight_pct": 19.5,
+        "history_scores": [
+          31.4,
+          16.3,
+          22.9,
+          20.0,
+          28.9
+        ]
+      },
+      {
+        "sector": "連接器",
+        "sector_id": "connectors",
+        "momentum_score": 28.3,
+        "weighted_change_pct": -3.37,
+        "turnover_usd": 724117.3,
+        "vol_surge": 0.91,
+        "price_mom": -3.37,
+        "weight_pct": 0.0,
+        "history_scores": [
+          6.5,
+          4.9,
+          15.1,
+          7.3,
+          28.3
+        ]
+      },
+      {
+        "sector": "面板顯示器",
+        "sector_id": "display_panel",
+        "momentum_score": 27.6,
+        "weighted_change_pct": -4.4,
+        "turnover_usd": 104768919.72,
+        "vol_surge": 0.67,
+        "price_mom": -4.4,
+        "weight_pct": 1.1,
+        "history_scores": [
+          26.7,
+          22.7,
+          24.2,
+          8.5,
+          27.6
+        ]
+      },
+      {
+        "sector": "塑化",
+        "sector_id": "petrochemicals",
+        "momentum_score": 26.9,
+        "weighted_change_pct": -3.76,
+        "turnover_usd": 510621460.6,
+        "vol_surge": 0.78,
+        "price_mom": -3.76,
+        "weight_pct": 5.2,
+        "history_scores": [
+          66.2,
+          81.6,
+          28.8,
+          33.1,
+          26.9
+        ]
+      },
+      {
+        "sector": "重電與電網",
+        "sector_id": "heavy_electric_grid",
+        "momentum_score": 22.4,
+        "weighted_change_pct": -2.02,
+        "turnover_usd": 39665060.42,
+        "vol_surge": 0.96,
+        "price_mom": -2.02,
+        "weight_pct": 0.4,
+        "history_scores": [
+          75.5,
+          61.9,
+          18.6,
+          28.5,
+          22.4
+        ]
+      },
+      {
+        "sector": "遊戲與數位內容",
+        "sector_id": "gaming_digital_content",
+        "momentum_score": 21.4,
+        "weighted_change_pct": -1.93,
+        "turnover_usd": 61651622.83,
+        "vol_surge": 0.94,
+        "price_mom": -1.93,
+        "weight_pct": 0.6,
+        "history_scores": [
+          37.2,
+          15.4,
+          35.2,
+          19.8,
+          21.4
+        ]
+      },
+      {
+        "sector": "太陽能",
+        "sector_id": "solar",
+        "momentum_score": 19.4,
+        "weighted_change_pct": -3.5,
+        "turnover_usd": 2708121.78,
+        "vol_surge": 0.53,
+        "price_mom": -3.5,
+        "weight_pct": 0.0,
+        "history_scores": [
+          18.1,
+          7.6,
+          5.4,
+          5.4,
           19.4
         ]
       },
       {
         "sector": "AI伺服器與雲端基建",
         "sector_id": "ai_server_cloud_infra",
-        "momentum_score": 17.6,
-        "weighted_change_pct": -0.86,
-        "turnover_usd": 486846305.18,
-        "vol_surge": 1.09,
-        "price_mom": -0.86,
-        "weight_pct": 4.9,
+        "momentum_score": 19.0,
+        "weighted_change_pct": -1.18,
+        "turnover_usd": 451557169.04,
+        "vol_surge": 1.0,
+        "price_mom": -1.18,
+        "weight_pct": 4.6,
         "history_scores": [
-          37.3,
           31.6,
           44.9,
           24.1,
-          17.6
-        ]
-      },
-      {
-        "sector": "航空",
-        "sector_id": "airlines",
-        "momentum_score": 15.2,
-        "weighted_change_pct": -1.85,
-        "turnover_usd": 75130828.38,
-        "vol_surge": 0.67,
-        "price_mom": -1.85,
-        "weight_pct": 0.8,
-        "history_scores": [
-          23.0,
-          22.7,
-          13.2,
-          42.2,
-          15.2
+          17.8,
+          19.0
         ]
       },
       {
         "sector": "筆電代工",
         "sector_id": "notebook_odm",
-        "momentum_score": 13.8,
-        "weighted_change_pct": 0.26,
-        "turnover_usd": 206433850.81,
+        "momentum_score": 18.7,
+        "weighted_change_pct": 0.9,
+        "turnover_usd": 195662254.92,
         "vol_surge": 1.05,
-        "price_mom": 0.26,
-        "weight_pct": 2.1,
+        "price_mom": 0.9,
+        "weight_pct": 2.0,
         "history_scores": [
-          19.2,
           22.3,
           47.1,
           19.9,
-          13.8
+          14.0,
+          18.7
         ]
       },
       {
-        "sector": "紡織",
-        "sector_id": "textiles",
-        "momentum_score": 13.8,
-        "weighted_change_pct": 2.02,
-        "turnover_usd": 13858710.52,
-        "vol_surge": 0.55,
-        "price_mom": 2.02,
-        "weight_pct": 0.1,
+        "sector": "航空",
+        "sector_id": "airlines",
+        "momentum_score": 18.0,
+        "weighted_change_pct": -2.26,
+        "turnover_usd": 70078738.55,
+        "vol_surge": 0.73,
+        "price_mom": -2.26,
+        "weight_pct": 0.7,
         "history_scores": [
-          25.7,
-          63.6,
-          11.0,
-          24.2,
-          13.8
+          22.7,
+          13.2,
+          42.2,
+          15.4,
+          18.0
         ]
       },
       {
-        "sector": "手機組裝/蘋果供應鏈",
-        "sector_id": "smartphone_apple_supply_chain",
-        "momentum_score": 12.2,
-        "weighted_change_pct": -1.29,
-        "turnover_usd": 302892395.28,
-        "vol_surge": 0.67,
-        "price_mom": -1.29,
-        "weight_pct": 3.1,
+        "sector": "生技新藥",
+        "sector_id": "biotech_pharma",
+        "momentum_score": 17.0,
+        "weighted_change_pct": 3.51,
+        "turnover_usd": 14734288.0,
+        "vol_surge": 0.43,
+        "price_mom": 3.51,
+        "weight_pct": 0.2,
         "history_scores": [
-          33.8,
-          25.9,
-          12.9,
-          22.8,
-          12.2
+          90.3,
+          25.4,
+          8.1,
+          42.8,
+          17.0
         ]
       },
       {
         "sector": "金融",
         "sector_id": "financials",
-        "momentum_score": 10.4,
-        "weighted_change_pct": -0.94,
-        "turnover_usd": 144624348.44,
-        "vol_surge": 0.67,
-        "price_mom": -0.94,
-        "weight_pct": 1.5,
+        "momentum_score": 14.1,
+        "weighted_change_pct": -1.87,
+        "turnover_usd": 138838754.09,
+        "vol_surge": 0.66,
+        "price_mom": -1.87,
+        "weight_pct": 1.4,
         "history_scores": [
-          32.4,
           40.9,
           15.1,
           17.0,
-          10.4
+          10.5,
+          14.1
         ]
       },
       {
-        "sector": "PCB印刷電路板",
-        "sector_id": "pcb",
-        "momentum_score": 8.5,
-        "weighted_change_pct": 0.04,
-        "turnover_usd": 301949198.53,
-        "vol_surge": 0.83,
-        "price_mom": 0.04,
-        "weight_pct": 3.0,
-        "history_scores": [
-          43.2,
-          82.5,
-          13.6,
-          25.5,
-          8.5
-        ]
-      },
-      {
-        "sector": "面板顯示器",
-        "sector_id": "display_panel",
-        "momentum_score": 8.5,
-        "weighted_change_pct": -1.18,
-        "turnover_usd": 79530492.23,
-        "vol_surge": 0.49,
-        "price_mom": -1.18,
-        "weight_pct": 0.8,
-        "history_scores": [
-          73.7,
-          26.7,
-          22.7,
-          24.2,
-          8.5
-        ]
-      },
-      {
-        "sector": "散裝航運",
-        "sector_id": "dry_bulk_shipping",
-        "momentum_score": 7.4,
-        "weighted_change_pct": 0.84,
-        "turnover_usd": 29340695.59,
-        "vol_surge": 0.54,
-        "price_mom": 0.84,
-        "weight_pct": 0.3,
-        "history_scores": [
-          36.5,
-          43.5,
-          14.1,
-          35.7,
-          7.4
-        ]
-      },
-      {
-        "sector": "連接器",
-        "sector_id": "connectors",
-        "momentum_score": 7.3,
-        "weighted_change_pct": 0.54,
-        "turnover_usd": 530554.97,
-        "vol_surge": 0.61,
-        "price_mom": 0.54,
-        "weight_pct": 0.0,
-        "history_scores": [
-          15.0,
-          6.5,
-          4.9,
-          15.1,
-          7.3
-        ]
-      },
-      {
-        "sector": "電信",
-        "sector_id": "telecom",
-        "momentum_score": 6.5,
-        "weighted_change_pct": -0.41,
-        "turnover_usd": 80703855.15,
-        "vol_surge": 0.61,
-        "price_mom": -0.41,
-        "weight_pct": 0.8,
-        "history_scores": [
-          10.8,
-          14.8,
-          13.1,
-          7.7,
-          6.5
-        ]
-      },
-      {
-        "sector": "貨櫃航運",
-        "sector_id": "container_shipping",
-        "momentum_score": 6.1,
-        "weighted_change_pct": -0.39,
-        "turnover_usd": 64584181.17,
-        "vol_surge": 0.6,
-        "price_mom": -0.39,
-        "weight_pct": 0.7,
-        "history_scores": [
-          18.9,
-          33.9,
-          5.2,
-          28.2,
-          6.1
-        ]
-      },
-      {
-        "sector": "水泥",
-        "sector_id": "cement",
-        "momentum_score": 6.0,
-        "weighted_change_pct": -0.87,
-        "turnover_usd": 9263406.66,
-        "vol_surge": 0.45,
-        "price_mom": -0.87,
+        "sector": "紡織",
+        "sector_id": "textiles",
+        "momentum_score": 11.6,
+        "weighted_change_pct": -2.45,
+        "turnover_usd": 5007029.21,
+        "vol_surge": 0.44,
+        "price_mom": -2.45,
         "weight_pct": 0.1,
         "history_scores": [
-          9.5,
-          13.4,
-          22.3,
-          10.6,
-          6.0
-        ]
-      },
-      {
-        "sector": "太陽能",
-        "sector_id": "solar",
-        "momentum_score": 5.4,
-        "weighted_change_pct": 1.06,
-        "turnover_usd": 2024655.76,
-        "vol_surge": 0.36,
-        "price_mom": 1.06,
-        "weight_pct": 0.0,
-        "history_scores": [
-          36.3,
-          18.1,
-          7.6,
-          5.4,
-          5.4
+          63.6,
+          11.0,
+          24.2,
+          13.8,
+          11.6
         ]
       },
       {
         "sector": "醫療器材",
         "sector_id": "medical_devices",
-        "momentum_score": 5.2,
-        "weighted_change_pct": 0.25,
-        "turnover_usd": 255757.52,
-        "vol_surge": 0.58,
-        "price_mom": 0.25,
+        "momentum_score": 11.5,
+        "weighted_change_pct": 0.29,
+        "turnover_usd": 409994.16,
+        "vol_surge": 0.89,
+        "price_mom": 0.29,
         "weight_pct": 0.0,
         "history_scores": [
-          5.2,
           9.7,
           1.6,
           12.0,
-          5.2
+          5.2,
+          11.5
+        ]
+      },
+      {
+        "sector": "散裝航運",
+        "sector_id": "dry_bulk_shipping",
+        "momentum_score": 11.3,
+        "weighted_change_pct": -2.32,
+        "turnover_usd": 17984043.21,
+        "vol_surge": 0.45,
+        "price_mom": -2.32,
+        "weight_pct": 0.2,
+        "history_scores": [
+          43.5,
+          14.1,
+          35.7,
+          7.5,
+          11.3
+        ]
+      },
+      {
+        "sector": "貨櫃航運",
+        "sector_id": "container_shipping",
+        "momentum_score": 8.6,
+        "weighted_change_pct": -1.11,
+        "turnover_usd": 59844680.71,
+        "vol_surge": 0.6,
+        "price_mom": -1.11,
+        "weight_pct": 0.6,
+        "history_scores": [
+          33.9,
+          5.2,
+          28.2,
+          6.2,
+          8.6
+        ]
+      },
+      {
+        "sector": "電信",
+        "sector_id": "telecom",
+        "momentum_score": 7.8,
+        "weighted_change_pct": -1.4,
+        "turnover_usd": 75321056.85,
+        "vol_surge": 0.51,
+        "price_mom": -1.4,
+        "weight_pct": 0.8,
+        "history_scores": [
+          14.8,
+          13.1,
+          7.7,
+          6.6,
+          7.8
+        ]
+      },
+      {
+        "sector": "水泥",
+        "sector_id": "cement",
+        "momentum_score": 7.1,
+        "weighted_change_pct": -0.82,
+        "turnover_usd": 11079678.42,
+        "vol_surge": 0.6,
+        "price_mom": -0.82,
+        "weight_pct": 0.1,
+        "history_scores": [
+          13.4,
+          22.3,
+          10.6,
+          6.0,
+          7.1
         ]
       },
       {
         "sector": "食品",
         "sector_id": "food",
-        "momentum_score": 3.6,
+        "momentum_score": 5.0,
         "weighted_change_pct": -0.26,
-        "turnover_usd": 21122113.58,
-        "vol_surge": 0.49,
+        "turnover_usd": 19135217.31,
+        "vol_surge": 0.63,
         "price_mom": -0.26,
         "weight_pct": 0.2,
         "history_scores": [
-          13.3,
           18.5,
           11.3,
           6.1,
-          3.6
+          3.6,
+          5.0
         ]
       },
       {
         "sector": "鋼鐵",
         "sector_id": "steel",
-        "momentum_score": 2.2,
-        "weighted_change_pct": -0.02,
-        "turnover_usd": 17027663.59,
-        "vol_surge": 0.49,
-        "price_mom": -0.02,
+        "momentum_score": 4.6,
+        "weighted_change_pct": -0.52,
+        "turnover_usd": 16971187.19,
+        "vol_surge": 0.56,
+        "price_mom": -0.52,
         "weight_pct": 0.2,
         "history_scores": [
-          7.5,
           38.4,
           18.0,
           5.2,
-          2.2
+          2.3,
+          4.6
         ]
       },
       {
-        "sector": "風電",
-        "sector_id": "wind_power",
-        "momentum_score": 2.1,
-        "weighted_change_pct": -0.16,
-        "turnover_usd": 1383233.24,
-        "vol_surge": 0.44,
-        "price_mom": -0.16,
-        "weight_pct": 0.0,
+        "sector": "零售通路",
+        "sector_id": "retail",
+        "momentum_score": 1.2,
+        "weighted_change_pct": -0.49,
+        "turnover_usd": 8993134.73,
+        "vol_surge": 0.43,
+        "price_mom": -0.49,
+        "weight_pct": 0.1,
         "history_scores": [
-          17.6,
-          19.1,
-          5.0,
-          2.6,
-          2.1
+          18.2,
+          5.1,
+          10.8,
+          22.7,
+          1.2
         ]
       }
     ],
@@ -4797,221 +4767,221 @@
         "sector": "PCB印刷電路板",
         "sector_id": "pcb",
         "momentum_score": 100.0,
-        "weighted_change_pct": -9.5,
-        "turnover_usd": 824098234.51,
-        "vol_surge": 1.18,
-        "price_mom": -9.5,
-        "weight_pct": 16.1,
+        "weighted_change_pct": -6.92,
+        "turnover_usd": 842954564.62,
+        "vol_surge": 1.32,
+        "price_mom": -6.92,
+        "weight_pct": 16.8,
         "history_scores": [
-          34.6,
           72.3,
           34.2,
           29.5,
+          100.0,
           100.0
-        ]
-      },
-      {
-        "sector": "先進封裝",
-        "sector_id": "advanced_packaging",
-        "momentum_score": 44.2,
-        "weighted_change_pct": -5.18,
-        "turnover_usd": 441017413.89,
-        "vol_surge": 0.74,
-        "price_mom": -5.18,
-        "weight_pct": 8.6,
-        "history_scores": [
-          3.7,
-          13.0,
-          12.6,
-          0.2,
-          44.2
-        ]
-      },
-      {
-        "sector": "散熱液冷",
-        "sector_id": "thermal_cooling",
-        "momentum_score": 35.0,
-        "weighted_change_pct": -0.42,
-        "turnover_usd": 355344818.63,
-        "vol_surge": 0.96,
-        "price_mom": -0.42,
-        "weight_pct": 6.9,
-        "history_scores": [
-          100.0,
-          40.0,
-          100.0,
-          100.0,
-          35.0
-        ]
-      },
-      {
-        "sector": "金融",
-        "sector_id": "financials",
-        "momentum_score": 29.0,
-        "weighted_change_pct": 1.28,
-        "turnover_usd": 440419200.53,
-        "vol_surge": 0.82,
-        "price_mom": 1.28,
-        "weight_pct": 8.6,
-        "history_scores": [
-          18.6,
-          28.1,
-          28.3,
-          38.2,
-          29.0
-        ]
-      },
-      {
-        "sector": "手機組裝/蘋果供應鏈",
-        "sector_id": "smartphone_apple_supply_chain",
-        "momentum_score": 25.8,
-        "weighted_change_pct": -2.09,
-        "turnover_usd": 431697848.34,
-        "vol_surge": 0.71,
-        "price_mom": -2.09,
-        "weight_pct": 8.4,
-        "history_scores": [
-          67.1,
-          89.1,
-          46.7,
-          57.5,
-          25.8
-        ]
-      },
-      {
-        "sector": "儲能",
-        "sector_id": "energy_storage",
-        "momentum_score": 24.9,
-        "weighted_change_pct": -0.5,
-        "turnover_usd": 1231191163.96,
-        "vol_surge": 0.82,
-        "price_mom": -0.5,
-        "weight_pct": 24.0,
-        "history_scores": [
-          7.9,
-          4.1,
-          22.1,
-          54.0,
-          24.9
-        ]
-      },
-      {
-        "sector": "面板顯示器",
-        "sector_id": "display_panel",
-        "momentum_score": 24.4,
-        "weighted_change_pct": -1.83,
-        "turnover_usd": 326141709.05,
-        "vol_surge": 0.71,
-        "price_mom": -1.83,
-        "weight_pct": 6.4,
-        "history_scores": [
-          3.4,
-          0.0,
-          10.4,
-          30.5,
-          24.4
-        ]
-      },
-      {
-        "sector": "太陽能",
-        "sector_id": "solar",
-        "momentum_score": 23.2,
-        "weighted_change_pct": -0.84,
-        "turnover_usd": 86014522.42,
-        "vol_surge": 0.77,
-        "price_mom": -0.84,
-        "weight_pct": 1.7,
-        "history_scores": [
-          45.8,
-          42.7,
-          18.8,
-          57.2,
-          23.2
-        ]
-      },
-      {
-        "sector": "塑化",
-        "sector_id": "petrochemicals",
-        "momentum_score": 22.4,
-        "weighted_change_pct": 0.52,
-        "turnover_usd": 146852403.57,
-        "vol_surge": 0.78,
-        "price_mom": 0.52,
-        "weight_pct": 2.9,
-        "history_scores": [
-          12.1,
-          14.7,
-          37.0,
-          58.1,
-          22.4
-        ]
-      },
-      {
-        "sector": "晶圓代工",
-        "sector_id": "wafer_foundry",
-        "momentum_score": 17.3,
-        "weighted_change_pct": -1.19,
-        "turnover_usd": 569398119.97,
-        "vol_surge": 0.66,
-        "price_mom": -1.19,
-        "weight_pct": 11.1,
-        "history_scores": [
-          18.5,
-          8.1,
-          14.2,
-          49.3,
-          17.3
         ]
       },
       {
         "sector": "鋼鐵",
         "sector_id": "steel",
-        "momentum_score": 16.0,
-        "weighted_change_pct": -0.33,
-        "turnover_usd": 50468786.99,
-        "vol_surge": 0.71,
-        "price_mom": -0.33,
-        "weight_pct": 1.0,
+        "momentum_score": 41.8,
+        "weighted_change_pct": -0.83,
+        "turnover_usd": 78826980.68,
+        "vol_surge": 1.13,
+        "price_mom": -0.83,
+        "weight_pct": 1.6,
         "history_scores": [
-          7.4,
           24.7,
           30.4,
           39.9,
-          16.0
+          16.6,
+          41.8
+        ]
+      },
+      {
+        "sector": "手機組裝/蘋果供應鏈",
+        "sector_id": "smartphone_apple_supply_chain",
+        "momentum_score": 38.8,
+        "weighted_change_pct": -3.16,
+        "turnover_usd": 449440454.5,
+        "vol_surge": 0.79,
+        "price_mom": -3.16,
+        "weight_pct": 9.0,
+        "history_scores": [
+          89.1,
+          46.7,
+          57.5,
+          25.9,
+          38.8
+        ]
+      },
+      {
+        "sector": "太陽能",
+        "sector_id": "solar",
+        "momentum_score": 38.2,
+        "weighted_change_pct": -1.7,
+        "turnover_usd": 105116011.01,
+        "vol_surge": 0.96,
+        "price_mom": -1.7,
+        "weight_pct": 2.1,
+        "history_scores": [
+          42.7,
+          18.8,
+          57.2,
+          23.9,
+          38.2
+        ]
+      },
+      {
+        "sector": "晶圓代工",
+        "sector_id": "wafer_foundry",
+        "momentum_score": 36.8,
+        "weighted_change_pct": -3.67,
+        "turnover_usd": 552219562.2,
+        "vol_surge": 0.69,
+        "price_mom": -3.67,
+        "weight_pct": 11.0,
+        "history_scores": [
+          8.1,
+          14.2,
+          49.3,
+          17.9,
+          36.8
+        ]
+      },
+      {
+        "sector": "塑化",
+        "sector_id": "petrochemicals",
+        "momentum_score": 35.6,
+        "weighted_change_pct": 1.91,
+        "turnover_usd": 168316448.98,
+        "vol_surge": 0.9,
+        "price_mom": 1.91,
+        "weight_pct": 3.4,
+        "history_scores": [
+          14.7,
+          37.0,
+          58.1,
+          23.1,
+          35.6
+        ]
+      },
+      {
+        "sector": "金融",
+        "sector_id": "financials",
+        "momentum_score": 33.2,
+        "weighted_change_pct": 0.92,
+        "turnover_usd": 521639008.26,
+        "vol_surge": 0.98,
+        "price_mom": 0.92,
+        "weight_pct": 10.4,
+        "history_scores": [
+          28.1,
+          28.3,
+          38.2,
+          29.7,
+          33.2
+        ]
+      },
+      {
+        "sector": "散熱液冷",
+        "sector_id": "thermal_cooling",
+        "momentum_score": 32.2,
+        "weighted_change_pct": -2.72,
+        "turnover_usd": 262470332.94,
+        "vol_surge": 0.74,
+        "price_mom": -2.72,
+        "weight_pct": 5.2,
+        "history_scores": [
+          40.0,
+          100.0,
+          100.0,
+          35.3,
+          32.2
         ]
       },
       {
         "sector": "水泥",
         "sector_id": "cement",
-        "momentum_score": 11.2,
-        "weighted_change_pct": 0.22,
-        "turnover_usd": 41382762.63,
-        "vol_surge": 0.65,
-        "price_mom": 0.22,
-        "weight_pct": 0.8,
+        "momentum_score": 28.7,
+        "weighted_change_pct": 0.95,
+        "turnover_usd": 57243804.32,
+        "vol_surge": 0.9,
+        "price_mom": 0.95,
+        "weight_pct": 1.1,
         "history_scores": [
-          7.9,
           10.0,
           2.8,
           25.0,
-          11.2
+          11.8,
+          28.7
+        ]
+      },
+      {
+        "sector": "先進封裝",
+        "sector_id": "advanced_packaging",
+        "momentum_score": 25.2,
+        "weighted_change_pct": -2.9,
+        "turnover_usd": 341842333.92,
+        "vol_surge": 0.6,
+        "price_mom": -2.9,
+        "weight_pct": 6.8,
+        "history_scores": [
+          13.0,
+          12.6,
+          0.2,
+          44.9,
+          25.2
+        ]
+      },
+      {
+        "sector": "儲能",
+        "sector_id": "energy_storage",
+        "momentum_score": 21.4,
+        "weighted_change_pct": 0.94,
+        "turnover_usd": 1178847980.89,
+        "vol_surge": 0.78,
+        "price_mom": 0.94,
+        "weight_pct": 23.5,
+        "history_scores": [
+          4.1,
+          22.1,
+          54.0,
+          25.6,
+          21.4
+        ]
+      },
+      {
+        "sector": "面板顯示器",
+        "sector_id": "display_panel",
+        "momentum_score": 16.5,
+        "weighted_change_pct": -1.63,
+        "turnover_usd": 269768579.71,
+        "vol_surge": 0.62,
+        "price_mom": -1.63,
+        "weight_pct": 5.4,
+        "history_scores": [
+          0.0,
+          10.4,
+          30.5,
+          24.3,
+          16.5
         ]
       },
       {
         "sector": "電動車供應鏈",
         "sector_id": "ev_supply_chain",
-        "momentum_score": 2.5,
-        "weighted_change_pct": -0.69,
-        "turnover_usd": 185864894.01,
+        "momentum_score": 0.0,
+        "weighted_change_pct": 0.39,
+        "turnover_usd": 180438977.65,
         "vol_surge": 0.5,
-        "price_mom": -0.69,
+        "price_mom": 0.39,
         "weight_pct": 3.6,
         "history_scores": [
-          38.9,
           4.9,
           1.4,
           32.9,
-          2.5
+          2.5,
+          0.0
         ]
       }
     ],
@@ -5019,9 +4989,9 @@
       {
         "sector": "半導體設備",
         "sector_id": "semiconductor_equipment",
-        "momentum_score": 58.4,
+        "momentum_score": 58.5,
         "weighted_change_pct": -3.13,
-        "turnover_usd": 4440400239.11,
+        "turnover_usd": 4446227515.17,
         "vol_surge": 0.82,
         "price_mom": -3.13,
         "weight_pct": 3.5,
@@ -5030,7 +5000,7 @@
           44.7,
           60.2,
           28.7,
-          58.4
+          58.5
         ]
       },
       {
@@ -5068,6 +5038,23 @@
         ]
       },
       {
+        "sector": "太陽能",
+        "sector_id": "solar",
+        "momentum_score": 54.2,
+        "weighted_change_pct": 2.43,
+        "turnover_usd": 349273876.08,
+        "vol_surge": 0.88,
+        "price_mom": 2.43,
+        "weight_pct": 0.3,
+        "history_scores": [
+          36.3,
+          36.9,
+          46.6,
+          24.4,
+          54.2
+        ]
+      },
+      {
         "sector": "鋼鐵",
         "sector_id": "steel",
         "momentum_score": 54.1,
@@ -5082,23 +5069,6 @@
           63.4,
           74.9,
           54.1
-        ]
-      },
-      {
-        "sector": "太陽能",
-        "sector_id": "solar",
-        "momentum_score": 53.8,
-        "weighted_change_pct": 2.43,
-        "turnover_usd": 347344186.16,
-        "vol_surge": 0.88,
-        "price_mom": 2.43,
-        "weight_pct": 0.3,
-        "history_scores": [
-          36.3,
-          36.9,
-          46.6,
-          24.4,
-          53.8
         ]
       },
       {
@@ -5121,26 +5091,43 @@
       {
         "sector": "網通設備",
         "sector_id": "networking_equipment",
-        "momentum_score": 44.8,
+        "momentum_score": 46.6,
         "weighted_change_pct": 0.88,
-        "turnover_usd": 6149051556.32,
-        "vol_surge": 1.02,
+        "turnover_usd": 6315996419.99,
+        "vol_surge": 1.04,
         "price_mom": 0.88,
-        "weight_pct": 4.8,
+        "weight_pct": 5.0,
         "history_scores": [
           24.9,
           36.2,
           70.2,
           68.8,
-          44.8
+          46.6
+        ]
+      },
+      {
+        "sector": "電源供應器",
+        "sector_id": "power_supply",
+        "momentum_score": 45.2,
+        "weighted_change_pct": -0.33,
+        "turnover_usd": 1569321000.0,
+        "vol_surge": 1.11,
+        "price_mom": -0.33,
+        "weight_pct": 1.2,
+        "history_scores": [
+          10.9,
+          57.8,
+          97.4,
+          24.4,
+          45.2
         ]
       },
       {
         "sector": "光通訊與光模組",
         "sector_id": "optical_communication",
-        "momentum_score": 44.3,
+        "momentum_score": 44.4,
         "weighted_change_pct": -2.98,
-        "turnover_usd": 1749751700.06,
+        "turnover_usd": 1751265300.13,
         "vol_surge": 0.65,
         "price_mom": -2.98,
         "weight_pct": 1.4,
@@ -5149,7 +5136,7 @@
           22.3,
           75.9,
           20.3,
-          44.3
+          44.4
         ]
       },
       {
@@ -5167,23 +5154,6 @@
           11.2,
           18.4,
           43.3
-        ]
-      },
-      {
-        "sector": "電源供應器",
-        "sector_id": "power_supply",
-        "momentum_score": 40.4,
-        "weighted_change_pct": -0.33,
-        "turnover_usd": 1473537247.56,
-        "vol_surge": 1.05,
-        "price_mom": -0.33,
-        "weight_pct": 1.2,
-        "history_scores": [
-          10.9,
-          57.8,
-          97.4,
-          24.4,
-          40.4
         ]
       },
       {
@@ -5240,18 +5210,18 @@
       {
         "sector": "手機組裝/蘋果供應鏈",
         "sector_id": "smartphone_apple_supply_chain",
-        "momentum_score": 32.8,
+        "momentum_score": 33.4,
         "weighted_change_pct": 1.26,
-        "turnover_usd": 13234863950.9,
-        "vol_surge": 0.78,
+        "turnover_usd": 13367050819.68,
+        "vol_surge": 0.79,
         "price_mom": 1.26,
-        "weight_pct": 10.4,
+        "weight_pct": 10.6,
         "history_scores": [
           26.8,
           36.0,
           50.9,
           69.0,
-          32.8
+          33.4
         ]
       },
       {
@@ -5325,18 +5295,18 @@
       {
         "sector": "IC設計",
         "sector_id": "ic_design",
-        "momentum_score": 23.1,
-        "weighted_change_pct": 0.74,
-        "turnover_usd": 44866386627.0,
-        "vol_surge": 0.73,
-        "price_mom": 0.74,
-        "weight_pct": 35.4,
+        "momentum_score": 23.5,
+        "weighted_change_pct": 0.73,
+        "turnover_usd": 45485514466.79,
+        "vol_surge": 0.74,
+        "price_mom": 0.73,
+        "weight_pct": 36.1,
         "history_scores": [
           35.3,
           33.6,
           83.0,
           40.8,
-          23.1
+          23.5
         ]
       },
       {
@@ -5347,7 +5317,7 @@
         "turnover_usd": 1070946726.93,
         "vol_surge": 0.82,
         "price_mom": -0.2,
-        "weight_pct": 0.8,
+        "weight_pct": 0.9,
         "history_scores": [
           29.9,
           20.6,
@@ -5393,10 +5363,10 @@
       {
         "sector": "遊戲與數位內容",
         "sector_id": "gaming_digital_content",
-        "momentum_score": 20.4,
+        "momentum_score": 21.8,
         "weighted_change_pct": -0.02,
-        "turnover_usd": 758663608.41,
-        "vol_surge": 0.82,
+        "turnover_usd": 777644896.52,
+        "vol_surge": 0.84,
         "price_mom": -0.02,
         "weight_pct": 0.6,
         "history_scores": [
@@ -5404,7 +5374,24 @@
           21.6,
           18.1,
           35.4,
-          20.4
+          21.8
+        ]
+      },
+      {
+        "sector": "記憶體",
+        "sector_id": "memory",
+        "momentum_score": 21.2,
+        "weighted_change_pct": -0.79,
+        "turnover_usd": 23987360000.0,
+        "vol_surge": 0.7,
+        "price_mom": -0.79,
+        "weight_pct": 19.1,
+        "history_scores": [
+          24.8,
+          50.1,
+          71.5,
+          73.1,
+          21.2
         ]
       },
       {
@@ -5427,35 +5414,35 @@
       {
         "sector": "晶圓代工",
         "sector_id": "wafer_foundry",
-        "momentum_score": 19.1,
+        "momentum_score": 19.3,
         "weighted_change_pct": 0.68,
-        "turnover_usd": 4501970618.02,
+        "turnover_usd": 4521441498.27,
         "vol_surge": 0.69,
         "price_mom": 0.68,
-        "weight_pct": 3.5,
+        "weight_pct": 3.6,
         "history_scores": [
           19.9,
           34.3,
           69.4,
           20.3,
-          19.1
+          19.3
         ]
       },
       {
-        "sector": "記憶體",
-        "sector_id": "memory",
-        "momentum_score": 18.8,
-        "weighted_change_pct": -0.79,
-        "turnover_usd": 22831040000.0,
-        "vol_surge": 0.66,
-        "price_mom": -0.79,
-        "weight_pct": 18.0,
+        "sector": "電動車供應鏈",
+        "sector_id": "ev_supply_chain",
+        "momentum_score": 18.7,
+        "weighted_change_pct": -0.46,
+        "turnover_usd": 10616450715.69,
+        "vol_surge": 0.72,
+        "price_mom": -0.46,
+        "weight_pct": 8.4,
         "history_scores": [
-          24.8,
-          50.1,
-          71.5,
-          73.1,
-          18.8
+          20.7,
+          13.4,
+          26.0,
+          58.1,
+          18.7
         ]
       },
       {
@@ -5476,20 +5463,20 @@
         ]
       },
       {
-        "sector": "電動車供應鏈",
-        "sector_id": "ev_supply_chain",
-        "momentum_score": 18.6,
-        "weighted_change_pct": -0.46,
-        "turnover_usd": 10588886299.09,
+        "sector": "車用電子",
+        "sector_id": "automotive_electronics",
+        "momentum_score": 18.4,
+        "weighted_change_pct": -0.45,
+        "turnover_usd": 1093294629.5,
         "vol_surge": 0.72,
-        "price_mom": -0.46,
-        "weight_pct": 8.3,
+        "price_mom": -0.45,
+        "weight_pct": 0.9,
         "history_scores": [
-          20.7,
-          13.4,
-          26.0,
-          58.1,
-          18.6
+          5.0,
+          31.5,
+          58.5,
+          20.9,
+          18.4
         ]
       },
       {
@@ -5512,10 +5499,10 @@
       {
         "sector": "AI伺服器與雲端基建",
         "sector_id": "ai_server_cloud_infra",
-        "momentum_score": 10.1,
+        "momentum_score": 10.2,
         "weighted_change_pct": 0.72,
-        "turnover_usd": 2234086467.03,
-        "vol_surge": 0.55,
+        "turnover_usd": 2243291212.92,
+        "vol_surge": 0.56,
         "price_mom": 0.72,
         "weight_pct": 1.8,
         "history_scores": [
@@ -5523,708 +5510,657 @@
           39.1,
           54.8,
           26.3,
-          10.1
-        ]
-      },
-      {
-        "sector": "重電與電網",
-        "sector_id": "heavy_electric_grid",
-        "momentum_score": 9.4,
-        "weighted_change_pct": 0.55,
-        "turnover_usd": 1796688063.65,
-        "vol_surge": 0.57,
-        "price_mom": 0.55,
-        "weight_pct": 1.4,
-        "history_scores": [
-          13.0,
-          49.6,
-          40.5,
-          25.2,
-          9.4
-        ]
-      },
-      {
-        "sector": "風電",
-        "sector_id": "wind_power",
-        "momentum_score": 9.4,
-        "weighted_change_pct": 0.55,
-        "turnover_usd": 1796688063.65,
-        "vol_surge": 0.57,
-        "price_mom": 0.55,
-        "weight_pct": 1.4,
-        "history_scores": [
-          13.0,
-          49.6,
-          40.5,
-          25.2,
-          9.4
-        ]
-      },
-      {
-        "sector": "車用電子",
-        "sector_id": "automotive_electronics",
-        "momentum_score": 5.9,
-        "weighted_change_pct": -0.45,
-        "turnover_usd": 823613653.46,
-        "vol_surge": 0.54,
-        "price_mom": -0.45,
-        "weight_pct": 0.6,
-        "history_scores": [
-          5.0,
-          31.5,
-          58.5,
-          20.9,
-          5.9
+          10.2
         ]
       }
     ],
     "JP": [
       {
-        "sector": "IC設計",
-        "sector_id": "ic_design",
-        "momentum_score": 84.4,
-        "weighted_change_pct": -2.09,
-        "turnover_usd": 292428221.88,
-        "vol_surge": 1.35,
-        "price_mom": -2.09,
-        "weight_pct": 6.1,
-        "history_scores": [
-          10.5,
-          66.7,
-          100.0,
-          79.9,
-          84.4
-        ]
-      },
-      {
-        "sector": "車用電子",
-        "sector_id": "automotive_electronics",
-        "momentum_score": 80.5,
-        "weighted_change_pct": 2.42,
-        "turnover_usd": 123885565.33,
-        "vol_surge": 1.2,
-        "price_mom": 2.42,
+        "sector": "醫療器材",
+        "sector_id": "medical_devices",
+        "momentum_score": 94.0,
+        "weighted_change_pct": 2.79,
+        "turnover_usd": 108683006.43,
+        "vol_surge": 1.12,
+        "price_mom": 2.79,
         "weight_pct": 2.6,
         "history_scores": [
-          22.2,
-          45.3,
-          22.0,
-          20.9,
-          80.5
+          0.0,
+          18.1,
+          20.2,
+          35.8,
+          94.0
         ]
       },
       {
         "sector": "半導體設備",
         "sector_id": "semiconductor_equipment",
-        "momentum_score": 69.0,
-        "weighted_change_pct": -3.02,
-        "turnover_usd": 1443481724.91,
-        "vol_surge": 0.84,
-        "price_mom": -3.02,
-        "weight_pct": 29.9,
+        "momentum_score": 65.0,
+        "weighted_change_pct": -2.55,
+        "turnover_usd": 1240447515.58,
+        "vol_surge": 0.76,
+        "price_mom": -2.55,
+        "weight_pct": 29.8,
         "history_scores": [
-          34.0,
           68.8,
           5.3,
           10.1,
-          69.0
-        ]
-      },
-      {
-        "sector": "鋼鐵",
-        "sector_id": "steel",
-        "momentum_score": 68.4,
-        "weighted_change_pct": 1.58,
-        "turnover_usd": 135425112.52,
-        "vol_surge": 1.23,
-        "price_mom": 1.58,
-        "weight_pct": 2.8,
-        "history_scores": [
-          16.8,
-          13.3,
-          13.6,
-          22.1,
-          68.4
-        ]
-      },
-      {
-        "sector": "貨櫃航運",
-        "sector_id": "container_shipping",
-        "momentum_score": 58.4,
-        "weighted_change_pct": 1.71,
-        "turnover_usd": 92575446.7,
-        "vol_surge": 1.03,
-        "price_mom": 1.71,
-        "weight_pct": 1.9,
-        "history_scores": [
-          23.7,
-          39.3,
-          16.9,
-          27.3,
-          58.4
-        ]
-      },
-      {
-        "sector": "電動車供應鏈",
-        "sector_id": "ev_supply_chain",
-        "momentum_score": 47.4,
-        "weighted_change_pct": -2.22,
-        "turnover_usd": 156230460.67,
-        "vol_surge": 0.7,
-        "price_mom": -2.22,
-        "weight_pct": 3.2,
-        "history_scores": [
-          3.2,
-          38.7,
-          1.9,
-          15.2,
-          47.4
-        ]
-      },
-      {
-        "sector": "儲能",
-        "sector_id": "energy_storage",
-        "momentum_score": 47.4,
-        "weighted_change_pct": -2.22,
-        "turnover_usd": 156230460.67,
-        "vol_surge": 0.7,
-        "price_mom": -2.22,
-        "weight_pct": 3.2,
-        "history_scores": [
-          3.2,
-          38.7,
-          1.9,
-          15.2,
-          47.4
+          69.0,
+          65.0
         ]
       },
       {
         "sector": "被動元件",
         "sector_id": "passive_components",
-        "momentum_score": 43.0,
-        "weighted_change_pct": -2.35,
-        "turnover_usd": 396038851.58,
-        "vol_surge": 0.59,
-        "price_mom": -2.35,
-        "weight_pct": 8.2,
+        "momentum_score": 63.1,
+        "weighted_change_pct": -3.01,
+        "turnover_usd": 384631735.63,
+        "vol_surge": 0.62,
+        "price_mom": -3.01,
+        "weight_pct": 9.2,
         "history_scores": [
-          4.7,
           60.7,
           2.6,
           7.0,
-          43.0
-        ]
-      },
-      {
-        "sector": "醫療器材",
-        "sector_id": "medical_devices",
-        "momentum_score": 35.8,
-        "weighted_change_pct": 1.17,
-        "turnover_usd": 77264310.06,
-        "vol_surge": 0.8,
-        "price_mom": 1.17,
-        "weight_pct": 1.6,
-        "history_scores": [
-          27.3,
-          0.0,
-          18.1,
-          20.2,
-          35.8
-        ]
-      },
-      {
-        "sector": "生技新藥",
-        "sector_id": "biotech_pharma",
-        "momentum_score": 35.2,
-        "weighted_change_pct": 1.92,
-        "turnover_usd": 142119265.24,
-        "vol_surge": 0.59,
-        "price_mom": 1.92,
-        "weight_pct": 2.9,
-        "history_scores": [
-          37.0,
-          57.0,
-          14.6,
-          10.1,
-          35.2
+          43.0,
+          63.1
         ]
       },
       {
         "sector": "航空",
         "sector_id": "airlines",
-        "momentum_score": 32.2,
-        "weighted_change_pct": 1.27,
-        "turnover_usd": 37116877.02,
-        "vol_surge": 0.72,
-        "price_mom": 1.27,
-        "weight_pct": 0.8,
+        "momentum_score": 50.6,
+        "weighted_change_pct": -1.73,
+        "turnover_usd": 37144217.03,
+        "vol_surge": 0.74,
+        "price_mom": -1.73,
+        "weight_pct": 0.9,
         "history_scores": [
-          49.4,
           48.7,
           6.0,
           19.8,
-          32.2
+          32.2,
+          50.6
         ]
       },
       {
-        "sector": "遊戲與數位內容",
-        "sector_id": "gaming_digital_content",
-        "momentum_score": 30.3,
-        "weighted_change_pct": -0.85,
-        "turnover_usd": 489944147.17,
-        "vol_surge": 0.8,
-        "price_mom": -0.85,
-        "weight_pct": 10.1,
+        "sector": "鋼鐵",
+        "sector_id": "steel",
+        "momentum_score": 50.0,
+        "weighted_change_pct": -0.03,
+        "turnover_usd": 124928083.55,
+        "vol_surge": 1.15,
+        "price_mom": -0.03,
+        "weight_pct": 3.0,
         "history_scores": [
-          6.0,
-          33.6,
-          38.1,
-          36.6,
-          30.3
+          13.3,
+          13.6,
+          22.1,
+          68.4,
+          50.0
+        ]
+      },
+      {
+        "sector": "貨櫃航運",
+        "sector_id": "container_shipping",
+        "momentum_score": 49.8,
+        "weighted_change_pct": 1.14,
+        "turnover_usd": 80030049.67,
+        "vol_surge": 0.88,
+        "price_mom": 1.14,
+        "weight_pct": 1.9,
+        "history_scores": [
+          39.3,
+          16.9,
+          27.3,
+          58.4,
+          49.8
+        ]
+      },
+      {
+        "sector": "重電與電網",
+        "sector_id": "heavy_electric_grid",
+        "momentum_score": 49.2,
+        "weighted_change_pct": -1.81,
+        "turnover_usd": 295444580.98,
+        "vol_surge": 0.71,
+        "price_mom": -1.81,
+        "weight_pct": 7.1,
+        "history_scores": [
+          44.5,
+          19.0,
+          37.5,
+          13.5,
+          49.2
+        ]
+      },
+      {
+        "sector": "生技新藥",
+        "sector_id": "biotech_pharma",
+        "momentum_score": 36.8,
+        "weighted_change_pct": -1.04,
+        "turnover_usd": 165658942.56,
+        "vol_surge": 0.71,
+        "price_mom": -1.04,
+        "weight_pct": 4.0,
+        "history_scores": [
+          57.0,
+          14.6,
+          10.1,
+          35.2,
+          36.8
+        ]
+      },
+      {
+        "sector": "電信",
+        "sector_id": "telecom",
+        "momentum_score": 31.0,
+        "weighted_change_pct": -0.28,
+        "turnover_usd": 164037638.73,
+        "vol_surge": 0.81,
+        "price_mom": -0.28,
+        "weight_pct": 3.9,
+        "history_scores": [
+          19.4,
+          26.0,
+          23.0,
+          11.1,
+          31.0
+        ]
+      },
+      {
+        "sector": "面板顯示器",
+        "sector_id": "display_panel",
+        "momentum_score": 28.3,
+        "weighted_change_pct": 0.64,
+        "turnover_usd": 8776176.73,
+        "vol_surge": 0.69,
+        "price_mom": 0.64,
+        "weight_pct": 0.2,
+        "history_scores": [
+          65.7,
+          24.1,
+          13.6,
+          21.5,
+          28.3
         ]
       },
       {
         "sector": "半導體材料",
         "sector_id": "semiconductor_materials",
-        "momentum_score": 29.9,
-        "weighted_change_pct": -1.83,
-        "turnover_usd": 108545390.87,
-        "vol_surge": 0.52,
-        "price_mom": -1.83,
-        "weight_pct": 2.2,
+        "momentum_score": 27.0,
+        "weighted_change_pct": -0.49,
+        "turnover_usd": 141721686.42,
+        "vol_surge": 0.71,
+        "price_mom": -0.49,
+        "weight_pct": 3.4,
         "history_scores": [
-          15.9,
           64.4,
           5.9,
           0.7,
-          29.9
-        ]
-      },
-      {
-        "sector": "面板顯示器",
-        "sector_id": "display_panel",
-        "momentum_score": 21.5,
-        "weighted_change_pct": -0.64,
-        "turnover_usd": 9133056.01,
-        "vol_surge": 0.72,
-        "price_mom": -0.64,
-        "weight_pct": 0.2,
-        "history_scores": [
-          100.0,
-          65.7,
-          24.1,
-          13.6,
-          21.5
-        ]
-      },
-      {
-        "sector": "金融",
-        "sector_id": "financials",
-        "momentum_score": 17.0,
-        "weighted_change_pct": -0.13,
-        "turnover_usd": 538763007.49,
-        "vol_surge": 0.78,
-        "price_mom": -0.13,
-        "weight_pct": 11.1,
-        "history_scores": [
-          52.4,
-          41.0,
-          9.1,
-          19.1,
-          17.0
-        ]
-      },
-      {
-        "sector": "AI伺服器與雲端基建",
-        "sector_id": "ai_server_cloud_infra",
-        "momentum_score": 13.9,
-        "weighted_change_pct": -0.48,
-        "turnover_usd": 134984562.89,
-        "vol_surge": 0.63,
-        "price_mom": -0.48,
-        "weight_pct": 2.8,
-        "history_scores": [
-          20.8,
-          50.3,
-          5.1,
-          61.6,
-          13.9
-        ]
-      },
-      {
-        "sector": "重電與電網",
-        "sector_id": "heavy_electric_grid",
-        "momentum_score": 13.5,
-        "weighted_change_pct": -0.05,
-        "turnover_usd": 324022098.88,
-        "vol_surge": 0.75,
-        "price_mom": -0.05,
-        "weight_pct": 6.7,
-        "history_scores": [
-          4.8,
-          44.5,
-          19.0,
-          37.5,
-          13.5
-        ]
-      },
-      {
-        "sector": "電信",
-        "sector_id": "telecom",
-        "momentum_score": 11.1,
-        "weighted_change_pct": 0.34,
-        "turnover_usd": 129764485.72,
-        "vol_surge": 0.63,
-        "price_mom": 0.34,
-        "weight_pct": 2.7,
-        "history_scores": [
-          16.1,
-          19.4,
-          26.0,
-          23.0,
-          11.1
-        ]
-      },
-      {
-        "sector": "散熱液冷",
-        "sector_id": "thermal_cooling",
-        "momentum_score": 9.9,
-        "weighted_change_pct": -0.08,
-        "turnover_usd": 45321243.54,
-        "vol_surge": 0.68,
-        "price_mom": -0.08,
-        "weight_pct": 0.9,
-        "history_scores": [
-          2.3,
-          37.7,
-          12.7,
-          25.9,
-          9.9
-        ]
-      }
-    ],
-    "KR": [
-      {
-        "sector": "電動車供應鏈",
-        "sector_id": "ev_supply_chain",
-        "momentum_score": 100.0,
-        "weighted_change_pct": -6.17,
-        "turnover_usd": 218381163.43,
-        "vol_surge": 1.3,
-        "price_mom": -6.17,
-        "weight_pct": 2.0,
-        "history_scores": [
-          26.3,
-          38.2,
-          7.8,
-          5.9,
-          100.0
-        ]
-      },
-      {
-        "sector": "儲能",
-        "sector_id": "energy_storage",
-        "momentum_score": 100.0,
-        "weighted_change_pct": -6.17,
-        "turnover_usd": 218381163.43,
-        "vol_surge": 1.3,
-        "price_mom": -6.17,
-        "weight_pct": 2.0,
-        "history_scores": [
-          26.3,
-          38.2,
-          7.8,
-          5.9,
-          100.0
-        ]
-      },
-      {
-        "sector": "晶圓代工",
-        "sector_id": "wafer_foundry",
-        "momentum_score": 53.0,
-        "weighted_change_pct": -3.61,
-        "turnover_usd": 2040040600.53,
-        "vol_surge": 0.85,
-        "price_mom": -3.61,
-        "weight_pct": 18.6,
-        "history_scores": [
-          25.8,
-          75.5,
-          15.9,
-          44.0,
-          53.0
-        ]
-      },
-      {
-        "sector": "手機組裝/蘋果供應鏈",
-        "sector_id": "smartphone_apple_supply_chain",
-        "momentum_score": 53.0,
-        "weighted_change_pct": -3.61,
-        "turnover_usd": 2040040600.53,
-        "vol_surge": 0.85,
-        "price_mom": -3.61,
-        "weight_pct": 18.6,
-        "history_scores": [
-          25.8,
-          75.5,
-          15.9,
-          44.0,
-          53.0
-        ]
-      },
-      {
-        "sector": "生技新藥",
-        "sector_id": "biotech_pharma",
-        "momentum_score": 52.6,
-        "weighted_change_pct": 2.93,
-        "turnover_usd": 64936145.01,
-        "vol_surge": 0.94,
-        "price_mom": 2.93,
-        "weight_pct": 0.6,
-        "history_scores": [
-          24.0,
-          8.5,
-          53.4,
-          19.7,
-          52.6
-        ]
-      },
-      {
-        "sector": "記憶體",
-        "sector_id": "memory",
-        "momentum_score": 49.2,
-        "weighted_change_pct": -4.34,
-        "turnover_usd": 3727777001.22,
-        "vol_surge": 0.69,
-        "price_mom": -4.34,
-        "weight_pct": 34.0,
-        "history_scores": [
-          29.1,
-          67.3,
-          12.2,
-          31.2,
-          49.2
-        ]
-      },
-      {
-        "sector": "被動元件",
-        "sector_id": "passive_components",
-        "momentum_score": 48.3,
-        "weighted_change_pct": -5.7,
-        "turnover_usd": 269782806.14,
-        "vol_surge": 0.49,
-        "price_mom": -5.7,
-        "weight_pct": 2.5,
-        "history_scores": [
-          41.0,
-          38.1,
-          2.3,
-          15.3,
-          48.3
-        ]
-      },
-      {
-        "sector": "散熱液冷",
-        "sector_id": "thermal_cooling",
-        "momentum_score": 48.3,
-        "weighted_change_pct": -5.7,
-        "turnover_usd": 269782806.14,
-        "vol_surge": 0.49,
-        "price_mom": -5.7,
-        "weight_pct": 2.5,
-        "history_scores": [
-          41.0,
-          38.1,
-          2.3,
-          15.3,
-          48.3
-        ]
-      },
-      {
-        "sector": "AI伺服器與雲端基建",
-        "sector_id": "ai_server_cloud_infra",
-        "momentum_score": 46.6,
-        "weighted_change_pct": -5.21,
-        "turnover_usd": 1687736400.69,
-        "vol_surge": 0.53,
-        "price_mom": -5.21,
-        "weight_pct": 15.4,
-        "history_scores": [
-          31.6,
-          59.3,
-          10.8,
-          17.7,
-          46.6
+          29.9,
+          27.0
         ]
       },
       {
         "sector": "車用電子",
         "sector_id": "automotive_electronics",
-        "momentum_score": 45.9,
-        "weighted_change_pct": 0.78,
-        "turnover_usd": 147962452.74,
-        "vol_surge": 1.12,
-        "price_mom": 0.78,
-        "weight_pct": 1.3,
+        "momentum_score": 26.3,
+        "weighted_change_pct": 0.25,
+        "turnover_usd": 77807326.51,
+        "vol_surge": 0.75,
+        "price_mom": 0.25,
+        "weight_pct": 1.9,
         "history_scores": [
-          34.1,
-          53.9,
-          100.0,
-          100.0,
-          45.9
-        ]
-      },
-      {
-        "sector": "重電與電網",
-        "sector_id": "heavy_electric_grid",
-        "momentum_score": 42.8,
-        "weighted_change_pct": -2.98,
-        "turnover_usd": 71935360.16,
-        "vol_surge": 0.77,
-        "price_mom": -2.98,
-        "weight_pct": 0.7,
-        "history_scores": [
-          45.2,
-          100.0,
-          3.3,
-          23.6,
-          42.8
+          45.3,
+          22.0,
+          20.9,
+          80.5,
+          26.3
         ]
       },
       {
         "sector": "遊戲與數位內容",
         "sector_id": "gaming_digital_content",
-        "momentum_score": 30.2,
-        "weighted_change_pct": 0.67,
-        "turnover_usd": 7788370.0,
-        "vol_surge": 0.87,
-        "price_mom": 0.67,
-        "weight_pct": 0.1,
-        "history_scores": [
-          76.8,
-          16.2,
-          14.2,
-          8.4,
-          30.2
-        ]
-      },
-      {
-        "sector": "面板顯示器",
-        "sector_id": "display_panel",
-        "momentum_score": 23.1,
-        "weighted_change_pct": -1.98,
-        "turnover_usd": 5811559.27,
-        "vol_surge": 0.57,
-        "price_mom": -1.98,
-        "weight_pct": 0.1,
-        "history_scores": [
-          17.4,
-          42.6,
-          16.2,
-          5.3,
-          23.1
-        ]
-      },
-      {
-        "sector": "航空",
-        "sector_id": "airlines",
-        "momentum_score": 20.8,
-        "weighted_change_pct": 0.51,
-        "turnover_usd": 35925317.83,
-        "vol_surge": 0.73,
-        "price_mom": 0.51,
-        "weight_pct": 0.3,
-        "history_scores": [
-          18.0,
-          73.2,
-          8.0,
-          14.3,
-          20.8
-        ]
-      },
-      {
-        "sector": "電信",
-        "sector_id": "telecom",
-        "momentum_score": 16.4,
-        "weighted_change_pct": -0.82,
-        "turnover_usd": 37127539.7,
-        "vol_surge": 0.62,
-        "price_mom": -0.82,
-        "weight_pct": 0.3,
-        "history_scores": [
-          7.2,
-          0.8,
-          37.1,
-          22.2,
-          16.4
-        ]
-      },
-      {
-        "sector": "鋼鐵",
-        "sector_id": "steel",
-        "momentum_score": 12.4,
-        "weighted_change_pct": 0.0,
-        "turnover_usd": 30556860.37,
+        "momentum_score": 22.9,
+        "weighted_change_pct": 0.45,
+        "turnover_usd": 399580862.76,
         "vol_surge": 0.66,
-        "price_mom": 0.0,
-        "weight_pct": 0.3,
+        "price_mom": 0.45,
+        "weight_pct": 9.6,
         "history_scores": [
-          11.6,
-          23.3,
-          25.1,
-          12.3,
-          12.4
+          33.6,
+          38.1,
+          36.6,
+          30.3,
+          22.9
         ]
       },
       {
         "sector": "金融",
         "sector_id": "financials",
-        "momentum_score": 12.2,
-        "weighted_change_pct": -0.07,
-        "turnover_usd": 66333665.78,
-        "vol_surge": 0.65,
-        "price_mom": -0.07,
+        "momentum_score": 22.3,
+        "weighted_change_pct": -0.39,
+        "turnover_usd": 444076241.12,
+        "vol_surge": 0.66,
+        "price_mom": -0.39,
+        "weight_pct": 10.7,
+        "history_scores": [
+          41.0,
+          9.1,
+          19.1,
+          17.0,
+          22.3
+        ]
+      },
+      {
+        "sector": "AI伺服器與雲端基建",
+        "sector_id": "ai_server_cloud_infra",
+        "momentum_score": 22.0,
+        "weighted_change_pct": -1.34,
+        "turnover_usd": 88896776.41,
+        "vol_surge": 0.43,
+        "price_mom": -1.34,
+        "weight_pct": 2.1,
+        "history_scores": [
+          50.3,
+          5.1,
+          61.6,
+          13.9,
+          22.0
+        ]
+      },
+      {
+        "sector": "散熱液冷",
+        "sector_id": "thermal_cooling",
+        "momentum_score": 21.1,
+        "weighted_change_pct": -0.92,
+        "turnover_usd": 33257715.9,
+        "vol_surge": 0.52,
+        "price_mom": -0.92,
+        "weight_pct": 0.8,
+        "history_scores": [
+          37.7,
+          12.7,
+          25.9,
+          9.9,
+          21.1
+        ]
+      },
+      {
+        "sector": "IC設計",
+        "sector_id": "ic_design",
+        "momentum_score": 19.0,
+        "weighted_change_pct": 0.04,
+        "turnover_usd": 153457890.12,
+        "vol_surge": 0.7,
+        "price_mom": 0.04,
+        "weight_pct": 3.7,
+        "history_scores": [
+          66.7,
+          100.0,
+          79.9,
+          84.4,
+          19.0
+        ]
+      },
+      {
+        "sector": "電動車供應鏈",
+        "sector_id": "ev_supply_chain",
+        "momentum_score": 7.0,
+        "weighted_change_pct": 0.14,
+        "turnover_usd": 107331308.62,
+        "vol_surge": 0.5,
+        "price_mom": 0.14,
+        "weight_pct": 2.6,
+        "history_scores": [
+          38.7,
+          1.9,
+          15.2,
+          47.4,
+          7.0
+        ]
+      },
+      {
+        "sector": "儲能",
+        "sector_id": "energy_storage",
+        "momentum_score": 7.0,
+        "weighted_change_pct": 0.14,
+        "turnover_usd": 107331308.62,
+        "vol_surge": 0.5,
+        "price_mom": 0.14,
+        "weight_pct": 2.6,
+        "history_scores": [
+          38.7,
+          1.9,
+          15.2,
+          47.4,
+          7.0
+        ]
+      }
+    ],
+    "KR": [
+      {
+        "sector": "遊戲與數位內容",
+        "sector_id": "gaming_digital_content",
+        "momentum_score": 97.6,
+        "weighted_change_pct": 2.84,
+        "turnover_usd": 8608121.04,
+        "vol_surge": 0.94,
+        "price_mom": 2.84,
+        "weight_pct": 0.1,
+        "history_scores": [
+          16.2,
+          14.2,
+          8.4,
+          30.7,
+          97.6
+        ]
+      },
+      {
+        "sector": "電動車供應鏈",
+        "sector_id": "ev_supply_chain",
+        "momentum_score": 88.0,
+        "weighted_change_pct": -2.15,
+        "turnover_usd": 157929032.33,
+        "vol_surge": 0.97,
+        "price_mom": -2.15,
+        "weight_pct": 1.5,
+        "history_scores": [
+          38.2,
+          7.8,
+          5.9,
+          100.0,
+          88.0
+        ]
+      },
+      {
+        "sector": "儲能",
+        "sector_id": "energy_storage",
+        "momentum_score": 88.0,
+        "weighted_change_pct": -2.15,
+        "turnover_usd": 157929032.33,
+        "vol_surge": 0.97,
+        "price_mom": -2.15,
+        "weight_pct": 1.5,
+        "history_scores": [
+          38.2,
+          7.8,
+          5.9,
+          100.0,
+          88.0
+        ]
+      },
+      {
+        "sector": "生技新藥",
+        "sector_id": "biotech_pharma",
+        "momentum_score": 85.9,
+        "weighted_change_pct": 2.49,
+        "turnover_usd": 61917051.24,
+        "vol_surge": 0.88,
+        "price_mom": 2.49,
         "weight_pct": 0.6,
         "history_scores": [
-          57.5,
-          47.6,
-          13.1,
-          16.0,
-          12.2
+          8.5,
+          53.4,
+          19.7,
+          52.1,
+          85.9
+        ]
+      },
+      {
+        "sector": "鋼鐵",
+        "sector_id": "steel",
+        "momentum_score": 79.4,
+        "weighted_change_pct": 2.01,
+        "turnover_usd": 41933332.9,
+        "vol_surge": 0.9,
+        "price_mom": 2.01,
+        "weight_pct": 0.4,
+        "history_scores": [
+          23.3,
+          25.1,
+          12.3,
+          13.0,
+          79.4
+        ]
+      },
+      {
+        "sector": "車用電子",
+        "sector_id": "automotive_electronics",
+        "momentum_score": 71.5,
+        "weighted_change_pct": -1.33,
+        "turnover_usd": 124989605.79,
+        "vol_surge": 0.95,
+        "price_mom": -1.33,
+        "weight_pct": 1.1,
+        "history_scores": [
+          53.9,
+          100.0,
+          100.0,
+          46.6,
+          71.5
+        ]
+      },
+      {
+        "sector": "晶圓代工",
+        "sector_id": "wafer_foundry",
+        "momentum_score": 63.3,
+        "weighted_change_pct": 1.06,
+        "turnover_usd": 2175992406.04,
+        "vol_surge": 0.91,
+        "price_mom": 1.06,
+        "weight_pct": 20.0,
+        "history_scores": [
+          75.5,
+          15.9,
+          44.0,
+          51.6,
+          63.3
+        ]
+      },
+      {
+        "sector": "手機組裝/蘋果供應鏈",
+        "sector_id": "smartphone_apple_supply_chain",
+        "momentum_score": 63.3,
+        "weighted_change_pct": 1.06,
+        "turnover_usd": 2175992406.04,
+        "vol_surge": 0.91,
+        "price_mom": 1.06,
+        "weight_pct": 20.0,
+        "history_scores": [
+          75.5,
+          15.9,
+          44.0,
+          51.6,
+          63.3
         ]
       },
       {
         "sector": "貨櫃航運",
         "sector_id": "container_shipping",
-        "momentum_score": 12.2,
-        "weighted_change_pct": 1.5,
-        "turnover_usd": 9799066.73,
-        "vol_surge": 0.45,
-        "price_mom": 1.5,
+        "momentum_score": 56.0,
+        "weighted_change_pct": 1.69,
+        "turnover_usd": 15087487.22,
+        "vol_surge": 0.69,
+        "price_mom": 1.69,
         "weight_pct": 0.1,
         "history_scores": [
-          19.1,
           25.4,
           26.6,
           23.3,
-          12.2
+          12.2,
+          56.0
+        ]
+      },
+      {
+        "sector": "金融",
+        "sector_id": "financials",
+        "momentum_score": 47.9,
+        "weighted_change_pct": 1.86,
+        "turnover_usd": 58129591.45,
+        "vol_surge": 0.56,
+        "price_mom": 1.86,
+        "weight_pct": 0.5,
+        "history_scores": [
+          47.6,
+          13.1,
+          16.0,
+          10.9,
+          47.9
+        ]
+      },
+      {
+        "sector": "被動元件",
+        "sector_id": "passive_components",
+        "momentum_score": 44.3,
+        "weighted_change_pct": -1.48,
+        "turnover_usd": 314982307.89,
+        "vol_surge": 0.6,
+        "price_mom": -1.48,
+        "weight_pct": 2.9,
+        "history_scores": [
+          38.1,
+          2.3,
+          15.3,
+          49.4,
+          44.3
+        ]
+      },
+      {
+        "sector": "散熱液冷",
+        "sector_id": "thermal_cooling",
+        "momentum_score": 44.3,
+        "weighted_change_pct": -1.48,
+        "turnover_usd": 314982307.89,
+        "vol_surge": 0.6,
+        "price_mom": -1.48,
+        "weight_pct": 2.9,
+        "history_scores": [
+          38.1,
+          2.3,
+          15.3,
+          49.4,
+          44.3
+        ]
+      },
+      {
+        "sector": "航空",
+        "sector_id": "airlines",
+        "momentum_score": 34.9,
+        "weighted_change_pct": 0.0,
+        "turnover_usd": 38422790.17,
+        "vol_surge": 0.8,
+        "price_mom": 0.0,
+        "weight_pct": 0.4,
+        "history_scores": [
+          73.2,
+          8.0,
+          14.3,
+          19.5,
+          34.9
+        ]
+      },
+      {
+        "sector": "記憶體",
+        "sector_id": "memory",
+        "momentum_score": 34.4,
+        "weighted_change_pct": 0.46,
+        "turnover_usd": 3658712818.8,
+        "vol_surge": 0.69,
+        "price_mom": 0.46,
+        "weight_pct": 33.6,
+        "history_scores": [
+          67.3,
+          12.2,
+          31.2,
+          48.5,
+          34.4
+        ]
+      },
+      {
+        "sector": "面板顯示器",
+        "sector_id": "display_panel",
+        "momentum_score": 26.6,
+        "weighted_change_pct": 0.72,
+        "turnover_usd": 5373465.62,
+        "vol_surge": 0.55,
+        "price_mom": 0.72,
+        "weight_pct": 0.0,
+        "history_scores": [
+          42.6,
+          16.2,
+          5.3,
+          23.9,
+          26.6
         ]
       },
       {
         "sector": "塑化",
         "sector_id": "petrochemicals",
-        "momentum_score": 8.8,
-        "weighted_change_pct": 0.38,
-        "turnover_usd": 22889781.88,
-        "vol_surge": 0.55,
-        "price_mom": 0.38,
+        "momentum_score": 21.1,
+        "weighted_change_pct": -0.56,
+        "turnover_usd": 20444999.11,
+        "vol_surge": 0.52,
+        "price_mom": -0.56,
         "weight_pct": 0.2,
         "history_scores": [
-          77.0,
           31.2,
           11.6,
           7.6,
-          8.8
+          7.7,
+          21.1
+        ]
+      },
+      {
+        "sector": "電信",
+        "sector_id": "telecom",
+        "momentum_score": 18.3,
+        "weighted_change_pct": 0.68,
+        "turnover_usd": 26665441.96,
+        "vol_surge": 0.46,
+        "price_mom": 0.68,
+        "weight_pct": 0.2,
+        "history_scores": [
+          0.8,
+          37.1,
+          22.2,
+          17.0,
+          18.3
+        ]
+      },
+      {
+        "sector": "AI伺服器與雲端基建",
+        "sector_id": "ai_server_cloud_infra",
+        "momentum_score": 15.3,
+        "weighted_change_pct": -0.42,
+        "turnover_usd": 1482720412.76,
+        "vol_surge": 0.48,
+        "price_mom": -0.42,
+        "weight_pct": 13.6,
+        "history_scores": [
+          59.3,
+          10.8,
+          17.7,
+          46.6,
+          15.3
+        ]
+      },
+      {
+        "sector": "重電與電網",
+        "sector_id": "heavy_electric_grid",
+        "momentum_score": 12.7,
+        "weighted_change_pct": -0.72,
+        "turnover_usd": 36003523.1,
+        "vol_surge": 0.38,
+        "price_mom": -0.72,
+        "weight_pct": 0.3,
+        "history_scores": [
+          100.0,
+          3.3,
+          23.6,
+          42.7,
+          12.7
         ]
       }
     ]
