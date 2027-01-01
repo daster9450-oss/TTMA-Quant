@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-31T15:00:19Z",
+  "generated_at_utc": "2027-01-01T15:30:44Z",
   "fx_rates_usd_base": {
     "USD": 1.0,
-    "TWD": 33.082000732421875,
-    "CNY": 6.66540002822876,
-    "JPY": 162.7899932861328,
-    "KRW": 1327.030029296875
+    "TWD": 33.06679916381836,
+    "CNY": 6.664999961853027,
+    "JPY": 162.5500030517578,
+    "KRW": 1326.800048828125
   },
   "cross_market_table": [
     {
@@ -25,8 +25,8 @@
               },
               "close": 2150.0,
               "pct_change": -1.15,
-              "volume": 17680777,
-              "turnover_usd": 1149074110.04,
+              "volume": 17108111,
+              "turnover_usd": 1112367679.37,
               "as_of_date": "2026-12-31"
             },
             {
@@ -39,8 +39,8 @@
               },
               "close": 83.0,
               "pct_change": -1.19,
-              "volume": 60370761,
-              "turnover_usd": 151465239.47,
+              "volume": 60195929,
+              "turnover_usd": 151096030.86,
               "as_of_date": "2026-12-31"
             },
             {
@@ -53,8 +53,8 @@
               },
               "close": 47.75,
               "pct_change": -0.31,
-              "volume": 19550795,
-              "turnover_usd": 28219286.64,
+              "volume": 19447844,
+              "turnover_usd": 28083593.65,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -75,7 +75,7 @@
               "close": 111.91,
               "pct_change": 2.89,
               "volume": 30734124,
-              "turnover_usd": 516016430.35,
+              "turnover_usd": 516047404.21,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -95,8 +95,8 @@
               },
               "close": 56.57,
               "pct_change": -1.62,
-              "volume": 55892200,
-              "turnover_usd": 3161821736.94,
+              "volume": 56014600,
+              "turnover_usd": 3168745904.91,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -117,7 +117,7 @@
               "close": 176100.0,
               "pct_change": -2.76,
               "volume": 11050802,
-              "turnover_usd": 1466467366.4,
+              "turnover_usd": 1466721556.06,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -143,8 +143,8 @@
               },
               "close": 3740.0,
               "pct_change": 0.54,
-              "volume": 3901458,
-              "turnover_usd": 441069239.98,
+              "volume": 3603621,
+              "turnover_usd": 407585338.79,
               "as_of_date": "2026-12-31"
             },
             {
@@ -157,8 +157,8 @@
               },
               "close": 443.5,
               "pct_change": 0.91,
-              "volume": 3014250,
-              "turnover_usd": 40409281.34,
+              "volume": 2977639,
+              "turnover_usd": 39936822.73,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -178,8 +178,8 @@
               },
               "close": 136.67,
               "pct_change": -2.46,
-              "volume": 157056000,
-              "turnover_usd": 21464843232.42,
+              "volume": 158010000,
+              "turnover_usd": 21595226410.68,
               "as_of_date": "2026-12-30"
             },
             {
@@ -192,8 +192,8 @@
               },
               "close": 393.69,
               "pct_change": -1.08,
-              "volume": 16396400,
-              "turnover_usd": 6455098756.03,
+              "volume": 16416800,
+              "turnover_usd": 6463130032.08,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -214,7 +214,7 @@
               "close": 2522.5,
               "pct_change": -0.75,
               "volume": 8600300,
-              "turnover_usd": 133265296.67,
+              "turnover_usd": 133462050.71,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -240,8 +240,8 @@
               },
               "close": 272.5,
               "pct_change": -3.88,
-              "volume": 24114601,
-              "turnover_usd": 198634563.42,
+              "volume": 23814968,
+              "turnover_usd": 196256636.39,
               "as_of_date": "2026-12-31"
             },
             {
@@ -254,8 +254,8 @@
               },
               "close": 292.5,
               "pct_change": -3.15,
-              "volume": 5698044,
-              "turnover_usd": 50380201.71,
+              "volume": 5584687,
+              "turnover_usd": 49400637.16,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -275,8 +275,8 @@
               },
               "close": 698.22,
               "pct_change": -1.98,
-              "volume": 25102600,
-              "turnover_usd": 17527136636.57,
+              "volume": 25215400,
+              "turnover_usd": 17605895849.27,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -297,7 +297,7 @@
               "close": 1124000.0,
               "pct_change": -2.85,
               "volume": 1550248,
-              "turnover_usd": 1313066557.3,
+              "turnover_usd": 1313294157.28,
               "as_of_date": "2026-12-30"
             },
             {
@@ -311,7 +311,7 @@
               "close": 176100.0,
               "pct_change": -2.76,
               "volume": 11050802,
-              "turnover_usd": 1466467366.4,
+              "turnover_usd": 1466721556.06,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -337,8 +337,8 @@
               },
               "close": 511.0,
               "pct_change": -0.58,
-              "volume": 6560228,
-              "turnover_usd": 101332338.85,
+              "volume": 6445040,
+              "turnover_usd": 99598858.17,
               "as_of_date": "2026-12-31"
             },
             {
@@ -351,8 +351,8 @@
               },
               "close": 194.5,
               "pct_change": -0.26,
-              "volume": 1535376,
-              "turnover_usd": 9026982.21,
+              "volume": 1501037,
+              "turnover_usd": 8829148.99,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -373,7 +373,7 @@
               "close": 50.34,
               "pct_change": 1.7,
               "volume": 44592154,
-              "turnover_usd": 336779342.52,
+              "turnover_usd": 336799557.69,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -420,8 +420,8 @@
               },
               "close": 627.0,
               "pct_change": -0.63,
-              "volume": 31217268,
-              "turnover_usd": 591657898.64,
+              "volume": 30856977,
+              "turnover_usd": 585098197.23,
               "as_of_date": "2026-12-31"
             },
             {
@@ -434,8 +434,8 @@
               },
               "close": 484.5,
               "pct_change": -1.32,
-              "volume": 9469153,
-              "turnover_usd": 138679781.36,
+              "volume": 9351232,
+              "turnover_usd": 137015738.4,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -461,8 +461,8 @@
               },
               "close": 362.0,
               "pct_change": 0.42,
-              "volume": 487997,
-              "turnover_usd": 5339910.23,
+              "volume": 470363,
+              "turnover_usd": 5149316.24,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -518,7 +518,7 @@
               "close": 8136.0,
               "pct_change": -1.02,
               "volume": 11805300,
-              "turnover_usd": 590011209.3,
+              "turnover_usd": 590882306.96,
               "as_of_date": "2026-12-30"
             },
             {
@@ -532,7 +532,7 @@
               "close": 46500.0,
               "pct_change": -0.34,
               "volume": 1224800,
-              "turnover_usd": 349856885.24,
+              "turnover_usd": 350373416.98,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -558,8 +558,8 @@
               },
               "close": 198.0,
               "pct_change": -0.5,
-              "volume": 10701935,
-              "turnover_usd": 64052447.95,
+              "volume": 10600398,
+              "turnover_usd": 63473903.04,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -601,7 +601,7 @@
               "close": 5590.0,
               "pct_change": -0.04,
               "volume": 2818400,
-              "turnover_usd": 96780248.48,
+              "turnover_usd": 96923135.68,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -627,8 +627,8 @@
               },
               "close": 334.0,
               "pct_change": -1.33,
-              "volume": 8900241,
-              "turnover_usd": 89857941.73,
+              "volume": 8717099,
+              "turnover_usd": 88049377.01,
               "as_of_date": "2026-12-31"
             },
             {
@@ -641,8 +641,8 @@
               },
               "close": 218.0,
               "pct_change": -1.58,
-              "volume": 5270990,
-              "turnover_usd": 34734169.47,
+              "volume": 5213425,
+              "turnover_usd": 34370627.9,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -684,7 +684,7 @@
               "close": 5291.0,
               "pct_change": -0.62,
               "volume": 10148800,
-              "turnover_usd": 329856275.05,
+              "turnover_usd": 330343277.71,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -705,7 +705,7 @@
               "close": 888000.0,
               "pct_change": -3.58,
               "volume": 533470,
-              "turnover_usd": 356978628.62,
+              "turnover_usd": 357040505.4,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -731,8 +731,8 @@
               },
               "close": 183.0,
               "pct_change": -1.61,
-              "volume": 26680434,
-              "turnover_usd": 147588395.92,
+              "volume": 26523971,
+              "turnover_usd": 146790340.03,
               "as_of_date": "2026-12-31"
             },
             {
@@ -745,8 +745,8 @@
               },
               "close": 499.5,
               "pct_change": -0.1,
-              "volume": 2148404,
-              "turnover_usd": 32438418.91,
+              "volume": 2122168,
+              "turnover_usd": 32057016.19,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -767,7 +767,7 @@
               "close": 67.68,
               "pct_change": 0.01,
               "volume": 38369191,
-              "turnover_usd": 389598050.77,
+              "turnover_usd": 389621436.38,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -814,8 +814,8 @@
               },
               "close": 28.25,
               "pct_change": 1.99,
-              "volume": 581635,
-              "turnover_usd": 496680.62,
+              "volume": 579568,
+              "turnover_usd": 495143.06,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -862,8 +862,8 @@
               },
               "close": 21.2,
               "pct_change": -1.4,
-              "volume": 37333902,
-              "turnover_usd": 23924754.65,
+              "volume": 37366460,
+              "turnover_usd": 23956627.21,
               "as_of_date": "2026-12-31"
             },
             {
@@ -876,8 +876,8 @@
               },
               "close": 30.05,
               "pct_change": -2.75,
-              "volume": 42515294,
-              "turnover_usd": 38618720.87,
+              "volume": 42420672,
+              "turnover_usd": 38550485.49,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -898,7 +898,7 @@
               "close": 4.2,
               "pct_change": 3.19,
               "volume": 772120674,
-              "turnover_usd": 486528440.87,
+              "turnover_usd": 486557644.72,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -919,7 +919,7 @@
               "close": 465.0,
               "pct_change": -2.52,
               "volume": 3057500,
-              "turnover_usd": 8733568.15,
+              "turnover_usd": 8746462.46,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -940,7 +940,7 @@
               "close": 7030.0,
               "pct_change": -0.14,
               "volume": 1144624,
-              "turnover_usd": 6063696.03,
+              "turnover_usd": 6064747.08,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -966,8 +966,8 @@
               },
               "close": 1370.0,
               "pct_change": -2.14,
-              "volume": 2652539,
-              "turnover_usd": 109847601.4,
+              "volume": 2591620,
+              "turnover_usd": 107374148.38,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -993,8 +993,8 @@
               },
               "close": 251.0,
               "pct_change": -6.34,
-              "volume": 9140371,
-              "turnover_usd": 69349890.28,
+              "volume": 9025174,
+              "turnover_usd": 68507346.68,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -1014,8 +1014,8 @@
               },
               "close": 30.1,
               "pct_change": -2.34,
-              "volume": 7437700,
-              "turnover_usd": 223874772.84,
+              "volume": 7461600,
+              "turnover_usd": 224594162.85,
               "as_of_date": "2026-12-30"
             },
             {
@@ -1055,8 +1055,8 @@
               },
               "close": 2385.0,
               "pct_change": -2.25,
-              "volume": 2590704,
-              "turnover_usd": 186773136.55,
+              "volume": 2501775,
+              "turnover_usd": 180444842.74,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1069,12 +1069,12 @@
               },
               "close": 775.0,
               "pct_change": -4.79,
-              "volume": 3300012,
-              "turnover_usd": 77308180.99,
+              "volume": 3153361,
+              "turnover_usd": 73906602.3,
               "as_of_date": "2026-12-31"
             }
           ],
-          "weighted_change_pct": -3.0,
+          "weighted_change_pct": -2.99,
           "as_of": "2026-12-31"
         },
         "CN": {
@@ -1091,7 +1091,7 @@
               "close": 34.95,
               "pct_change": 5.43,
               "volume": 67495913,
-              "turnover_usd": 353914573.9,
+              "turnover_usd": 353935817.61,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -1133,7 +1133,7 @@
               "close": 12870.0,
               "pct_change": -0.62,
               "volume": 446300,
-              "turnover_usd": 35283993.1,
+              "turnover_usd": 35336086.69,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1154,7 +1154,7 @@
               "close": 888000.0,
               "pct_change": -3.58,
               "volume": 533470,
-              "turnover_usd": 356978628.62,
+              "turnover_usd": 357040505.4,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1180,8 +1180,8 @@
               },
               "close": 1115.0,
               "pct_change": 2.29,
-              "volume": 6905124,
-              "turnover_usd": 232731185.83,
+              "volume": 6610390,
+              "turnover_usd": 222899858.36,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1194,8 +1194,8 @@
               },
               "close": 56.7,
               "pct_change": 1.61,
-              "volume": 684170,
-              "turnover_usd": 1172614.67,
+              "volume": 677000,
+              "turnover_usd": 1160859.28,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -1213,10 +1213,10 @@
                 "en-US": "MPS",
                 "ja": "MPS"
               },
-              "close": 1405.98,
+              "close": 1403.98,
               "pct_change": -1.41,
               "volume": 417100,
-              "turnover_usd": 586434249.85,
+              "turnover_usd": 585600049.85,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1242,8 +1242,8 @@
               },
               "close": 1875.0,
               "pct_change": 9.97,
-              "volume": 5846002,
-              "turnover_usd": 331335877.74,
+              "volume": 5360241,
+              "turnover_usd": 303943899.29,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1256,12 +1256,12 @@
               },
               "close": 288.0,
               "pct_change": 6.08,
-              "volume": 44040156,
-              "turnover_usd": 383397758.51,
+              "volume": 43397364,
+              "turnover_usd": 377975526.75,
               "as_of_date": "2026-12-31"
             }
           ],
-          "weighted_change_pct": 7.88,
+          "weighted_change_pct": 7.81,
           "as_of": "2026-12-31"
         },
         "US": {
@@ -1277,8 +1277,8 @@
               },
               "close": 137.38,
               "pct_change": 1.8,
-              "volume": 22587400,
-              "turnover_usd": 3103057122.29,
+              "volume": 22616100,
+              "turnover_usd": 3106999928.43,
               "as_of_date": "2026-12-30"
             },
             {
@@ -1318,8 +1318,8 @@
               },
               "close": 224.5,
               "pct_change": -0.44,
-              "volume": 16835917,
-              "turnover_usd": 114251353.69,
+              "volume": 16751139,
+              "turnover_usd": 113728295.47,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1332,8 +1332,8 @@
               },
               "close": 283.5,
               "pct_change": -1.9,
-              "volume": 9114919,
-              "turnover_usd": 78111343.91,
+              "volume": 9048311,
+              "turnover_usd": 77576186.19,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1346,8 +1346,8 @@
               },
               "close": 150.5,
               "pct_change": 0.67,
-              "volume": 14088457,
-              "turnover_usd": 64092640.46,
+              "volume": 14012242,
+              "turnover_usd": 63775220.9,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -1367,8 +1367,8 @@
               },
               "close": 26.07,
               "pct_change": -1.03,
-              "volume": 14995500,
-              "turnover_usd": 390932680.42,
+              "volume": 15047000,
+              "turnover_usd": 392275285.41,
               "as_of_date": "2026-12-30"
             },
             {
@@ -1403,7 +1403,7 @@
               "close": 4308.0,
               "pct_change": 2.62,
               "volume": 5512000,
-              "turnover_usd": 145867049.45,
+              "turnover_usd": 146082408.82,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1424,7 +1424,7 @@
               "close": 1124000.0,
               "pct_change": -2.85,
               "volume": 1550248,
-              "turnover_usd": 1313066557.3,
+              "turnover_usd": 1313294157.28,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1450,8 +1450,8 @@
               },
               "close": 224.5,
               "pct_change": -0.44,
-              "volume": 16835917,
-              "turnover_usd": 114251353.69,
+              "volume": 16751139,
+              "turnover_usd": 113728295.47,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1464,12 +1464,12 @@
               },
               "close": 4355.0,
               "pct_change": 3.44,
-              "volume": 1452482,
-              "turnover_usd": 191208481.05,
+              "volume": 1360627,
+              "turnover_usd": 179198795.62,
               "as_of_date": "2026-12-31"
             }
           ],
-          "weighted_change_pct": 1.99,
+          "weighted_change_pct": 1.93,
           "as_of": "2026-12-31"
         },
         "CN": {
@@ -1486,7 +1486,7 @@
               "close": 48.94,
               "pct_change": 5.16,
               "volume": 107356149,
-              "turnover_usd": 788251232.09,
+              "turnover_usd": 788298546.84,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -1506,8 +1506,8 @@
               },
               "close": 339.98,
               "pct_change": -1.0,
-              "volume": 27764800,
-              "turnover_usd": 9439477009.03,
+              "volume": 27779700,
+              "turnover_usd": 9444542711.2,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1528,7 +1528,7 @@
               "close": 176100.0,
               "pct_change": -2.76,
               "volume": 11050802,
-              "turnover_usd": 1466467366.4,
+              "turnover_usd": 1466721556.06,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1554,26 +1554,12 @@
               },
               "close": 283.5,
               "pct_change": -1.9,
-              "volume": 9114919,
-              "turnover_usd": 78111343.91,
-              "as_of_date": "2026-12-31"
-            },
-            {
-              "symbol": "2356.TW",
-              "name": {
-                "zh-TW": "英業達",
-                "zh-CN": "英业达",
-                "en-US": "Inventec",
-                "ja": "Inventec"
-              },
-              "close": 40.65,
-              "pct_change": -0.97,
-              "volume": 8787548,
-              "turnover_usd": 10797830.59,
+              "volume": 9048311,
+              "turnover_usd": 77576186.19,
               "as_of_date": "2026-12-31"
             }
           ],
-          "weighted_change_pct": -1.79,
+          "weighted_change_pct": -1.9,
           "as_of": "2026-12-31"
         },
         "US": {
@@ -1616,8 +1602,8 @@
               },
               "close": 801.0,
               "pct_change": -0.5,
-              "volume": 2952522,
-              "turnover_usd": 71488122.53,
+              "volume": 2857311,
+              "turnover_usd": 69214625.21,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1630,12 +1616,12 @@
               },
               "close": 395.0,
               "pct_change": 7.19,
-              "volume": 3555454,
-              "turnover_usd": 42452218.7,
+              "volume": 3461155,
+              "turnover_usd": 41345284.68,
               "as_of_date": "2026-12-31"
             }
           ],
-          "weighted_change_pct": 2.37,
+          "weighted_change_pct": 2.38,
           "as_of": "2026-12-31"
         }
       }
@@ -1657,8 +1643,8 @@
               },
               "close": 39.95,
               "pct_change": 1.27,
-              "volume": 149778,
-              "turnover_usd": 180872.71,
+              "volume": 148080,
+              "turnover_usd": 178904.41,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1671,8 +1657,8 @@
               },
               "close": 808.0,
               "pct_change": -0.49,
-              "volume": 2658809,
-              "turnover_usd": 64939170.08,
+              "volume": 2619296,
+              "turnover_usd": 64003508.7,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -1681,9 +1667,24 @@
         },
         "US": {
           "market_label": "美股",
-          "tickers": [],
-          "weighted_change_pct": 0.0,
-          "as_of": null
+          "tickers": [
+            {
+              "symbol": "TTWO",
+              "name": {
+                "zh-TW": "Take-Two Interactive",
+                "zh-CN": "Take-Two Interactive",
+                "en-US": "Take-Two Interactive",
+                "ja": "テイクツー・インタラクティブ"
+              },
+              "close": 205.78,
+              "pct_change": -1.46,
+              "volume": 1751100,
+              "turnover_usd": 360341355.86,
+              "as_of_date": "2026-12-30"
+            }
+          ],
+          "weighted_change_pct": -1.46,
+          "as_of": "2026-12-30"
         },
         "JP": {
           "market_label": "日股",
@@ -1699,7 +1700,7 @@
               "close": 9707.0,
               "pct_change": 1.67,
               "volume": 8650800,
-              "turnover_usd": 515838313.55,
+              "turnover_usd": 516599901.71,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1720,7 +1721,7 @@
               "close": 190400.0,
               "pct_change": 1.87,
               "volume": 60867,
-              "turnover_usd": 8733093.11,
+              "turnover_usd": 8734606.85,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1746,8 +1747,8 @@
               },
               "close": 1200.0,
               "pct_change": -0.41,
-              "volume": 1450906,
-              "turnover_usd": 52629440.83,
+              "volume": 1407519,
+              "turnover_usd": 51079113.88,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1760,8 +1761,8 @@
               },
               "close": 78.6,
               "pct_change": 0.9,
-              "volume": 326420,
-              "turnover_usd": 775545.94,
+              "volume": 326005,
+              "turnover_usd": 774916.02,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -1782,7 +1783,7 @@
               "close": 78.59,
               "pct_change": 0.85,
               "volume": 33982835,
-              "turnover_usd": 400682759.76,
+              "turnover_usd": 400706810.73,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -1802,8 +1803,8 @@
               },
               "close": 387.54,
               "pct_change": 0.86,
-              "volume": 19676000,
-              "turnover_usd": 7625237208.13,
+              "volume": 19722800,
+              "turnover_usd": 7643374080.53,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1824,7 +1825,7 @@
               "close": 3023.0,
               "pct_change": 0.77,
               "volume": 8800500,
-              "turnover_usd": 163424734.92,
+              "turnover_usd": 163666016.61,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1845,7 +1846,7 @@
               "close": 473500.0,
               "pct_change": 0.64,
               "volume": 397745,
-              "turnover_usd": 141920117.36,
+              "turnover_usd": 141944717.04,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1871,8 +1872,8 @@
               },
               "close": 1115.0,
               "pct_change": 2.29,
-              "volume": 6905124,
-              "turnover_usd": 232731185.83,
+              "volume": 6610390,
+              "turnover_usd": 222899858.36,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1885,8 +1886,8 @@
               },
               "close": 1200.0,
               "pct_change": -0.41,
-              "volume": 1450906,
-              "turnover_usd": 52629440.83,
+              "volume": 1407519,
+              "turnover_usd": 51079113.88,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -1928,7 +1929,7 @@
               "close": 2115.5,
               "pct_change": 1.32,
               "volume": 6734200,
-              "turnover_usd": 87512750.71,
+              "turnover_usd": 87641955.29,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1949,7 +1950,7 @@
               "close": 462500.0,
               "pct_change": -0.11,
               "volume": 193348,
-              "turnover_usd": 67386154.06,
+              "turnover_usd": 67397834.42,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -1975,8 +1976,8 @@
               },
               "close": 642.0,
               "pct_change": -1.23,
-              "volume": 1539386,
-              "turnover_usd": 29873822.32,
+              "volume": 1439818,
+              "turnover_usd": 27954418.91,
               "as_of_date": "2026-12-31"
             },
             {
@@ -1989,12 +1990,12 @@
               },
               "close": 181.0,
               "pct_change": 1.97,
-              "volume": 1340190,
-              "turnover_usd": 7332518.73,
+              "volume": 1302201,
+              "turnover_usd": 7127946.67,
               "as_of_date": "2026-12-31"
             }
           ],
-          "weighted_change_pct": -0.6,
+          "weighted_change_pct": -0.58,
           "as_of": "2026-12-31"
         },
         "US": {
@@ -2032,7 +2033,7 @@
               "close": 6008.0,
               "pct_change": 0.99,
               "volume": 7895000,
-              "turnover_usd": 291376386.49,
+              "turnover_usd": 291806577.11,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2053,7 +2054,7 @@
               "close": 575000.0,
               "pct_change": -0.52,
               "volume": 87217,
-              "turnover_usd": 37790987.31,
+              "turnover_usd": 37797537.8,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2079,8 +2080,8 @@
               },
               "close": 14.3,
               "pct_change": 0.35,
-              "volume": 4987255,
-              "turnover_usd": 2155787.01,
+              "volume": 4981944,
+              "turnover_usd": 2154481.29,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2101,7 +2102,7 @@
               "close": 10.05,
               "pct_change": 4.69,
               "volume": 88739173,
-              "turnover_usd": 133799727.22,
+              "turnover_usd": 133807758.54,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2148,8 +2149,8 @@
               },
               "close": 63.4,
               "pct_change": 1.28,
-              "volume": 1054778,
-              "turnover_usd": 2021429.34,
+              "volume": 1041527,
+              "turnover_usd": 1996952.08,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2196,8 +2197,8 @@
               },
               "close": 1115.0,
               "pct_change": 2.29,
-              "volume": 6905124,
-              "turnover_usd": 232731185.83,
+              "volume": 6610390,
+              "turnover_usd": 222899858.36,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2218,7 +2219,7 @@
               "close": 214.77,
               "pct_change": -0.5,
               "volume": 42873181,
-              "turnover_usd": 1381443458.39,
+              "turnover_usd": 1381526379.48,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2238,8 +2239,8 @@
               },
               "close": 6.04,
               "pct_change": -2.74,
-              "volume": 4969900,
-              "turnover_usd": 30018195.81,
+              "volume": 4983600,
+              "turnover_usd": 30100943.81,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2260,7 +2261,7 @@
               "close": 3023.0,
               "pct_change": 0.77,
               "volume": 8800500,
-              "turnover_usd": 163424734.92,
+              "turnover_usd": 163666016.61,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2281,7 +2282,7 @@
               "close": 473500.0,
               "pct_change": 0.64,
               "volume": 397745,
-              "turnover_usd": 141920117.36,
+              "turnover_usd": 141944717.04,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2307,8 +2308,8 @@
               },
               "close": 174.5,
               "pct_change": -0.29,
-              "volume": 10585731,
-              "turnover_usd": 55837313.9,
+              "volume": 10532496,
+              "turnover_usd": 55582052.04,
               "as_of_date": "2026-12-31"
             },
             {
@@ -2321,8 +2322,8 @@
               },
               "close": 129.0,
               "pct_change": 0.0,
-              "volume": 9147818,
-              "turnover_usd": 35671014.32,
+              "volume": 9124303,
+              "turnover_usd": 35595676.53,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2364,7 +2365,7 @@
               "close": 187.5,
               "pct_change": 2.8,
               "volume": 170063600,
-              "turnover_usd": 195877672.55,
+              "turnover_usd": 196166868.05,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2385,7 +2386,7 @@
               "close": 74500.0,
               "pct_change": 0.0,
               "volume": 453005,
-              "turnover_usd": 25431883.04,
+              "turnover_usd": 25436291.27,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2411,8 +2412,8 @@
               },
               "close": 167.5,
               "pct_change": 8.41,
-              "volume": 1300992,
-              "turnover_usd": 6587151.78,
+              "volume": 1222878,
+              "turnover_usd": 6194493.27,
               "as_of_date": "2026-12-31"
             },
             {
@@ -2425,12 +2426,12 @@
               },
               "close": 175.0,
               "pct_change": 9.72,
-              "volume": 3932611,
-              "turnover_usd": 20803062.38,
+              "volume": 3869541,
+              "turnover_usd": 20478839.56,
               "as_of_date": "2026-12-31"
             }
           ],
-          "weighted_change_pct": 9.4,
+          "weighted_change_pct": 9.42,
           "as_of": "2026-12-31"
         },
         "US": {
@@ -2468,7 +2469,7 @@
               "close": 7078.0,
               "pct_change": 1.17,
               "volume": 3547000,
-              "turnover_usd": 154221187.02,
+              "turnover_usd": 154448880.52,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2489,7 +2490,7 @@
               "close": 1591000.0,
               "pct_change": 8.45,
               "volume": 121031,
-              "turnover_usd": 145106227.25,
+              "turnover_usd": 145131379.19,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2515,8 +2516,8 @@
               },
               "close": 26.55,
               "pct_change": -0.19,
-              "volume": 247898,
-              "turnover_usd": 198950.84,
+              "volume": 244157,
+              "turnover_usd": 196038.57,
               "as_of_date": "2026-12-31"
             },
             {
@@ -2529,12 +2530,12 @@
               },
               "close": 43.4,
               "pct_change": 1.4,
-              "volume": 77054,
-              "turnover_usd": 101086.5,
+              "volume": 75007,
+              "turnover_usd": 98446.3,
               "as_of_date": "2026-12-31"
             }
           ],
-          "weighted_change_pct": 0.35,
+          "weighted_change_pct": 0.34,
           "as_of": "2026-12-31"
         },
         "US": {
@@ -2572,7 +2573,7 @@
               "close": 2747.5,
               "pct_change": -0.05,
               "volume": 3385800,
-              "turnover_usd": 57144086.76,
+              "turnover_usd": 57228454.79,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2598,8 +2599,8 @@
               },
               "close": 127.0,
               "pct_change": -0.78,
-              "volume": 40902963,
-              "turnover_usd": 157024248.41,
+              "volume": 40814910,
+              "turnover_usd": 156758250.0,
               "as_of_date": "2026-12-31"
             },
             {
@@ -2612,8 +2613,8 @@
               },
               "close": 94.4,
               "pct_change": -0.32,
-              "volume": 20426220,
-              "turnover_usd": 58286535.17,
+              "volume": 20379799,
+              "turnover_usd": 58180806.89,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2634,7 +2635,7 @@
               "close": 8.9,
               "pct_change": -1.55,
               "volume": 453305490,
-              "turnover_usd": 605277803.43,
+              "turnover_usd": 605314135.21,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2676,7 +2677,7 @@
               "close": 3100.0,
               "pct_change": 0.0,
               "volume": 22460100,
-              "turnover_usd": 427706326.38,
+              "turnover_usd": 428337795.71,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2697,7 +2698,7 @@
               "close": 142400.0,
               "pct_change": -1.66,
               "volume": 589234,
-              "turnover_usd": 63229105.41,
+              "turnover_usd": 63240065.2,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2723,8 +2724,8 @@
               },
               "close": 271.0,
               "pct_change": 0.56,
-              "volume": 23531756,
-              "turnover_usd": 192766632.45,
+              "volume": 23395710,
+              "turnover_usd": 191740282.41,
               "as_of_date": "2026-12-31"
             },
             {
@@ -2737,8 +2738,8 @@
               },
               "close": 62.7,
               "pct_change": 0.32,
-              "volume": 11985796,
-              "turnover_usd": 22716564.95,
+              "volume": 11899231,
+              "turnover_usd": 22562867.03,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2780,7 +2781,7 @@
               "close": 7576.0,
               "pct_change": 3.8,
               "volume": 3761400,
-              "turnover_usd": 175049865.32,
+              "turnover_usd": 175308310.46,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2801,7 +2802,7 @@
               "close": 24700.0,
               "pct_change": 4.22,
               "volume": 1715277,
-              "turnover_usd": 31926437.96,
+              "turnover_usd": 31931971.92,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2827,8 +2828,8 @@
               },
               "close": 71.4,
               "pct_change": 0.56,
-              "volume": 2288503,
-              "turnover_usd": 4939215.1,
+              "volume": 2278210,
+              "turnover_usd": 4919260.45,
               "as_of_date": "2026-12-31"
             },
             {
@@ -2841,12 +2842,12 @@
               },
               "close": 107.5,
               "pct_change": -0.92,
-              "volume": 5018146,
-              "turnover_usd": 16306471.29,
+              "volume": 4948993,
+              "turnover_usd": 16089151.69,
               "as_of_date": "2026-12-31"
             }
           ],
-          "weighted_change_pct": -0.58,
+          "weighted_change_pct": -0.57,
           "as_of": "2026-12-31"
         },
         "US": {
@@ -2889,8 +2890,8 @@
               },
               "close": 22.1,
               "pct_change": 4.49,
-              "volume": 46603795,
-              "turnover_usd": 31133059.2,
+              "volume": 46585342,
+              "turnover_usd": 31135038.83,
               "as_of_date": "2026-12-31"
             },
             {
@@ -2903,8 +2904,8 @@
               },
               "close": 48.8,
               "pct_change": 2.74,
-              "volume": 55734579,
-              "turnover_usd": 82215324.12,
+              "volume": 55621874,
+              "turnover_usd": 82086790.3,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -2946,7 +2947,7 @@
               "close": 3757.0,
               "pct_change": 0.99,
               "volume": 1529800,
-              "turnover_usd": 35305969.88,
+              "turnover_usd": 35358095.92,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2967,7 +2968,7 @@
               "close": 29700.0,
               "pct_change": -0.34,
               "volume": 2263518,
-              "turnover_usd": 50659354.43,
+              "turnover_usd": 50668135.46,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -2993,8 +2994,8 @@
               },
               "close": 17.2,
               "pct_change": -1.15,
-              "volume": 11781356,
-              "turnover_usd": 6125365.08,
+              "volume": 11701988,
+              "turnover_usd": 6086897.06,
               "as_of_date": "2026-12-31"
             },
             {
@@ -3007,8 +3008,8 @@
               },
               "close": 47.0,
               "pct_change": -0.95,
-              "volume": 7105554,
-              "turnover_usd": 10094946.82,
+              "volume": 7096954,
+              "turnover_usd": 10087363.96,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -3029,7 +3030,7 @@
               "close": 6.15,
               "pct_change": -0.16,
               "volume": 78725875,
-              "turnover_usd": 72638421.81,
+              "turnover_usd": 72642781.92,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -3047,10 +3048,10 @@
                 "en-US": "Nucor",
                 "ja": "ニューコア"
               },
-              "close": 278.15,
+              "close": 277.57,
               "pct_change": -2.01,
               "volume": 763300,
-              "turnover_usd": 212311890.34,
+              "turnover_usd": 211869186.59,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -3071,7 +3072,7 @@
               "close": 735.8,
               "pct_change": 1.49,
               "volume": 44959400,
-              "turnover_usd": 203213510.26,
+              "turnover_usd": 203513536.45,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -3092,7 +3093,7 @@
               "close": 292500.0,
               "pct_change": 3.54,
               "volume": 246863,
-              "turnover_usd": 54412805.97,
+              "turnover_usd": 54422237.6,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -3118,8 +3119,8 @@
               },
               "close": 58.9,
               "pct_change": -2.16,
-              "volume": 9844010,
-              "turnover_usd": 17526515.66,
+              "volume": 9799200,
+              "turnover_usd": 17454755.51,
               "as_of_date": "2026-12-31"
             },
             {
@@ -3132,8 +3133,8 @@
               },
               "close": 181.5,
               "pct_change": -6.44,
-              "volume": 88030489,
-              "turnover_usd": 482967577.53,
+              "volume": 87111119,
+              "turnover_usd": 478143288.69,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -3154,7 +3155,7 @@
               "close": 5.98,
               "pct_change": -0.33,
               "volume": 156335182,
-              "turnover_usd": 140259307.38,
+              "turnover_usd": 140267726.44,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -3196,7 +3197,7 @@
               "close": 288000.0,
               "pct_change": 3.04,
               "volume": 289510,
-              "turnover_usd": 62831193.08,
+              "turnover_usd": 62842083.91,
               "as_of_date": "2026-12-30"
             }
           ],
@@ -3222,8 +3223,8 @@
               },
               "close": 24.25,
               "pct_change": 0.41,
-              "volume": 6872558,
-              "turnover_usd": 5037770.62,
+              "volume": 6860698,
+              "turnover_usd": 5031388.91,
               "as_of_date": "2026-12-31"
             },
             {
@@ -3236,8 +3237,8 @@
               },
               "close": 31.8,
               "pct_change": 0.16,
-              "volume": 7567534,
-              "turnover_usd": 7274275.14,
+              "volume": 7528089,
+              "turnover_usd": 7239685.44,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -3258,7 +3259,7 @@
               "close": 17.97,
               "pct_change": 0.39,
               "volume": 20855868,
-              "turnover_usd": 56227673.07,
+              "turnover_usd": 56231048.13,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -3284,8 +3285,8 @@
               },
               "close": 10.8,
               "pct_change": 0.47,
-              "volume": 556655,
-              "turnover_usd": 181726.44,
+              "volume": 554692,
+              "turnover_usd": 181168.84,
               "as_of_date": "2026-12-31"
             },
             {
@@ -3298,8 +3299,8 @@
               },
               "close": 285.5,
               "pct_change": 1.06,
-              "volume": 858298,
-              "turnover_usd": 7407172.29,
+              "volume": 842917,
+              "turnover_usd": 7277777.4,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -3325,8 +3326,8 @@
               },
               "close": 78.7,
               "pct_change": 0.9,
-              "volume": 5391729,
-              "turnover_usd": 12826583.84,
+              "volume": 5360972,
+              "turnover_usd": 12759277.91,
               "as_of_date": "2026-12-31"
             },
             {
@@ -3339,8 +3340,8 @@
               },
               "close": 10.55,
               "pct_change": -1.86,
-              "volume": 772016,
-              "turnover_usd": 246199.41,
+              "volume": 763007,
+              "turnover_usd": 243438.26,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -3366,8 +3367,8 @@
               },
               "close": 207.0,
               "pct_change": 1.97,
-              "volume": 6619875,
-              "turnover_usd": 41421742.78,
+              "volume": 6582210,
+              "turnover_usd": 41205000.32,
               "as_of_date": "2026-12-31"
             },
             {
@@ -3380,8 +3381,8 @@
               },
               "close": 191.0,
               "pct_change": 0.53,
-              "volume": 31382,
-              "turnover_usd": 181184.99,
+              "volume": 28000,
+              "turnover_usd": 161733.22,
               "as_of_date": "2026-12-31"
             }
           ],
@@ -3416,307 +3417,324 @@
     {
       "sector": "光通訊與光模組",
       "sector_id": "optical_communication",
-      "momentum_score": 72.0,
-      "weighted_change_pct": -4.82,
-      "turnover_usd": 1170855862.45,
-      "vol_surge": 1.6,
-      "price_mom": -4.82,
+      "momentum_score": 72.4,
+      "weighted_change_pct": -4.81,
+      "turnover_usd": 1170732708.86,
+      "vol_surge": 1.59,
+      "price_mom": -4.81,
       "weight_pct": 1.0,
       "history_scores": [
         53.7,
-        9.5,
+        9.8,
         31.2,
         69.0,
-        72.0
+        72.4
       ]
     },
     {
       "sector": "生技新藥",
       "sector_id": "biotech_pharma",
-      "momentum_score": 67.9,
+      "momentum_score": 68.2,
       "weighted_change_pct": 7.58,
-      "turnover_usd": 1413229581.2,
-      "vol_surge": 1.01,
+      "turnover_usd": 1412765545.31,
+      "vol_surge": 1.0,
       "price_mom": 7.58,
       "weight_pct": 1.3,
       "history_scores": [
         39.2,
-        27.4,
+        27.7,
         42.1,
         7.4,
-        67.9
+        68.2
       ]
     },
     {
       "sector": "工業電腦",
       "sector_id": "industrial_pc",
-      "momentum_score": 65.1,
-      "weighted_change_pct": 2.37,
-      "turnover_usd": 113940341.23,
-      "vol_surge": 1.86,
-      "price_mom": 2.37,
+      "momentum_score": 64.5,
+      "weighted_change_pct": 2.38,
+      "turnover_usd": 110559909.89,
+      "vol_surge": 1.81,
+      "price_mom": 2.38,
       "weight_pct": 0.1,
       "history_scores": [
         21.5,
-        8.6,
+        8.9,
         43.5,
         30.9,
-        65.1
+        64.5
       ]
     },
     {
       "sector": "貨櫃航運",
       "sector_id": "container_shipping",
-      "momentum_score": 61.8,
+      "momentum_score": 62.6,
       "weighted_change_pct": 3.73,
-      "turnover_usd": 458349456.22,
-      "vol_surge": 1.53,
+      "turnover_usd": 457433387.36,
+      "vol_surge": 1.52,
       "price_mom": 3.73,
       "weight_pct": 0.4,
       "history_scores": [
         15.6,
-        6.1,
+        6.4,
         14.2,
         33.6,
-        61.8
+        62.6
       ]
     },
     {
       "sector": "網通設備",
       "sector_id": "networking_equipment",
-      "momentum_score": 61.5,
-      "weighted_change_pct": 6.93,
-      "turnover_usd": 4793223785.52,
-      "vol_surge": 0.95,
-      "price_mom": 6.93,
-      "weight_pct": 4.3,
+      "momentum_score": 60.3,
+      "weighted_change_pct": 6.83,
+      "turnover_usd": 4764352381.45,
+      "vol_surge": 0.92,
+      "price_mom": 6.83,
+      "weight_pct": 4.2,
       "history_scores": [
         28.0,
-        19.6,
+        19.9,
         24.7,
         20.4,
-        61.5
+        60.3
       ]
     },
     {
       "sector": "零售通路",
       "sector_id": "retail",
-      "momentum_score": 57.5,
+      "momentum_score": 57.4,
       "weighted_change_pct": 1.17,
-      "turnover_usd": 388839026.5,
-      "vol_surge": 1.86,
+      "turnover_usd": 388602832.27,
+      "vol_surge": 1.83,
       "price_mom": 1.17,
       "weight_pct": 0.3,
       "history_scores": [
         56.4,
-        19.8,
+        20.1,
         13.7,
         14.6,
-        57.5
+        57.4
       ]
     },
     {
       "sector": "鋼鐵",
       "sector_id": "steel",
-      "momentum_score": 34.6,
+      "momentum_score": 35.1,
       "weighted_change_pct": 2.85,
-      "turnover_usd": 558796940.28,
+      "turnover_usd": 558622003.58,
       "vol_surge": 0.96,
       "price_mom": 2.85,
       "weight_pct": 0.5,
       "history_scores": [
         28.2,
-        6.5,
+        6.9,
         10.5,
         24.5,
-        34.6
-      ]
-    },
-    {
-      "sector": "散熱液冷",
-      "sector_id": "thermal_cooling",
-      "momentum_score": 32.7,
-      "weighted_change_pct": -3.49,
-      "turnover_usd": 1611012063.24,
-      "vol_surge": 0.79,
-      "price_mom": -3.49,
-      "weight_pct": 1.4,
-      "history_scores": [
-        20.4,
-        22.5,
-        27.9,
-        12.4,
-        32.7
+        35.1
       ]
     },
     {
       "sector": "太陽能",
       "sector_id": "solar",
-      "momentum_score": 32.6,
+      "momentum_score": 32.9,
       "weighted_change_pct": 3.33,
-      "turnover_usd": 320962255.75,
+      "turnover_usd": 320968981.36,
       "vol_surge": 0.82,
       "price_mom": 3.33,
       "weight_pct": 0.3,
       "history_scores": [
         22.6,
-        3.8,
+        4.1,
         30.4,
         19.2,
+        32.9
+      ]
+    },
+    {
+      "sector": "散熱液冷",
+      "sector_id": "thermal_cooling",
+      "momentum_score": 32.6,
+      "weighted_change_pct": -3.49,
+      "turnover_usd": 1601417404.83,
+      "vol_surge": 0.78,
+      "price_mom": -3.49,
+      "weight_pct": 1.4,
+      "history_scores": [
+        20.4,
+        22.7,
+        27.9,
+        12.4,
         32.6
       ]
     },
     {
       "sector": "手機組裝/蘋果供應鏈",
       "sector_id": "smartphone_apple_supply_chain",
-      "momentum_score": 31.3,
+      "momentum_score": 31.2,
       "weighted_change_pct": -2.71,
-      "turnover_usd": 11999655442.26,
-      "vol_surge": 0.9,
+      "turnover_usd": 11992489905.18,
+      "vol_surge": 0.88,
       "price_mom": -2.71,
       "weight_pct": 10.7,
       "history_scores": [
         18.8,
-        29.0,
+        29.1,
         37.9,
         16.2,
-        31.3
+        31.2
       ]
     },
     {
       "sector": "食品",
       "sector_id": "food",
-      "momentum_score": 30.1,
+      "momentum_score": 30.3,
       "weighted_change_pct": 0.85,
-      "turnover_usd": 13072783.24,
-      "vol_surge": 1.19,
+      "turnover_usd": 13002716.17,
+      "vol_surge": 1.18,
       "price_mom": 0.85,
       "weight_pct": 0.0,
       "history_scores": [
         2.2,
-        2.9,
+        3.2,
         40.6,
         20.9,
-        30.1
+        30.3
       ]
     },
     {
       "sector": "半導體材料",
       "sector_id": "semiconductor_materials",
-      "momentum_score": 28.8,
+      "momentum_score": 29.2,
       "weighted_change_pct": -0.11,
-      "turnover_usd": 356540045.15,
-      "vol_surge": 1.29,
+      "turnover_usd": 356104387.43,
+      "vol_surge": 1.28,
       "price_mom": -0.11,
       "weight_pct": 0.3,
       "history_scores": [
         7.1,
-        12.3,
+        12.6,
         6.9,
         54.5,
-        28.8
-      ]
-    },
-    {
-      "sector": "遊戲與數位內容",
-      "sector_id": "gaming_digital_content",
-      "momentum_score": 26.8,
-      "weighted_change_pct": 1.64,
-      "turnover_usd": 589691449.45,
-      "vol_surge": 0.96,
-      "price_mom": 1.64,
-      "weight_pct": 0.5,
-      "history_scores": [
-        23.0,
-        19.6,
-        4.4,
-        11.6,
-        26.8
+        29.2
       ]
     },
     {
       "sector": "航空",
       "sector_id": "airlines",
-      "momentum_score": 25.3,
+      "momentum_score": 26.0,
       "weighted_change_pct": -0.05,
-      "turnover_usd": 707586598.98,
+      "turnover_usd": 707520951.85,
       "vol_surge": 1.21,
       "price_mom": -0.05,
       "weight_pct": 0.6,
       "history_scores": [
         6.2,
-        14.5,
+        14.8,
         5.4,
         14.4,
-        25.3
+        26.0
+      ]
+    },
+    {
+      "sector": "遊戲與數位內容",
+      "sector_id": "gaming_digital_content",
+      "momentum_score": 24.0,
+      "weighted_change_pct": 1.63,
+      "turnover_usd": 949858277.54,
+      "vol_surge": 0.88,
+      "price_mom": 1.63,
+      "weight_pct": 0.8,
+      "history_scores": [
+        21.5,
+        18.5,
+        3.3,
+        10.5,
+        24.0
       ]
     },
     {
       "sector": "被動元件",
       "sector_id": "passive_components",
-      "momentum_score": 23.2,
+      "momentum_score": 23.3,
       "weighted_change_pct": -3.27,
-      "turnover_usd": 860242951.31,
+      "turnover_usd": 858619724.46,
       "vol_surge": 0.58,
       "price_mom": -3.27,
       "weight_pct": 0.8,
       "history_scores": [
         16.5,
-        11.0,
+        11.3,
         21.6,
         8.8,
-        23.2
+        23.3
       ]
     },
     {
       "sector": "塑化",
       "sector_id": "petrochemicals",
-      "momentum_score": 22.7,
-      "weighted_change_pct": 1.47,
-      "turnover_usd": 833617641.11,
-      "vol_surge": 0.89,
-      "price_mom": 1.47,
+      "momentum_score": 23.1,
+      "weighted_change_pct": 1.49,
+      "turnover_usd": 828740902.0,
+      "vol_surge": 0.88,
+      "price_mom": 1.49,
       "weight_pct": 0.7,
       "history_scores": [
         9.8,
-        20.2,
+        20.4,
         27.0,
         30.4,
-        22.7
+        23.1
       ]
     },
     {
       "sector": "晶圓代工",
       "sector_id": "wafer_foundry",
-      "momentum_score": 22.3,
+      "momentum_score": 22.4,
       "weighted_change_pct": -2.71,
-      "turnover_usd": 6473064169.84,
-      "vol_surge": 0.66,
+      "turnover_usd": 6443062169.06,
+      "vol_surge": 0.65,
       "price_mom": -2.71,
-      "weight_pct": 5.8,
+      "weight_pct": 5.7,
       "history_scores": [
         17.0,
-        27.0,
+        27.2,
         28.8,
         14.0,
-        22.3
+        22.4
       ]
     },
     {
       "sector": "金融",
       "sector_id": "financials",
-      "momentum_score": 21.4,
+      "momentum_score": 21.8,
       "weighted_change_pct": -0.91,
-      "turnover_usd": 2354445017.54,
+      "turnover_usd": 2354752051.76,
       "vol_surge": 0.95,
       "price_mom": -0.91,
       "weight_pct": 2.1,
       "history_scores": [
         21.3,
-        4.9,
+        5.2,
         6.0,
         9.5,
-        21.4
+        21.8
+      ]
+    },
+    {
+      "sector": "電動車供應鏈",
+      "sector_id": "ev_supply_chain",
+      "momentum_score": 21.3,
+      "weighted_change_pct": 0.65,
+      "turnover_usd": 8401545654.81,
+      "vol_surge": 0.98,
+      "price_mom": 0.65,
+      "weight_pct": 7.5,
+      "history_scores": [
+        26.8,
+        17.2,
+        26.0,
+        75.1,
+        21.3
       ]
     },
     {
@@ -3724,50 +3742,33 @@
       "sector_id": "memory",
       "momentum_score": 21.2,
       "weighted_change_pct": -2.8,
-      "turnover_usd": 20555685325.41,
+      "turnover_usd": 20631568836.15,
       "vol_surge": 0.61,
       "price_mom": -2.8,
       "weight_pct": 18.4,
       "history_scores": [
         14.8,
-        16.4,
+        16.7,
         35.0,
         20.1,
         21.2
       ]
     },
     {
-      "sector": "電動車供應鏈",
-      "sector_id": "ev_supply_chain",
-      "momentum_score": 20.9,
-      "weighted_change_pct": 0.65,
-      "turnover_usd": 8384669806.94,
-      "vol_surge": 0.98,
-      "price_mom": 0.65,
-      "weight_pct": 7.5,
-      "history_scores": [
-        26.8,
-        16.9,
-        26.0,
-        75.1,
-        20.9
-      ]
-    },
-    {
       "sector": "AI伺服器與雲端基建",
       "sector_id": "ai_server_cloud_infra",
-      "momentum_score": 20.1,
+      "momentum_score": 20.3,
       "weighted_change_pct": -2.77,
-      "turnover_usd": 3348090054.61,
+      "turnover_usd": 3348499983.44,
       "vol_surge": 0.59,
       "price_mom": -2.77,
       "weight_pct": 3.0,
       "history_scores": [
         9.6,
-        3.7,
+        4.0,
         30.3,
         16.7,
-        20.1
+        20.3
       ]
     },
     {
@@ -3775,58 +3776,24 @@
       "sector_id": "ic_substrate",
       "momentum_score": 17.8,
       "weighted_change_pct": -0.76,
-      "turnover_usd": 730337679.99,
-      "vol_surge": 0.88,
+      "turnover_usd": 722113935.63,
+      "vol_surge": 0.87,
       "price_mom": -0.76,
-      "weight_pct": 0.7,
+      "weight_pct": 0.6,
       "history_scores": [
         68.9,
-        26.4,
+        26.6,
         62.9,
         48.8,
         17.8
       ]
     },
     {
-      "sector": "筆電代工",
-      "sector_id": "notebook_odm",
-      "momentum_score": 17.7,
-      "weighted_change_pct": -1.81,
-      "turnover_usd": 297902453.55,
-      "vol_surge": 0.69,
-      "price_mom": -1.81,
-      "weight_pct": 0.3,
-      "history_scores": [
-        30.8,
-        10.3,
-        15.6,
-        18.2,
-        17.7
-      ]
-    },
-    {
-      "sector": "LED",
-      "sector_id": "led",
-      "momentum_score": 16.9,
-      "weighted_change_pct": -2.14,
-      "turnover_usd": 109847601.4,
-      "vol_surge": 0.61,
-      "price_mom": -2.14,
-      "weight_pct": 0.1,
-      "history_scores": [
-        68.5,
-        50.1,
-        76.7,
-        21.0,
-        16.9
-      ]
-    },
-    {
       "sector": "電信",
       "sector_id": "telecom",
-      "momentum_score": 16.3,
+      "momentum_score": 16.6,
       "weighted_change_pct": 1.28,
-      "turnover_usd": 919621859.4,
+      "turnover_usd": 919584863.47,
       "vol_surge": 0.75,
       "price_mom": 1.28,
       "weight_pct": 0.8,
@@ -3835,143 +3802,177 @@
         46.2,
         16.7,
         11.8,
-        16.3
+        16.6
+      ]
+    },
+    {
+      "sector": "LED",
+      "sector_id": "led",
+      "momentum_score": 16.5,
+      "weighted_change_pct": -2.14,
+      "turnover_usd": 107374148.38,
+      "vol_surge": 0.6,
+      "price_mom": -2.14,
+      "weight_pct": 0.1,
+      "history_scores": [
+        68.5,
+        50.2,
+        76.7,
+        21.0,
+        16.5
       ]
     },
     {
       "sector": "IC設計",
       "sector_id": "ic_design",
-      "momentum_score": 15.7,
-      "weighted_change_pct": -1.02,
-      "turnover_usd": 28534685806.44,
-      "vol_surge": 0.78,
-      "price_mom": -1.02,
+      "momentum_score": 15.8,
+      "weighted_change_pct": -1.05,
+      "turnover_usd": 28639340654.99,
+      "vol_surge": 0.77,
+      "price_mom": -1.05,
       "weight_pct": 25.5,
       "history_scores": [
         29.0,
-        5.9,
+        6.2,
         12.1,
         5.1,
-        15.7
+        15.8
+      ]
+    },
+    {
+      "sector": "筆電代工",
+      "sector_id": "notebook_odm",
+      "momentum_score": 15.6,
+      "weighted_change_pct": -1.91,
+      "turnover_usd": 286569465.23,
+      "vol_surge": 0.61,
+      "price_mom": -1.91,
+      "weight_pct": 0.3,
+      "history_scores": [
+        36.1,
+        5.3,
+        16.2,
+        14.9,
+        15.6
       ]
     },
     {
       "sector": "水泥",
       "sector_id": "cement",
-      "momentum_score": 15.2,
+      "momentum_score": 15.6,
       "weighted_change_pct": 0.32,
-      "turnover_usd": 68539718.83,
+      "turnover_usd": 68502122.48,
       "vol_surge": 0.89,
       "price_mom": 0.32,
       "weight_pct": 0.1,
       "history_scores": [
         29.8,
-        20.4,
+        20.7,
         25.7,
         17.7,
-        15.2
+        15.6
       ]
     },
     {
       "sector": "儲能",
       "sector_id": "energy_storage",
-      "momentum_score": 14.3,
+      "momentum_score": 14.5,
       "weighted_change_pct": 0.66,
-      "turnover_usd": 1949537692.31,
+      "turnover_usd": 1940137915.3,
       "vol_surge": 0.8,
       "price_mom": 0.66,
       "weight_pct": 1.7,
       "history_scores": [
         22.9,
-        13.8,
+        14.1,
         15.9,
         74.0,
-        14.3
+        14.5
       ]
     },
     {
       "sector": "電源供應器",
       "sector_id": "power_supply",
-      "momentum_score": 13.4,
-      "weighted_change_pct": 2.03,
-      "turnover_usd": 820338050.36,
-      "vol_surge": 0.54,
-      "price_mom": 2.03,
+      "momentum_score": 13.1,
+      "weighted_change_pct": 2.02,
+      "turnover_usd": 809660767.49,
+      "vol_surge": 0.53,
+      "price_mom": 2.02,
       "weight_pct": 0.7,
       "history_scores": [
         49.7,
-        14.6,
+        14.8,
         37.0,
         8.8,
-        13.4
+        13.1
       ]
     },
     {
       "sector": "重電與電網",
       "sector_id": "heavy_electric_grid",
-      "momentum_score": 13.4,
+      "momentum_score": 13.1,
       "weighted_change_pct": 0.2,
-      "turnover_usd": 1879915261.96,
-      "vol_surge": 0.86,
+      "turnover_usd": 1878228027.6,
+      "vol_surge": 0.84,
       "price_mom": 0.2,
       "weight_pct": 1.7,
       "history_scores": [
         7.8,
-        5.1,
+        5.4,
         43.7,
         39.8,
-        13.4
+        13.1
       ]
     },
     {
       "sector": "半導體設備",
       "sector_id": "semiconductor_equipment",
-      "momentum_score": 10.3,
+      "momentum_score": 10.4,
       "weighted_change_pct": -0.81,
-      "turnover_usd": 4057334221.89,
+      "turnover_usd": 4058531257.31,
       "vol_surge": 0.67,
       "price_mom": -0.81,
       "weight_pct": 3.6,
       "history_scores": [
         18.2,
-        15.4,
+        15.7,
         10.2,
         20.9,
-        10.3
+        10.4
       ]
     },
     {
       "sector": "面板顯示器",
       "sector_id": "display_panel",
-      "momentum_score": 9.9,
+      "momentum_score": 10.3,
       "weighted_change_pct": 0.07,
-      "turnover_usd": 563869180.58,
+      "turnover_usd": 563875966.96,
       "vol_surge": 0.79,
       "price_mom": 0.07,
       "weight_pct": 0.5,
       "history_scores": [
         7.5,
-        5.1,
+        5.4,
         12.5,
         17.0,
-        9.9
+        10.3
       ]
     },
     {
       "sector": "PCB印刷電路板",
       "sector_id": "pcb",
-      "momentum_score": 8.6,
+      "momentum_score": 8.7,
       "weighted_change_pct": -0.92,
-      "turnover_usd": 665268241.65,
+      "turnover_usd": 664112168.64,
       "vol_surge": 0.61,
       "price_mom": -0.92,
       "weight_pct": 0.6,
       "history_scores": [
         33.4,
-        10.6,
+        10.9,
         51.2,
         17.5,
-        8.6
+        8.7
       ]
     },
     {
@@ -3979,13 +3980,13 @@
       "sector_id": "textiles",
       "momentum_score": 8.1,
       "weighted_change_pct": 1.05,
-      "turnover_usd": 7588898.72,
+      "turnover_usd": 7458946.24,
       "vol_surge": 0.57,
       "price_mom": 1.05,
       "weight_pct": 0.0,
       "history_scores": [
         5.5,
-        15.4,
+        15.6,
         10.3,
         0.6,
         8.1
@@ -3994,18 +3995,18 @@
     {
       "sector": "連接器",
       "sector_id": "connectors",
-      "momentum_score": 6.1,
+      "momentum_score": 6.2,
       "weighted_change_pct": -0.71,
-      "turnover_usd": 462829280.62,
+      "turnover_usd": 462827743.06,
       "vol_surge": 0.58,
       "price_mom": -0.71,
       "weight_pct": 0.4,
       "history_scores": [
         18.0,
-        2.4,
+        2.7,
         5.1,
         6.1,
-        6.1
+        6.2
       ]
     },
     {
@@ -4013,13 +4014,13 @@
       "sector_id": "dry_bulk_shipping",
       "momentum_score": 3.8,
       "weighted_change_pct": -0.63,
-      "turnover_usd": 27125656.26,
+      "turnover_usd": 26888382.01,
       "vol_surge": 0.53,
       "price_mom": -0.63,
       "weight_pct": 0.0,
       "history_scores": [
         12.9,
-        1.6,
+        2.0,
         8.6,
         33.7,
         3.8
@@ -4030,13 +4031,13 @@
       "sector_id": "wind_power",
       "momentum_score": 3.5,
       "weighted_change_pct": -0.21,
-      "turnover_usd": 1515562976.44,
-      "vol_surge": 0.6,
+      "turnover_usd": 1515538499.19,
+      "vol_surge": 0.59,
       "price_mom": -0.21,
-      "weight_pct": 1.4,
+      "weight_pct": 1.3,
       "history_scores": [
         27.3,
-        26.0,
+        26.2,
         4.2,
         10.3,
         3.5
@@ -4047,13 +4048,13 @@
       "sector_id": "medical_devices",
       "momentum_score": 3.5,
       "weighted_change_pct": -0.07,
-      "turnover_usd": 496487100.01,
+      "turnover_usd": 496565915.57,
       "vol_surge": 0.62,
       "price_mom": -0.07,
       "weight_pct": 0.4,
       "history_scores": [
         29.4,
-        71.6,
+        71.8,
         28.6,
         11.4,
         3.5
@@ -4062,27 +4063,27 @@
     {
       "sector": "先進封裝",
       "sector_id": "advanced_packaging",
-      "momentum_score": 2.1,
-      "weighted_change_pct": 0.28,
-      "turnover_usd": 510760087.42,
-      "vol_surge": 0.55,
-      "price_mom": 0.28,
+      "momentum_score": 2.2,
+      "weighted_change_pct": 0.29,
+      "turnover_usd": 508848988.69,
+      "vol_surge": 0.54,
+      "price_mom": 0.29,
       "weight_pct": 0.5,
       "history_scores": [
         14.6,
-        27.2,
+        27.3,
         25.1,
         9.0,
-        2.1
+        2.2
       ]
     },
     {
       "sector": "車用電子",
       "sector_id": "automotive_electronics",
-      "momentum_score": 1.9,
+      "momentum_score": 1.7,
       "weighted_change_pct": 0.22,
-      "turnover_usd": 1026918404.53,
-      "vol_surge": 0.55,
+      "turnover_usd": 1015677635.05,
+      "vol_surge": 0.54,
       "price_mom": 0.22,
       "weight_pct": 0.9,
       "history_scores": [
@@ -4090,7 +4091,7 @@
         53.4,
         20.2,
         40.3,
-        1.9
+        1.7
       ]
     }
   ],
@@ -4101,8 +4102,8 @@
         "sector_id": "optical_communication",
         "momentum_score": 83.4,
         "weighted_change_pct": -6.34,
-        "turnover_usd": 69349890.28,
-        "vol_surge": 3.44,
+        "turnover_usd": 68507346.68,
+        "vol_surge": 3.39,
         "price_mom": -6.34,
         "weight_pct": 0.9,
         "history_scores": [
@@ -4116,44 +4117,44 @@
       {
         "sector": "網通設備",
         "sector_id": "networking_equipment",
-        "momentum_score": 56.8,
-        "weighted_change_pct": 7.88,
-        "turnover_usd": 714733636.25,
-        "vol_surge": 1.25,
-        "price_mom": 7.88,
-        "weight_pct": 9.6,
+        "momentum_score": 55.7,
+        "weighted_change_pct": 7.81,
+        "turnover_usd": 681919426.04,
+        "vol_surge": 1.2,
+        "price_mom": 7.81,
+        "weight_pct": 9.4,
         "history_scores": [
           23.0,
           14.6,
           24.8,
           14.6,
-          56.8
+          55.7
         ]
       },
       {
         "sector": "生技新藥",
         "sector_id": "biotech_pharma",
-        "momentum_score": 55.2,
-        "weighted_change_pct": 9.4,
-        "turnover_usd": 27390214.16,
-        "vol_surge": 0.64,
-        "price_mom": 9.4,
+        "momentum_score": 55.0,
+        "weighted_change_pct": 9.42,
+        "turnover_usd": 26673332.83,
+        "vol_surge": 0.62,
+        "price_mom": 9.42,
         "weight_pct": 0.4,
         "history_scores": [
           69.5,
           29.4,
           48.7,
           22.7,
-          55.2
+          55.0
         ]
       },
       {
         "sector": "半導體材料",
         "sector_id": "semiconductor_materials",
-        "momentum_score": 41.9,
+        "momentum_score": 42.0,
         "weighted_change_pct": -0.5,
-        "turnover_usd": 64052447.95,
-        "vol_surge": 2.82,
+        "turnover_usd": 63473903.04,
+        "vol_surge": 2.79,
         "price_mom": -0.5,
         "weight_pct": 0.9,
         "history_scores": [
@@ -4161,16 +4162,16 @@
           11.0,
           57.4,
           57.5,
-          41.9
+          42.0
         ]
       },
       {
         "sector": "零售通路",
         "sector_id": "retail",
-        "momentum_score": 41.0,
+        "momentum_score": 40.6,
         "weighted_change_pct": 1.96,
-        "turnover_usd": 41602927.77,
-        "vol_surge": 2.27,
+        "turnover_usd": 41366733.54,
+        "vol_surge": 2.22,
         "price_mom": 1.96,
         "weight_pct": 0.6,
         "history_scores": [
@@ -4178,7 +4179,7 @@
           15.5,
           11.2,
           6.9,
-          41.0
+          40.6
         ]
       },
       {
@@ -4186,10 +4187,10 @@
         "sector_id": "petrochemicals",
         "momentum_score": 40.2,
         "weighted_change_pct": -6.29,
-        "turnover_usd": 500494093.19,
+        "turnover_usd": 495598044.2,
         "vol_surge": 0.75,
         "price_mom": -6.29,
-        "weight_pct": 6.7,
+        "weight_pct": 6.8,
         "history_scores": [
           8.1,
           13.1,
@@ -4201,120 +4202,120 @@
       {
         "sector": "工業電腦",
         "sector_id": "industrial_pc",
-        "momentum_score": 36.6,
-        "weighted_change_pct": 2.37,
-        "turnover_usd": 113940341.23,
-        "vol_surge": 1.86,
-        "price_mom": 2.37,
+        "momentum_score": 36.2,
+        "weighted_change_pct": 2.38,
+        "turnover_usd": 110559909.89,
+        "vol_surge": 1.81,
+        "price_mom": 2.38,
         "weight_pct": 1.5,
         "history_scores": [
           17.3,
           5.3,
           34.4,
           24.2,
-          36.6
+          36.2
         ]
       },
       {
         "sector": "航空",
         "sector_id": "airlines",
-        "momentum_score": 35.8,
+        "momentum_score": 36.1,
         "weighted_change_pct": 3.22,
-        "turnover_usd": 113348383.32,
+        "turnover_usd": 113221829.13,
         "vol_surge": 1.52,
         "price_mom": 3.22,
-        "weight_pct": 1.5,
+        "weight_pct": 1.6,
         "history_scores": [
           9.6,
           4.7,
           2.5,
           17.5,
-          35.8
+          36.1
         ]
       },
       {
         "sector": "貨櫃航運",
         "sector_id": "container_shipping",
-        "momentum_score": 24.9,
+        "momentum_score": 25.1,
         "weighted_change_pct": 0.53,
-        "turnover_usd": 215483197.4,
-        "vol_surge": 1.75,
+        "turnover_usd": 214303149.44,
+        "vol_surge": 1.74,
         "price_mom": 0.53,
-        "weight_pct": 2.9,
+        "weight_pct": 3.0,
         "history_scores": [
           5.7,
           5.1,
           17.5,
           29.9,
-          24.9
+          25.1
         ]
       },
       {
         "sector": "記憶體",
         "sector_id": "memory",
-        "momentum_score": 24.0,
+        "momentum_score": 23.9,
         "weighted_change_pct": -3.73,
-        "turnover_usd": 249014765.13,
-        "vol_surge": 0.61,
+        "turnover_usd": 245657273.55,
+        "vol_surge": 0.6,
         "price_mom": -3.73,
-        "weight_pct": 3.3,
+        "weight_pct": 3.4,
         "history_scores": [
           26.6,
           10.1,
           31.3,
           13.3,
-          24.0
+          23.9
         ]
       },
       {
         "sector": "散熱液冷",
         "sector_id": "thermal_cooling",
-        "momentum_score": 22.9,
-        "weighted_change_pct": -3.0,
-        "turnover_usd": 264081317.54,
-        "vol_surge": 0.79,
-        "price_mom": -3.0,
+        "momentum_score": 22.5,
+        "weighted_change_pct": -2.99,
+        "turnover_usd": 254351445.04,
+        "vol_surge": 0.76,
+        "price_mom": -2.99,
         "weight_pct": 3.5,
         "history_scores": [
           62.0,
           33.8,
           48.3,
           29.1,
-          22.9
-        ]
-      },
-      {
-        "sector": "手機組裝/蘋果供應鏈",
-        "sector_id": "smartphone_apple_supply_chain",
-        "momentum_score": 18.5,
-        "weighted_change_pct": 1.99,
-        "turnover_usd": 305459834.74,
-        "vol_surge": 0.86,
-        "price_mom": 1.99,
-        "weight_pct": 4.1,
-        "history_scores": [
-          19.1,
-          26.6,
-          36.3,
-          9.8,
-          18.5
+          22.5
         ]
       },
       {
         "sector": "金融",
         "sector_id": "financials",
-        "momentum_score": 17.9,
+        "momentum_score": 18.1,
         "weighted_change_pct": -0.66,
-        "turnover_usd": 215310783.58,
+        "turnover_usd": 214939056.89,
         "vol_surge": 1.27,
         "price_mom": -0.66,
-        "weight_pct": 2.9,
+        "weight_pct": 3.0,
         "history_scores": [
           9.0,
           18.6,
           12.6,
           4.4,
-          17.9
+          18.1
+        ]
+      },
+      {
+        "sector": "手機組裝/蘋果供應鏈",
+        "sector_id": "smartphone_apple_supply_chain",
+        "momentum_score": 17.8,
+        "weighted_change_pct": 1.93,
+        "turnover_usd": 292927091.09,
+        "vol_surge": 0.82,
+        "price_mom": 1.93,
+        "weight_pct": 4.0,
+        "history_scores": [
+          19.1,
+          26.6,
+          36.3,
+          9.8,
+          17.8
         ]
       },
       {
@@ -4322,8 +4323,8 @@
         "sector_id": "food",
         "momentum_score": 17.7,
         "weighted_change_pct": 0.85,
-        "turnover_usd": 13072783.25,
-        "vol_surge": 1.19,
+        "turnover_usd": 13002716.17,
+        "vol_surge": 1.18,
         "price_mom": 0.85,
         "weight_pct": 0.2,
         "history_scores": [
@@ -4335,29 +4336,12 @@
         ]
       },
       {
-        "sector": "重電與電網",
-        "sector_id": "heavy_electric_grid",
-        "momentum_score": 16.9,
-        "weighted_change_pct": -0.6,
-        "turnover_usd": 37206341.05,
-        "vol_surge": 1.23,
-        "price_mom": -0.6,
-        "weight_pct": 0.5,
-        "history_scores": [
-          33.7,
-          4.1,
-          97.4,
-          28.2,
-          16.9
-        ]
-      },
-      {
         "sector": "連接器",
         "sector_id": "connectors",
-        "momentum_score": 16.5,
+        "momentum_score": 16.6,
         "weighted_change_pct": 1.99,
-        "turnover_usd": 496680.62,
-        "vol_surge": 0.74,
+        "turnover_usd": 495143.06,
+        "vol_surge": 0.73,
         "price_mom": 1.99,
         "weight_pct": 0.0,
         "history_scores": [
@@ -4365,33 +4349,50 @@
           3.2,
           17.0,
           4.2,
-          16.5
+          16.6
+        ]
+      },
+      {
+        "sector": "重電與電網",
+        "sector_id": "heavy_electric_grid",
+        "momentum_score": 16.3,
+        "weighted_change_pct": -0.58,
+        "turnover_usd": 35082365.58,
+        "vol_surge": 1.18,
+        "price_mom": -0.58,
+        "weight_pct": 0.5,
+        "history_scores": [
+          33.7,
+          4.1,
+          97.4,
+          28.2,
+          16.3
         ]
       },
       {
         "sector": "筆電代工",
         "sector_id": "notebook_odm",
-        "momentum_score": 16.0,
-        "weighted_change_pct": -1.79,
-        "turnover_usd": 88909174.5,
-        "vol_surge": 0.77,
-        "price_mom": -1.79,
-        "weight_pct": 1.2,
+        "momentum_score": 15.5,
+        "weighted_change_pct": -1.9,
+        "turnover_usd": 77576186.19,
+        "vol_surge": 0.69,
+        "price_mom": -1.9,
+        "weight_pct": 1.1,
         "history_scores": [
-          23.6,
-          6.9,
-          13.5,
-          11.3,
-          16.0
+          31.3,
+          6.8,
+          14.6,
+          9.6,
+          15.5
         ]
       },
       {
         "sector": "LED",
         "sector_id": "led",
-        "momentum_score": 15.4,
+        "momentum_score": 15.3,
         "weighted_change_pct": -2.14,
-        "turnover_usd": 109847601.4,
-        "vol_surge": 0.61,
+        "turnover_usd": 107374148.38,
+        "vol_surge": 0.6,
         "price_mom": -2.14,
         "weight_pct": 1.5,
         "history_scores": [
@@ -4399,33 +4400,16 @@
           24.8,
           52.5,
           10.4,
-          15.4
-        ]
-      },
-      {
-        "sector": "電源供應器",
-        "sector_id": "power_supply",
-        "momentum_score": 14.9,
-        "weighted_change_pct": 2.29,
-        "turnover_usd": 233903800.5,
-        "vol_surge": 0.53,
-        "price_mom": 2.29,
-        "weight_pct": 3.1,
-        "history_scores": [
-          33.2,
-          8.9,
-          37.2,
-          6.3,
-          14.9
+          15.3
         ]
       },
       {
         "sector": "電動車供應鏈",
         "sector_id": "ev_supply_chain",
-        "momentum_score": 14.9,
+        "momentum_score": 15.0,
         "weighted_change_pct": -0.4,
-        "turnover_usd": 53404986.77,
-        "vol_surge": 1.17,
+        "turnover_usd": 51854029.9,
+        "vol_surge": 1.16,
         "price_mom": -0.4,
         "weight_pct": 0.7,
         "history_scores": [
@@ -4433,16 +4417,33 @@
           15.8,
           54.6,
           3.3,
-          14.9
+          15.0
+        ]
+      },
+      {
+        "sector": "電源供應器",
+        "sector_id": "power_supply",
+        "momentum_score": 14.8,
+        "weighted_change_pct": 2.29,
+        "turnover_usd": 224060717.64,
+        "vol_surge": 0.52,
+        "price_mom": 2.29,
+        "weight_pct": 3.1,
+        "history_scores": [
+          33.2,
+          8.9,
+          37.2,
+          6.3,
+          14.8
         ]
       },
       {
         "sector": "儲能",
         "sector_id": "energy_storage",
-        "momentum_score": 14.7,
+        "momentum_score": 14.4,
         "weighted_change_pct": 2.29,
-        "turnover_usd": 232731185.83,
-        "vol_surge": 0.52,
+        "turnover_usd": 222899858.36,
+        "vol_surge": 0.49,
         "price_mom": 2.29,
         "weight_pct": 3.1,
         "history_scores": [
@@ -4450,41 +4451,41 @@
           9.7,
           34.2,
           6.6,
-          14.7
-        ]
-      },
-      {
-        "sector": "IC設計",
-        "sector_id": "ic_design",
-        "momentum_score": 13.9,
-        "weighted_change_pct": 0.57,
-        "turnover_usd": 481478521.32,
-        "vol_surge": 1.05,
-        "price_mom": 0.57,
-        "weight_pct": 6.5,
-        "history_scores": [
-          6.9,
-          10.2,
-          36.4,
-          6.8,
-          13.9
+          14.4
         ]
       },
       {
         "sector": "面板顯示器",
         "sector_id": "display_panel",
-        "momentum_score": 13.8,
+        "momentum_score": 13.9,
         "weighted_change_pct": -2.23,
-        "turnover_usd": 62543475.52,
+        "turnover_usd": 62507112.7,
         "vol_surge": 0.48,
         "price_mom": -2.23,
-        "weight_pct": 0.8,
+        "weight_pct": 0.9,
         "history_scores": [
           15.2,
           16.1,
           24.4,
           0.7,
-          13.8
+          13.9
+        ]
+      },
+      {
+        "sector": "IC設計",
+        "sector_id": "ic_design",
+        "momentum_score": 13.7,
+        "weighted_change_pct": 0.57,
+        "turnover_usd": 447522161.52,
+        "vol_surge": 1.03,
+        "price_mom": 0.57,
+        "weight_pct": 6.2,
+        "history_scores": [
+          6.9,
+          10.2,
+          36.4,
+          6.8,
+          13.7
         ]
       },
       {
@@ -4492,10 +4493,10 @@
         "sector_id": "ic_substrate",
         "momentum_score": 12.2,
         "weighted_change_pct": -0.76,
-        "turnover_usd": 730337680.0,
-        "vol_surge": 0.88,
+        "turnover_usd": 722113935.63,
+        "vol_surge": 0.87,
         "price_mom": -0.76,
-        "weight_pct": 9.8,
+        "weight_pct": 10.0,
         "history_scores": [
           45.2,
           13.6,
@@ -4509,8 +4510,8 @@
         "sector_id": "gaming_digital_content",
         "momentum_score": 12.2,
         "weighted_change_pct": -0.49,
-        "turnover_usd": 65120042.79,
-        "vol_surge": 0.97,
+        "turnover_usd": 64182413.11,
+        "vol_surge": 0.96,
         "price_mom": -0.49,
         "weight_pct": 0.9,
         "history_scores": [
@@ -4524,10 +4525,10 @@
       {
         "sector": "車用電子",
         "sector_id": "automotive_electronics",
-        "momentum_score": 11.9,
+        "momentum_score": 11.7,
         "weighted_change_pct": 1.79,
-        "turnover_usd": 285360626.66,
-        "vol_surge": 0.51,
+        "turnover_usd": 273978972.24,
+        "vol_surge": 0.5,
         "price_mom": 1.79,
         "weight_pct": 3.8,
         "history_scores": [
@@ -4535,24 +4536,24 @@
           6.1,
           39.4,
           5.3,
-          11.9
+          11.7
         ]
       },
       {
         "sector": "PCB印刷電路板",
         "sector_id": "pcb",
-        "momentum_score": 10.2,
+        "momentum_score": 10.3,
         "weighted_change_pct": -1.34,
-        "turnover_usd": 180026814.83,
+        "turnover_usd": 178847356.22,
         "vol_surge": 0.56,
         "price_mom": -1.34,
-        "weight_pct": 2.4,
+        "weight_pct": 2.5,
         "history_scores": [
           35.0,
           13.2,
           53.5,
           12.8,
-          10.2
+          10.3
         ]
       },
       {
@@ -4560,8 +4561,8 @@
         "sector_id": "wind_power",
         "momentum_score": 10.2,
         "weighted_change_pct": 1.28,
-        "turnover_usd": 2021429.34,
-        "vol_surge": 0.58,
+        "turnover_usd": 1996952.08,
+        "vol_surge": 0.57,
         "price_mom": 1.28,
         "weight_pct": 0.0,
         "history_scores": [
@@ -4575,10 +4576,10 @@
       {
         "sector": "鋼鐵",
         "sector_id": "steel",
-        "momentum_score": 10.0,
+        "momentum_score": 10.1,
         "weighted_change_pct": -1.02,
-        "turnover_usd": 16220311.9,
-        "vol_surge": 0.66,
+        "turnover_usd": 16174261.02,
+        "vol_surge": 0.65,
         "price_mom": -1.02,
         "weight_pct": 0.2,
         "history_scores": [
@@ -4586,7 +4587,7 @@
           12.2,
           10.2,
           7.4,
-          10.0
+          10.1
         ]
       },
       {
@@ -4594,8 +4595,8 @@
         "sector_id": "wafer_foundry",
         "momentum_score": 9.9,
         "weighted_change_pct": -1.14,
-        "turnover_usd": 1328758636.15,
-        "vol_surge": 0.61,
+        "turnover_usd": 1291547303.88,
+        "vol_surge": 0.6,
         "price_mom": -1.14,
         "weight_pct": 17.8,
         "history_scores": [
@@ -4609,9 +4610,9 @@
       {
         "sector": "水泥",
         "sector_id": "cement",
-        "momentum_score": 9.0,
+        "momentum_score": 9.1,
         "weighted_change_pct": 0.26,
-        "turnover_usd": 12312045.76,
+        "turnover_usd": 12271074.35,
         "vol_surge": 0.85,
         "price_mom": 0.26,
         "weight_pct": 0.2,
@@ -4620,7 +4621,7 @@
           6.5,
           11.9,
           2.2,
-          9.0
+          9.1
         ]
       },
       {
@@ -4628,7 +4629,7 @@
         "sector_id": "textiles",
         "momentum_score": 8.8,
         "weighted_change_pct": 1.05,
-        "turnover_usd": 7588898.73,
+        "turnover_usd": 7458946.24,
         "vol_surge": 0.57,
         "price_mom": 1.05,
         "weight_pct": 0.1,
@@ -4643,35 +4644,35 @@
       {
         "sector": "電信",
         "sector_id": "telecom",
-        "momentum_score": 8.5,
+        "momentum_score": 8.6,
         "weighted_change_pct": -0.17,
-        "turnover_usd": 91508328.22,
-        "vol_surge": 0.85,
+        "turnover_usd": 91177728.57,
+        "vol_surge": 0.84,
         "price_mom": -0.17,
-        "weight_pct": 1.2,
+        "weight_pct": 1.3,
         "history_scores": [
           5.0,
           8.9,
           20.5,
           16.3,
-          8.5
+          8.6
         ]
       },
       {
         "sector": "散裝航運",
         "sector_id": "dry_bulk_shipping",
-        "momentum_score": 7.8,
-        "weighted_change_pct": -0.58,
-        "turnover_usd": 21245686.39,
+        "momentum_score": 7.9,
+        "weighted_change_pct": -0.57,
+        "turnover_usd": 21008412.14,
         "vol_surge": 0.67,
-        "price_mom": -0.58,
+        "price_mom": -0.57,
         "weight_pct": 0.3,
         "history_scores": [
           13.6,
           3.2,
           12.9,
           29.2,
-          7.8
+          7.9
         ]
       },
       {
@@ -4679,10 +4680,10 @@
         "sector_id": "ai_server_cloud_infra",
         "momentum_score": 7.3,
         "weighted_change_pct": -0.61,
-        "turnover_usd": 256455338.06,
+        "turnover_usd": 255079702.56,
         "vol_surge": 0.62,
         "price_mom": -0.61,
-        "weight_pct": 3.4,
+        "weight_pct": 3.5,
         "history_scores": [
           25.2,
           6.4,
@@ -4696,8 +4697,8 @@
         "sector_id": "passive_components",
         "momentum_score": 6.6,
         "weighted_change_pct": -1.4,
-        "turnover_usd": 124592111.2,
-        "vol_surge": 0.32,
+        "turnover_usd": 122420004.91,
+        "vol_surge": 0.31,
         "price_mom": -1.4,
         "weight_pct": 1.7,
         "history_scores": [
@@ -4709,30 +4710,13 @@
         ]
       },
       {
-        "sector": "半導體設備",
-        "sector_id": "semiconductor_equipment",
-        "momentum_score": 6.1,
-        "weighted_change_pct": 0.42,
-        "turnover_usd": 5339910.23,
-        "vol_surge": 0.62,
-        "price_mom": 0.42,
-        "weight_pct": 0.1,
-        "history_scores": [
-          13.4,
-          9.6,
-          29.1,
-          8.2,
-          6.1
-        ]
-      },
-      {
         "sector": "醫療器材",
         "sector_id": "medical_devices",
         "momentum_score": 6.1,
-        "weighted_change_pct": 0.35,
-        "turnover_usd": 300037.34,
-        "vol_surge": 0.64,
-        "price_mom": 0.35,
+        "weighted_change_pct": 0.34,
+        "turnover_usd": 294484.87,
+        "vol_surge": 0.63,
+        "price_mom": 0.34,
         "weight_pct": 0.0,
         "history_scores": [
           42.2,
@@ -4743,11 +4727,28 @@
         ]
       },
       {
+        "sector": "半導體設備",
+        "sector_id": "semiconductor_equipment",
+        "momentum_score": 5.9,
+        "weighted_change_pct": 0.42,
+        "turnover_usd": 5149316.24,
+        "vol_surge": 0.6,
+        "price_mom": 0.42,
+        "weight_pct": 0.1,
+        "history_scores": [
+          13.4,
+          9.6,
+          29.1,
+          8.2,
+          5.9
+        ]
+      },
+      {
         "sector": "太陽能",
         "sector_id": "solar",
-        "momentum_score": 4.3,
+        "momentum_score": 4.4,
         "weighted_change_pct": 0.35,
-        "turnover_usd": 2155787.01,
+        "turnover_usd": 2154481.29,
         "vol_surge": 0.52,
         "price_mom": 0.35,
         "weight_pct": 0.0,
@@ -4756,7 +4757,7 @@
           7.4,
           19.7,
           14.4,
-          4.3
+          4.4
         ]
       },
       {
@@ -4764,8 +4765,8 @@
         "sector_id": "advanced_packaging",
         "momentum_score": 2.7,
         "weighted_change_pct": -0.56,
-        "turnover_usd": 110359321.06,
-        "vol_surge": 0.36,
+        "turnover_usd": 108428007.16,
+        "vol_surge": 0.35,
         "price_mom": -0.56,
         "weight_pct": 1.5,
         "history_scores": [
@@ -4783,7 +4784,7 @@
         "sector_id": "smartphone_apple_supply_chain",
         "momentum_score": 92.0,
         "weighted_change_pct": 5.16,
-        "turnover_usd": 788251232.09,
+        "turnover_usd": 788298546.84,
         "vol_surge": 1.44,
         "price_mom": 5.16,
         "weight_pct": 13.9,
@@ -4800,7 +4801,7 @@
         "sector_id": "solar",
         "momentum_score": 83.2,
         "weighted_change_pct": 4.69,
-        "turnover_usd": 133799727.22,
+        "turnover_usd": 133807758.54,
         "vol_surge": 1.37,
         "price_mom": 4.69,
         "weight_pct": 2.4,
@@ -4817,7 +4818,7 @@
         "sector_id": "display_panel",
         "momentum_score": 79.4,
         "weighted_change_pct": 3.19,
-        "turnover_usd": 486528440.87,
+        "turnover_usd": 486557644.72,
         "vol_surge": 1.53,
         "price_mom": 3.19,
         "weight_pct": 8.6,
@@ -4834,7 +4835,7 @@
         "sector_id": "thermal_cooling",
         "momentum_score": 68.6,
         "weighted_change_pct": 5.43,
-        "turnover_usd": 353914573.9,
+        "turnover_usd": 353935817.61,
         "vol_surge": 1.02,
         "price_mom": 5.43,
         "weight_pct": 6.3,
@@ -4851,7 +4852,7 @@
         "sector_id": "financials",
         "momentum_score": 47.6,
         "weighted_change_pct": -1.55,
-        "turnover_usd": 605277803.43,
+        "turnover_usd": 605314135.21,
         "vol_surge": 1.26,
         "price_mom": -1.55,
         "weight_pct": 10.7,
@@ -4868,7 +4869,7 @@
         "sector_id": "ev_supply_chain",
         "momentum_score": 37.3,
         "weighted_change_pct": 0.85,
-        "turnover_usd": 400682759.76,
+        "turnover_usd": 400706810.73,
         "vol_surge": 1.2,
         "price_mom": 0.85,
         "weight_pct": 7.1,
@@ -4885,7 +4886,7 @@
         "sector_id": "wafer_foundry",
         "momentum_score": 32.8,
         "weighted_change_pct": 2.89,
-        "turnover_usd": 516016430.35,
+        "turnover_usd": 516047404.21,
         "vol_surge": 0.82,
         "price_mom": 2.89,
         "weight_pct": 9.1,
@@ -4902,7 +4903,7 @@
         "sector_id": "energy_storage",
         "momentum_score": 29.4,
         "weighted_change_pct": -0.5,
-        "turnover_usd": 1381443458.39,
+        "turnover_usd": 1381526379.48,
         "vol_surge": 1.12,
         "price_mom": -0.5,
         "weight_pct": 24.4,
@@ -4919,7 +4920,7 @@
         "sector_id": "advanced_packaging",
         "momentum_score": 19.3,
         "weighted_change_pct": 1.7,
-        "turnover_usd": 336779342.52,
+        "turnover_usd": 336799557.69,
         "vol_surge": 0.78,
         "price_mom": 1.7,
         "weight_pct": 5.9,
@@ -4936,7 +4937,7 @@
         "sector_id": "cement",
         "momentum_score": 18.9,
         "weighted_change_pct": 0.39,
-        "turnover_usd": 56227673.07,
+        "turnover_usd": 56231048.13,
         "vol_surge": 0.97,
         "price_mom": 0.39,
         "weight_pct": 1.0,
@@ -4953,7 +4954,7 @@
         "sector_id": "steel",
         "momentum_score": 16.5,
         "weighted_change_pct": -0.16,
-        "turnover_usd": 72638421.81,
+        "turnover_usd": 72642781.92,
         "vol_surge": 0.96,
         "price_mom": -0.16,
         "weight_pct": 1.3,
@@ -4970,7 +4971,7 @@
         "sector_id": "petrochemicals",
         "momentum_score": 10.1,
         "weighted_change_pct": -0.33,
-        "turnover_usd": 140259307.38,
+        "turnover_usd": 140267726.44,
         "vol_surge": 0.83,
         "price_mom": -0.33,
         "weight_pct": 2.5,
@@ -4987,7 +4988,7 @@
         "sector_id": "pcb",
         "momentum_score": 0.0,
         "weighted_change_pct": 0.01,
-        "turnover_usd": 389598050.77,
+        "turnover_usd": 389621436.38,
         "vol_surge": 0.72,
         "price_mom": 0.01,
         "weight_pct": 6.9,
@@ -5038,7 +5039,7 @@
       {
         "sector": "生技新藥",
         "sector_id": "biotech_pharma",
-        "momentum_score": 52.5,
+        "momentum_score": 52.6,
         "weighted_change_pct": -1.35,
         "turnover_usd": 1086511952.76,
         "vol_surge": 1.01,
@@ -5049,7 +5050,7 @@
           21.2,
           66.5,
           33.1,
-          52.5
+          52.6
         ]
       },
       {
@@ -5106,9 +5107,9 @@
       {
         "sector": "儲能",
         "sector_id": "energy_storage",
-        "momentum_score": 42.5,
+        "momentum_score": 42.6,
         "weighted_change_pct": -2.74,
-        "turnover_usd": 30018195.81,
+        "turnover_usd": 30100943.81,
         "vol_surge": 0.66,
         "price_mom": -2.74,
         "weight_pct": 0.0,
@@ -5117,24 +5118,24 @@
           51.3,
           54.7,
           59.3,
-          42.5
+          42.6
         ]
       },
       {
         "sector": "記憶體",
         "sector_id": "memory",
-        "momentum_score": 38.0,
+        "momentum_score": 38.2,
         "weighted_change_pct": -1.98,
-        "turnover_usd": 17527136636.57,
+        "turnover_usd": 17605895849.27,
         "vol_surge": 0.68,
         "price_mom": -1.98,
-        "weight_pct": 20.4,
+        "weight_pct": 20.3,
         "history_scores": [
           23.5,
           44.2,
           53.0,
           93.2,
-          38.0
+          38.2
         ]
       },
       {
@@ -5145,7 +5146,7 @@
         "turnover_usd": 130033047.46,
         "vol_surge": 0.57,
         "price_mom": -2.64,
-        "weight_pct": 0.2,
+        "weight_pct": 0.1,
         "history_scores": [
           57.3,
           48.8,
@@ -5157,9 +5158,9 @@
       {
         "sector": "光通訊與光模組",
         "sector_id": "optical_communication",
-        "momentum_score": 36.2,
+        "momentum_score": 36.3,
         "weighted_change_pct": -1.66,
-        "turnover_usd": 1101505972.17,
+        "turnover_usd": 1102225362.18,
         "vol_surge": 0.69,
         "price_mom": -1.66,
         "weight_pct": 1.3,
@@ -5168,7 +5169,7 @@
           46.5,
           52.9,
           43.9,
-          36.2
+          36.3
         ]
       },
       {
@@ -5225,9 +5226,9 @@
       {
         "sector": "晶圓代工",
         "sector_id": "wafer_foundry",
-        "momentum_score": 32.4,
+        "momentum_score": 32.5,
         "weighted_change_pct": -1.62,
-        "turnover_usd": 3161821736.94,
+        "turnover_usd": 3168745904.91,
         "vol_surge": 0.63,
         "price_mom": -1.62,
         "weight_pct": 3.7,
@@ -5236,15 +5237,15 @@
           48.7,
           75.1,
           50.0,
-          32.4
+          32.5
         ]
       },
       {
         "sector": "IC設計",
         "sector_id": "ic_design",
-        "momentum_score": 32.3,
+        "momentum_score": 32.4,
         "weighted_change_pct": -2.14,
-        "turnover_usd": 27919941988.45,
+        "turnover_usd": 28058356442.76,
         "vol_surge": 0.56,
         "price_mom": -2.14,
         "weight_pct": 32.4,
@@ -5253,15 +5254,15 @@
           26.1,
           15.8,
           30.4,
-          32.3
+          32.4
         ]
       },
       {
         "sector": "網通設備",
         "sector_id": "networking_equipment",
-        "momentum_score": 32.0,
+        "momentum_score": 32.1,
         "weighted_change_pct": 1.42,
-        "turnover_usd": 4078490149.26,
+        "turnover_usd": 4082432955.4,
         "vol_surge": 0.65,
         "price_mom": 1.42,
         "weight_pct": 4.7,
@@ -5270,7 +5271,7 @@
           43.5,
           45.5,
           47.4,
-          32.0
+          32.1
         ]
       },
       {
@@ -5293,18 +5294,18 @@
       {
         "sector": "手機組裝/蘋果供應鏈",
         "sector_id": "smartphone_apple_supply_chain",
-        "momentum_score": 30.3,
+        "momentum_score": 30.4,
         "weighted_change_pct": -1.0,
-        "turnover_usd": 9439477009.03,
+        "turnover_usd": 9444542711.2,
         "vol_surge": 0.68,
         "price_mom": -1.0,
-        "weight_pct": 11.0,
+        "weight_pct": 10.9,
         "history_scores": [
           19.4,
           29.0,
           21.7,
           19.2,
-          30.3
+          30.4
         ]
       },
       {
@@ -5329,7 +5330,7 @@
         "sector_id": "steel",
         "momentum_score": 29.8,
         "weighted_change_pct": -2.01,
-        "turnover_usd": 212311890.34,
+        "turnover_usd": 211869186.59,
         "vol_surge": 0.53,
         "price_mom": -2.01,
         "weight_pct": 0.2,
@@ -5342,11 +5343,28 @@
         ]
       },
       {
+        "sector": "遊戲與數位內容",
+        "sector_id": "gaming_digital_content",
+        "momentum_score": 27.6,
+        "weighted_change_pct": -1.46,
+        "turnover_usd": 360341355.86,
+        "vol_surge": 0.57,
+        "price_mom": -1.46,
+        "weight_pct": 0.4,
+        "history_scores": [
+          18.4,
+          9.5,
+          8.0,
+          14.0,
+          27.6
+        ]
+      },
+      {
         "sector": "電源供應器",
         "sector_id": "power_supply",
         "momentum_score": 26.2,
         "weighted_change_pct": -1.41,
-        "turnover_usd": 586434249.85,
+        "turnover_usd": 585600049.85,
         "vol_surge": 0.55,
         "price_mom": -1.41,
         "weight_pct": 0.7,
@@ -5361,18 +5379,18 @@
       {
         "sector": "電動車供應鏈",
         "sector_id": "ev_supply_chain",
-        "momentum_score": 25.8,
+        "momentum_score": 25.9,
         "weighted_change_pct": 0.86,
-        "turnover_usd": 7625237208.13,
+        "turnover_usd": 7643374080.53,
         "vol_surge": 0.62,
         "price_mom": 0.86,
-        "weight_pct": 8.9,
+        "weight_pct": 8.8,
         "history_scores": [
           25.1,
           22.1,
           55.9,
           21.6,
-          25.8
+          25.9
         ]
       },
       {
@@ -5400,7 +5418,7 @@
         "turnover_usd": 1513541547.11,
         "vol_surge": 0.61,
         "price_mom": -0.28,
-        "weight_pct": 1.8,
+        "weight_pct": 1.7,
         "history_scores": [
           32.3,
           11.5,
@@ -5417,7 +5435,7 @@
         "turnover_usd": 1513541547.11,
         "vol_surge": 0.61,
         "price_mom": -0.28,
-        "weight_pct": 1.8,
+        "weight_pct": 1.7,
         "history_scores": [
           32.3,
           11.5,
@@ -5516,7 +5534,7 @@
         "sector_id": "ai_server_cloud_infra",
         "momentum_score": 14.8,
         "weighted_change_pct": 0.22,
-        "turnover_usd": 1632701109.8,
+        "turnover_usd": 1634043714.79,
         "vol_surge": 0.51,
         "price_mom": 0.22,
         "weight_pct": 1.9,
@@ -5552,7 +5570,7 @@
         "sector_id": "container_shipping",
         "momentum_score": 100.0,
         "weighted_change_pct": 3.8,
-        "turnover_usd": 175049865.32,
+        "turnover_usd": 175308310.46,
         "vol_surge": 1.84,
         "price_mom": 3.8,
         "weight_pct": 4.2,
@@ -5569,7 +5587,7 @@
         "sector_id": "steel",
         "momentum_score": 68.1,
         "weighted_change_pct": 1.49,
-        "turnover_usd": 203213510.26,
+        "turnover_usd": 203513536.45,
         "vol_surge": 1.8,
         "price_mom": 1.49,
         "weight_pct": 4.9,
@@ -5586,7 +5604,7 @@
         "sector_id": "telecom",
         "momentum_score": 54.6,
         "weighted_change_pct": 2.8,
-        "turnover_usd": 195877672.55,
+        "turnover_usd": 196166868.05,
         "vol_surge": 1.03,
         "price_mom": 2.8,
         "weight_pct": 4.7,
@@ -5603,7 +5621,7 @@
         "sector_id": "display_panel",
         "momentum_score": 42.5,
         "weighted_change_pct": -2.52,
-        "turnover_usd": 8733568.15,
+        "turnover_usd": 8746462.46,
         "vol_surge": 0.82,
         "price_mom": -2.52,
         "weight_pct": 0.2,
@@ -5620,7 +5638,7 @@
         "sector_id": "ai_server_cloud_infra",
         "momentum_score": 40.4,
         "weighted_change_pct": 2.62,
-        "turnover_usd": 145867049.45,
+        "turnover_usd": 146082408.82,
         "vol_surge": 0.73,
         "price_mom": 2.62,
         "weight_pct": 3.5,
@@ -5637,7 +5655,7 @@
         "sector_id": "gaming_digital_content",
         "momentum_score": 34.0,
         "weighted_change_pct": 1.67,
-        "turnover_usd": 515838313.55,
+        "turnover_usd": 516599901.71,
         "vol_surge": 0.88,
         "price_mom": 1.67,
         "weight_pct": 12.4,
@@ -5654,7 +5672,7 @@
         "sector_id": "automotive_electronics",
         "momentum_score": 24.9,
         "weighted_change_pct": 1.32,
-        "turnover_usd": 87512750.71,
+        "turnover_usd": 87641955.29,
         "vol_surge": 0.77,
         "price_mom": 1.32,
         "weight_pct": 2.1,
@@ -5671,7 +5689,7 @@
         "sector_id": "biotech_pharma",
         "momentum_score": 24.4,
         "weighted_change_pct": 1.17,
-        "turnover_usd": 154221187.02,
+        "turnover_usd": 154448880.52,
         "vol_surge": 0.81,
         "price_mom": 1.17,
         "weight_pct": 3.7,
@@ -5688,7 +5706,7 @@
         "sector_id": "ev_supply_chain",
         "momentum_score": 24.1,
         "weighted_change_pct": 0.77,
-        "turnover_usd": 163424734.92,
+        "turnover_usd": 163666016.61,
         "vol_surge": 0.93,
         "price_mom": 0.77,
         "weight_pct": 3.9,
@@ -5705,7 +5723,7 @@
         "sector_id": "energy_storage",
         "momentum_score": 24.1,
         "weighted_change_pct": 0.77,
-        "turnover_usd": 163424734.92,
+        "turnover_usd": 163666016.61,
         "vol_surge": 0.93,
         "price_mom": 0.77,
         "weight_pct": 3.9,
@@ -5722,7 +5740,7 @@
         "sector_id": "heavy_electric_grid",
         "momentum_score": 23.1,
         "weighted_change_pct": 0.99,
-        "turnover_usd": 291376386.49,
+        "turnover_usd": 291806577.11,
         "vol_surge": 0.83,
         "price_mom": 0.99,
         "weight_pct": 7.0,
@@ -5739,7 +5757,7 @@
         "sector_id": "airlines",
         "momentum_score": 21.4,
         "weighted_change_pct": 0.99,
-        "turnover_usd": 35305969.88,
+        "turnover_usd": 35358095.92,
         "vol_surge": 0.79,
         "price_mom": 0.99,
         "weight_pct": 0.8,
@@ -5756,7 +5774,7 @@
         "sector_id": "ic_design",
         "momentum_score": 13.0,
         "weighted_change_pct": -0.75,
-        "turnover_usd": 133265296.67,
+        "turnover_usd": 133462050.71,
         "vol_surge": 0.66,
         "price_mom": -0.75,
         "weight_pct": 3.2,
@@ -5773,7 +5791,7 @@
         "sector_id": "thermal_cooling",
         "momentum_score": 11.5,
         "weighted_change_pct": -0.62,
-        "turnover_usd": 35283993.1,
+        "turnover_usd": 35336086.69,
         "vol_surge": 0.67,
         "price_mom": -0.62,
         "weight_pct": 0.8,
@@ -5790,7 +5808,7 @@
         "sector_id": "semiconductor_equipment",
         "momentum_score": 11.4,
         "weighted_change_pct": -0.77,
-        "turnover_usd": 939868094.54,
+        "turnover_usd": 941255723.94,
         "vol_surge": 0.61,
         "price_mom": -0.77,
         "weight_pct": 22.6,
@@ -5807,7 +5825,7 @@
         "sector_id": "passive_components",
         "momentum_score": 11.1,
         "weighted_change_pct": -0.62,
-        "turnover_usd": 329856275.05,
+        "turnover_usd": 330343277.71,
         "vol_surge": 0.65,
         "price_mom": -0.62,
         "weight_pct": 7.9,
@@ -5824,7 +5842,7 @@
         "sector_id": "medical_devices",
         "momentum_score": 3.6,
         "weighted_change_pct": -0.05,
-        "turnover_usd": 57144086.76,
+        "turnover_usd": 57228454.79,
         "vol_surge": 0.66,
         "price_mom": -0.05,
         "weight_pct": 1.4,
@@ -5841,7 +5859,7 @@
         "sector_id": "financials",
         "momentum_score": 3.4,
         "weighted_change_pct": 0.0,
-        "turnover_usd": 427706326.38,
+        "turnover_usd": 428337795.71,
         "vol_surge": 0.67,
         "price_mom": 0.0,
         "weight_pct": 10.3,
@@ -5858,7 +5876,7 @@
         "sector_id": "semiconductor_materials",
         "momentum_score": 0.5,
         "weighted_change_pct": -0.04,
-        "turnover_usd": 96780248.48,
+        "turnover_usd": 96923135.68,
         "vol_surge": 0.58,
         "price_mom": -0.04,
         "weight_pct": 2.3,
@@ -5877,7 +5895,7 @@
         "sector_id": "biotech_pharma",
         "momentum_score": 100.0,
         "weighted_change_pct": 8.45,
-        "turnover_usd": 145106227.25,
+        "turnover_usd": 145131379.19,
         "vol_surge": 1.95,
         "price_mom": 8.45,
         "weight_pct": 1.7,
@@ -5894,7 +5912,7 @@
         "sector_id": "container_shipping",
         "momentum_score": 61.1,
         "weighted_change_pct": 4.22,
-        "turnover_usd": 31926437.96,
+        "turnover_usd": 31931971.92,
         "vol_surge": 1.53,
         "price_mom": 4.22,
         "weight_pct": 0.4,
@@ -5911,7 +5929,7 @@
         "sector_id": "petrochemicals",
         "momentum_score": 53.9,
         "weighted_change_pct": 3.04,
-        "turnover_usd": 62831193.08,
+        "turnover_usd": 62842083.91,
         "vol_surge": 1.52,
         "price_mom": 3.04,
         "weight_pct": 0.7,
@@ -5928,7 +5946,7 @@
         "sector_id": "steel",
         "momentum_score": 44.4,
         "weighted_change_pct": 3.54,
-        "turnover_usd": 54412805.97,
+        "turnover_usd": 54422237.6,
         "vol_surge": 1.14,
         "price_mom": 3.54,
         "weight_pct": 0.6,
@@ -5945,7 +5963,7 @@
         "sector_id": "passive_components",
         "momentum_score": 34.5,
         "weighted_change_pct": -3.58,
-        "turnover_usd": 356978628.62,
+        "turnover_usd": 357040505.4,
         "vol_surge": 0.82,
         "price_mom": -3.58,
         "weight_pct": 4.2,
@@ -5962,7 +5980,7 @@
         "sector_id": "thermal_cooling",
         "momentum_score": 34.5,
         "weighted_change_pct": -3.58,
-        "turnover_usd": 356978628.62,
+        "turnover_usd": 357040505.4,
         "vol_surge": 0.82,
         "price_mom": -3.58,
         "weight_pct": 4.2,
@@ -5979,7 +5997,7 @@
         "sector_id": "gaming_digital_content",
         "momentum_score": 31.0,
         "weighted_change_pct": 1.87,
-        "turnover_usd": 8733093.11,
+        "turnover_usd": 8734606.85,
         "vol_surge": 1.02,
         "price_mom": 1.87,
         "weight_pct": 0.1,
@@ -5996,7 +6014,7 @@
         "sector_id": "wafer_foundry",
         "momentum_score": 24.0,
         "weighted_change_pct": -2.76,
-        "turnover_usd": 1466467366.4,
+        "turnover_usd": 1466721556.06,
         "vol_surge": 0.65,
         "price_mom": -2.76,
         "weight_pct": 17.1,
@@ -6013,7 +6031,7 @@
         "sector_id": "smartphone_apple_supply_chain",
         "momentum_score": 24.0,
         "weighted_change_pct": -2.76,
-        "turnover_usd": 1466467366.4,
+        "turnover_usd": 1466721556.06,
         "vol_surge": 0.65,
         "price_mom": -2.76,
         "weight_pct": 17.1,
@@ -6030,7 +6048,7 @@
         "sector_id": "airlines",
         "momentum_score": 24.0,
         "weighted_change_pct": -0.34,
-        "turnover_usd": 50659354.43,
+        "turnover_usd": 50668135.46,
         "vol_surge": 1.09,
         "price_mom": -0.34,
         "weight_pct": 0.6,
@@ -6047,7 +6065,7 @@
         "sector_id": "memory",
         "momentum_score": 21.9,
         "weighted_change_pct": -2.8,
-        "turnover_usd": 2779533923.7,
+        "turnover_usd": 2780015713.34,
         "vol_surge": 0.58,
         "price_mom": -2.8,
         "weight_pct": 32.4,
@@ -6064,7 +6082,7 @@
         "sector_id": "ai_server_cloud_infra",
         "momentum_score": 19.9,
         "weighted_change_pct": -2.85,
-        "turnover_usd": 1313066557.3,
+        "turnover_usd": 1313294157.28,
         "vol_surge": 0.5,
         "price_mom": -2.85,
         "weight_pct": 15.3,
@@ -6081,7 +6099,7 @@
         "sector_id": "financials",
         "momentum_score": 19.9,
         "weighted_change_pct": -1.66,
-        "turnover_usd": 63229105.41,
+        "turnover_usd": 63240065.2,
         "vol_surge": 0.72,
         "price_mom": -1.66,
         "weight_pct": 0.7,
@@ -6098,7 +6116,7 @@
         "sector_id": "ev_supply_chain",
         "momentum_score": 16.2,
         "weighted_change_pct": 0.64,
-        "turnover_usd": 141920117.36,
+        "turnover_usd": 141944717.04,
         "vol_surge": 0.79,
         "price_mom": 0.64,
         "weight_pct": 1.7,
@@ -6115,7 +6133,7 @@
         "sector_id": "energy_storage",
         "momentum_score": 16.2,
         "weighted_change_pct": 0.64,
-        "turnover_usd": 141920117.36,
+        "turnover_usd": 141944717.04,
         "vol_surge": 0.79,
         "price_mom": 0.64,
         "weight_pct": 1.7,
@@ -6132,7 +6150,7 @@
         "sector_id": "display_panel",
         "momentum_score": 8.8,
         "weighted_change_pct": -0.14,
-        "turnover_usd": 6063696.03,
+        "turnover_usd": 6064747.08,
         "vol_surge": 0.66,
         "price_mom": -0.14,
         "weight_pct": 0.1,
@@ -6149,7 +6167,7 @@
         "sector_id": "heavy_electric_grid",
         "momentum_score": 3.1,
         "weighted_change_pct": -0.52,
-        "turnover_usd": 37790987.31,
+        "turnover_usd": 37797537.8,
         "vol_surge": 0.41,
         "price_mom": -0.52,
         "weight_pct": 0.4,
@@ -6166,7 +6184,7 @@
         "sector_id": "automotive_electronics",
         "momentum_score": 2.7,
         "weighted_change_pct": -0.11,
-        "turnover_usd": 67386154.06,
+        "turnover_usd": 67397834.42,
         "vol_surge": 0.47,
         "price_mom": -0.11,
         "weight_pct": 0.8,
@@ -6183,7 +6201,7 @@
         "sector_id": "telecom",
         "momentum_score": 1.8,
         "weighted_change_pct": 0.0,
-        "turnover_usd": 25431883.04,
+        "turnover_usd": 25436291.27,
         "vol_surge": 0.47,
         "price_mom": 0.0,
         "weight_pct": 0.3,
